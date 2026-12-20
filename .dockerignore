@@ -1,0 +1,9 @@
+.git
+.next
+node_modules
+out
+.env*
+.media
+*.tsbuildinfo
+*.pem
+*.log

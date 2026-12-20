@@ -1,34 +1,37 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Theme Chic
 
-## Getting Started
+Next.js App Router, TypeScript, Node.js 24. The home page is at `/`, uploads at `/upload`.
+Do not deploy the old static `out` folder.
 
-First, run the development server:
+## النشر على Vercel
 
-```bash
-npm run dev
-# or
-yarn dev
-```
+1. استورد `mohamed-shahien/landing-page-Chick` من GitHub في Vercel. اختر الفرع `main` للإنتاج، وجذر المشروع، وإعداد Next.js الافتراضي. اترك Output Directory تلقائيًا. يتولى vercel.json فحص الكود والاختبارات والبناء.
+2. من Settings → Environment Variables أضف للإنتاج فقط القيم الثلاث الموجودة في `.env.local` وهي `ASSETS_GITHUB_REPO` و`ASSETS_GITHUB_TOKEN` و`UPLOAD_CODES`. استخدم Sensitive للأسرار. لا ترفع ملف البيئة ولا تضف NEXT_PUBLIC.
+3. من Storage أنشئ Blob Store من نوع Private واربطه بالمشروع للإنتاج بالاسم الافتراضي `BLOB_READ_WRITE_TOKEN`. الاحتفاظ بالمتجر ضروري لاستمرار روابط الموقع. لا تُشارك المتجر مع معاينات غير موثوقة. أعد النشر بعد ربطه أو تعديل المتغيرات.
+4. أضف `themechic.com` من Settings → Domains واضبط DNS بالقيم التي يعرضها Vercel. لا تستخدم إعدادات Caddy أو Docker عند النشر على Vercel.
+5. تحقق من صفحة /upload بكود عميل وملف عام. جرّب فيديو أكبر من 4.5 MB وافتح الرابطين من نافذة خاصة. تحقق من تقديم النطاقات الجزئية بالأمر `curl -i -r 0-15 URL` ومن استجابة 206 ثم اختبر الرابط في سلة.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+يرفع المتصفح الملف إلى مساحة مؤقتة خاصة بتصريح محدود لمدة عشر دقائق. تفحص الدالة الملف ثم تحفظ النسخة المعتمدة في Blob ومخزن GitHub العام. تُحذف الملفات المؤقتة بعد المعالجة، وتنتهي صلاحية الرفع المتروك بعد يوم. رابط /media عام ويستخدم النسخة المعتمدة فقط. راقب تكاليف السعة والنقل والعمليات، واضبط Rate Limiting لمسار /api/upload في جدار حماية Vercel، لأن العدّاد داخل الدالة محلي لكل نسخة تشغيل. لا تنتقل ملفات .media المحلية تلقائيًا إلى Vercel.
 
-You can start editing the page by modifying `pages/index.js`. The page auto-updates as you edit the file.
+## إعداد حساب مريم
 
-[API routes](https://nextjs.org/docs/api-routes/introduction) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.js`.
+1. أنشئ مستودعًا عامًا جديدًا على حساب مريم، مثل `themechic-assets`. فعّل README لينشأ الفرع الافتراضي. اترك الفرع يقبل الكتابة المباشرة من الحساب. لا تضف أسرارًا أو ملفات خاصة.
+2. من حساب مريم افتح https://github.com/settings/personal-access-tokens/new واختر مريم كمالكة للموارد، وحدد المستودع الجديد فقط. امنح Contents صلاحية Read and write مع Metadata للقراءة. حدّد تاريخ انتهاء وجدول تجديد المفتاح. لا يحتاج حساب محمد إلى صلاحية على المستودع.
+3. على السيرفر انسخ `.env.example` إلى `.env` بجوار `compose.yaml` واضبط صلاحيات الملف على 600. استخدم `.env.local` للتطوير المحلي بدون Docker. لا تحفظ الأسرار في Git أو متغيرات NEXT_PUBLIC.
+4. اضبط ASSETS_GITHUB_REPO على اسم المستخدم الفعلي واسم المستودع بصيغة username/themechic-assets. اضبط ASSETS_GITHUB_TOKEN على المفتاح. اضبط UPLOAD_CODES على أكواد عشوائية منفصلة بفواصل إنجليزية. شغّل `openssl rand -hex 24` لكل عميل وشاركه كوده فقط. احذف كود العميل لإيقافه ثم شغّل `docker compose up -d`.
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/api-routes/introduction) instead of React pages.
+## بديل الاستضافة الذاتية عبر Docker
 
-## Learn More
+- استخدم خادم Linux واحدًا مع Docker Compose وقرص دائم ومساحة كافية. انقل نسخة المشروع المحدثة إليه بدون ملفات الأسرار والمجلدات المولدة. وجّه سجل A للدومين themechic.com إلى عنوان الخادم. استخدم AAAA فقط إذا كان IPv6 متاحًا لنفس الخادم. افتح 80 و443 لخدمة Caddy. إذا كانت لديك استضافة تدير HTTPS بالفعل، شغّل خدمة site وحدها خلف الوكيل الحالي بحد طلب لا يقل عن 25 MiB ومهلة مناسبة.
+- بعد إعداد الملف شغّل `docker compose config --quiet` ثم `docker compose up -d --build`. راقب `docker compose logs --tail 80`. يتولى Caddy شهادة HTTPS. لا تستخدم `docker compose down -v` لأنه يحذف وحدات التخزين.
+- لاختبار الموقع ارفع عينة عامة مملوكة لك من https://themechic.com/upload وتحقق من وجودها في uploads ضمن حساب مريم، ثم افتح الرابطين في نافذة خاصة. جرّب رابط الموقع في الحقل المطلوب على متجر سلة تجريبي. اختبر الفيديو بالأمر `curl -i -r 0-15 URL` وتحقق من حالة 206. تأكد من بقاء الرابط بعد إعادة تشغيل الخدمة.
+- في حالة تعطل النشر ارجع لنسخة التطبيق السابقة مع الاحتفاظ بنفس وحدة التخزين. انسخ وحدة media احتياطيًا. عند فقدانها استعد ملفات uploads من مستودع مريم إلى /data/media بنفس الأسماء وامنح مستخدم node صلاحية الكتابة. لن تستعيد الخدمة الملفات تلقائيًا.
+- عند تحديث المفتاح عدّل ملف البيئة ثم أعد تنفيذ `docker compose up -d` وتحقق من الرفع قبل إلغاء المفتاح القديم.
 
-To learn more about Next.js, take a look at the following resources:
+## حدود الخدمة
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+- الرفع بكود خاص، والقراءة عامة بلا مصادقة. الملفات تحمل أسماء عشوائية. تظهر الملفات في سجل Git حتى عند حذفها من أحدث إصدار. لا ترفع بيانات شخصية أو سرية. لا يتم إخفاء بيانات المؤلف التي يضيفها GitHub إلى عمليات الحفظ.
+- تُحفظ نسخة دائمة في Blob أو على قرص الخادم لخدمة الرابط المباشر بنوع MIME الصحيح وطلبات Range وCORS، ونسخة على GitHub برابط مرتبط بالإصدار. لا يُستخدم GitHub لتقديم زيارات المتجر. حذف نسخة التخزين يعطّل رابط المتجر بعد انتهاء التخزين المؤقت.
+- حد الملف 25 MiB وSVG ثابت حتى 2 MiB. راجع app/upload/formats.ts للصيغ. فحص التوقيع والبنية ليس فحص فيروسات أو ضمانًا لتوافق الترميز مع سلة. استخدم MP4 بترميز متوافق مع المتصفح. لا توجد عملية تحويل فيديو.
+- نسخة تشغيل واحدة، رفع واحد في نفس الوقت، و20 محاولة في الساعة لكل كود في ذاكرة العملية. يعاد ضبط العدّاد بعد إعادة التشغيل. وزّع الأكواد على عملاء موثوقين فقط. راقب مساحة القرص وحجم مستودع GitHub وحركة البيانات، وأضف تقييد طلبات عند الوكيل قبل توسعة الخدمة. عند نمو الفيديوهات استخدم تخزين كائنات مخصصًا.
+- التحقق المحلي بدون أسرار حقيقية يتم عبر `npm ci` ثم `npm run typecheck` و`npm run lint` و`npm test` و`npm run build` و`npm start`. للتطوير شغّل `npm run dev`. تحاكي الاختبارات GitHub ولا تنشر ملفات.

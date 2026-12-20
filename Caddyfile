@@ -1,0 +1,10 @@
+themechic.com {
+    request_body /api/upload* {
+        max_size 25MiB
+    }
+    header {
+        X-Content-Type-Options nosniff
+        Referrer-Policy strict-origin-when-cross-origin
+    }
+    reverse_proxy site:3000
+}
