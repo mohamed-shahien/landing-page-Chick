@@ -1,8 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtemp, readdir, unlink, rmdir } from 'node:fs/promises';
-import path from 'node:path';
-import { tmpdir } from 'node:os';
+import { POST } from '../app/api/upload/route';
+import { maxBytes, partBytes } from '../app/upload/formats';
+
 import { validContent } from '../app/api/upload/validate';
 
 const svg = '<svg xmlns="http://www.w3.org/2000/svg"><circle r="2"/></svg>';
@@ -25,91 +25,99 @@ test('rejects active SVG, fake video and invalid GLB', () => {
   assert.equal(validContent(glb, 'glb'), true);
 });
 
-test('authorized upload, public repository, direct links and byte ranges', async t => {
-  const dir = await mkdtemp(path.join(tmpdir(), 'chic-test-'));
-  t.after(async () => {
-    for (const name of await readdir(dir)) await unlink(path.join(dir, name));
-    await rmdir(dir);
-  });
-  process.env.MEDIA_DIR = dir;
-  delete process.env.VERCEL;
-  delete process.env.BLOB_READ_WRITE_TOKEN;
+const code = 'test-only-123456789';
+const repo = 'test-owner/test-assets';
+const endpoint = 'https://api.github.com/repos/' + repo;
+const sha = 'a'.repeat(40);
+
+function send(bytes: Uint8Array, format: string, size = bytes.length, ticket = '', key = code) {
   process.env.ASSETS_GITHUB_TOKEN = 'fake-test-token';
-  const repo = 'test-owner/test-assets';
   process.env.ASSETS_GITHUB_REPO = repo;
-  const code = 'test-only-123456789';
   process.env.UPLOAD_CODES = code;
-  const { POST } = await import('../app/api/upload/route');
-  const { GET } = await import('../app/media/[name]/route');
-  const upload = (key = code, body = svg, size = body.length) => POST(new Request('https://themechic.com/api/upload', {
-    method: 'POST', body,
-    headers: { 'x-upload-code': key, 'x-file-format': 'svg', 'content-length': String(size) },
+  return POST(new Request('https://themechic.com/api/upload', {
+    method: 'POST', body: new Uint8Array(bytes),
+    headers: {
+      'x-upload-code': key, 'x-file-format': format, 'content-length': String(bytes.length),
+      'x-file-size': String(size), 'x-upload-ticket': ticket,
+    },
   }));
+}
+
+test('publishes only to the public asset repository and returns a single raw link', async t => {
+  const body = Buffer.from(svg);
   let isPrivate = true;
-  const sha = 'a'.repeat(40);
   const mock = t.mock.method(globalThis, 'fetch', async (url: string, init: RequestInit) => {
     assert.equal(new Headers(init.headers).get('authorization'), 'Bearer fake-test-token');
     if (init.method !== 'PUT') {
-      assert.equal(url, 'https://api.github.com/repos/' + repo);
+      assert.equal(url, endpoint);
       return Response.json({ full_name: repo, private: isPrivate });
     }
-    assert.ok(url.startsWith('https://api.github.com/repos/' + repo + '/contents/uploads/'));
-    assert.equal(JSON.parse(String(init.body)).content, Buffer.from(svg).toString('base64'));
+    assert.ok(url.startsWith(endpoint + '/contents/uploads/'));
+    assert.equal(JSON.parse(String(init.body)).content, body.toString('base64'));
     return Response.json({ commit: { sha } }, { status: 201 });
   });
-  assert.equal((await upload('wrong')).status, 401);
-  assert.equal((await upload(code, svg, 26 * 1024 ** 2)).status, 413);
-  assert.equal((await upload(code, 'not an svg file')).status, 422);
+  assert.equal((await send(body, 'svg', body.length, '', 'wrong')).status, 401);
+  assert.equal((await send(body, 'mp4', maxBytes + 1)).status, 413);
+  assert.equal((await send(Buffer.from('not an svg file'), 'svg')).status, 422);
   assert.equal(mock.mock.callCount(), 0);
-  assert.equal((await upload()).status, 502);
-  assert.deepEqual(await readdir(dir), []);
+  assert.equal((await send(body, 'svg')).status, 502);
   isPrivate = false;
-  const response = await upload();
+  const response = await send(body, 'svg');
   assert.equal(response.status, 201);
-  const links = await response.json();
-  const name = path.basename(links.path);
-  assert.equal(links.github, 'https://raw.githubusercontent.com/' + repo + '/' + sha + '/uploads/' + name);
-  assert.deepEqual(await readdir(dir), [name]);
-  const read = (range?: string) => GET(new Request('https://themechic.com' + links.path, {
-    headers: range ? { range } : {},
-  }), { params: Promise.resolve({ name }) });
-  const full = await read();
-  assert.equal(full.headers.get('content-type'), 'image/svg+xml');
-  assert.equal(full.headers.get('access-control-allow-origin'), '*');
-  assert.equal(await full.text(), svg);
-  const partial = await read('bytes=0-3');
-  assert.equal(partial.status, 206);
-  assert.equal(await partial.text(), '<svg');
-  assert.equal((await read('bytes=9999-')).status, 416);
+  const result = await response.json();
+  assert.deepEqual(Object.keys(result), ['github']);
+  assert.ok(result.github.startsWith('https://raw.githubusercontent.com/' + repo + '/' + sha + '/uploads/'));
+  assert.ok(result.github.endsWith('.svg'));
 });
 
-test('Vercel requires storage and issues scoped upload tickets for large files', async () => {
-  process.env.VERCEL = '1';
-  process.env.ASSETS_GITHUB_REPO = 'test-owner/test-assets';
-  process.env.ASSETS_GITHUB_TOKEN = 'test-github-token';
-  const code = 'test-only-123456789';
-  process.env.UPLOAD_CODES = code;
-  delete process.env.BLOB_READ_WRITE_TOKEN;
-  const { POST } = await import('../app/api/upload/route');
-  const { getPayloadFromClientToken } = await import('@vercel/blob/client');
-  const prepare = (key = code) => POST(new Request('https://themechic.com/api/upload', {
-    method: 'POST',
-    headers: {
-      'x-upload-step': 'prepare', 'x-upload-code': key, 'x-file-format': 'mp4',
-      'x-file-size': String(25 * 1024 * 1024),
-    },
-  }));
-  assert.equal((await prepare()).status, 503);
-  process.env.BLOB_READ_WRITE_TOKEN = ['vercel', 'blob', 'rw', 'teststore', 'testsecret'].join('_');
-  assert.equal((await prepare('bad')).status, 401);
-  const response = await prepare();
-  assert.equal(response.status, 200);
-  const ticket = await response.json();
-  assert.match(ticket.pathname, /^pending\/0\/[a-f0-9-]{36}\.mp4$/);
-  assert.equal(JSON.stringify(ticket).includes('testsecret'), false);
-  const payload = getPayloadFromClientToken(ticket.clientToken);
-  assert.equal(payload.maximumSizeInBytes, 25 * 1024 * 1024);
-  assert.deepEqual(payload.allowedContentTypes, ['video/mp4']);
-  assert.equal(payload.allowOverwrite, false);
-  assert.equal(payload.ttlDays, 1);
+test('25 MiB multipart upload preserves bytes and rejects altered or incomplete sessions', async t => {
+  const video = Buffer.alloc(maxBytes);
+  video.writeUInt32BE(24);
+  video.write('ftypisom', 4);
+  for (let i = partBytes; i < maxBytes; i += partBytes) video[i] = i / partBytes;
+  const objects = new Map<string, Buffer>();
+  let commits = 0;
+  t.mock.method(globalThis, 'fetch', async (url: string, init: RequestInit) => {
+    if (url === endpoint) return Response.json({ full_name: repo, private: false });
+    if (url === endpoint + '/git/blobs' && init.method === 'POST') {
+      const id = String(objects.size + 1).padStart(40, '0');
+      const bytes = Buffer.from(JSON.parse(String(init.body)).content, 'base64');
+      assert.equal(bytes.length, partBytes + 28);
+      assert.equal(bytes.includes('ftypisom'), false);
+      objects.set(id, bytes);
+      return Response.json({ sha: id }, { status: 201 });
+    }
+    if (url.startsWith(endpoint + '/git/blobs/')) {
+      const bytes = objects.get(url.slice(-40))!;
+      return new Response(new Uint8Array(bytes));
+    }
+    assert.equal(init.method, 'PUT');
+    assert.ok(url.startsWith(endpoint + '/contents/uploads/'));
+    const data = Buffer.from(JSON.parse(String(init.body)).content, 'base64');
+    assert.ok(data.equals(video));
+    commits++;
+    return Response.json({ commit: { sha } }, { status: 201 });
+  });
+  let ticket = '';
+  for (let offset = 0; offset < maxBytes; offset += partBytes) {
+    const chunk = video.subarray(offset, offset + partBytes);
+    if (ticket) {
+      assert.equal((await send(chunk, 'mp4', maxBytes, 'bad' + ticket)).status, 400);
+      assert.equal((await send(chunk, 'webm', maxBytes, ticket)).status, 400);
+      assert.equal((await send(chunk.subarray(1), 'mp4', maxBytes, ticket)).status, 400);
+    }
+    const response = await send(chunk, 'mp4', maxBytes, ticket);
+    if (offset + chunk.length < maxBytes) {
+      assert.equal(response.status, 202);
+      ticket = (await response.json()).ticket;
+      assert.ok(ticket && !ticket.includes('fake-test-token'));
+    } else {
+      assert.equal(response.status, 201);
+      const result = await response.json();
+      assert.deepEqual(Object.keys(result), ['github']);
+      assert.ok(result.github.endsWith('.mp4'));
+    }
+  }
+  assert.equal(objects.size, 6);
+  assert.equal(commits, 1);
 });

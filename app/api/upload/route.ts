@@ -1,17 +1,12 @@
 import { randomUUID, timingSafeEqual } from 'node:crypto';
-import { mkdir, rename, rm, writeFile } from 'node:fs/promises';
-import path from 'node:path';
-import { mediaDir } from '../../storage';
-import { formatOf, maxBytes } from '../../upload/formats';
+import { formatOf, maxBytes, partBytes } from '../../upload/formats';
 import { validContent } from './validate';
-import { del, get, put } from '@vercel/blob';
-import { generateClientTokenFromReadWriteToken } from '@vercel/blob/client';
-import { formats } from '../../upload/formats';
+import { uploadSession } from './parts';
 
 export const runtime = 'nodejs';
-export const maxDuration = 120;
+export const maxDuration = 180;
 const attempts = new Map<number, number[]>();
-let busy = false;
+
 
 function error(status: number, message: string) {
   return Response.json({ error: message }, { status });
@@ -36,50 +31,38 @@ export async function POST(request: Request) {
   if (index < 0) return error(401, 'كود الرفع غير صحيح. راجعه وحاول مرة أخرى.');
   const ext = formatOf(request.headers.get('x-file-format') ?? '');
   if (!ext) return error(415, 'صيغة الملف غير مدعومة.');
-  const cloud = Boolean(process.env.BLOB_READ_WRITE_TOKEN);
-  if (!cloud && process.env.VERCEL === '1') return error(503, 'مساحة تخزين الملفات غير متصلة. تواصل مع الدعم.');
-  const prepare = request.headers.get('x-upload-step') === 'prepare';
-  const pending = request.headers.get('x-upload-id');
-  if (pending && (!cloud || !/^[a-f0-9-]{36}$/.test(pending))) return error(400, 'معرّف رفع غير صالح.');
-  const size = Number(request.headers.get(pending || prepare ? 'x-file-size' : 'content-length'));
-  if (!Number.isInteger(size) || size <= 0 || size > maxBytes || (ext === 'svg' && size > 2097152)) {
-    return error(413, 'الملف فارغ أو يتجاوز 25 ميجابايت.');
+  const length = Number(request.headers.get('content-length'));
+  const size = Number(request.headers.get('x-file-size') ?? length);
+  if (!request.body || !Number.isSafeInteger(size) || size <= 0 || size > maxBytes ||
+      length <= 0 || length > partBytes || (ext === 'svg' && size > 2097152)) {
+    return error(413, 'حجم الملف غير صالح أو أكبر من الحد المسموح.');
   }
 
-  const now = Date.now();
-  const bucket = prepare ? -index - 1 : index;
-  const recent = (attempts.get(bucket) ?? []).filter(time => time > now - 3600000);
-  if (recent.length >= 20) return error(429, 'وصلت إلى حد الرفع في الساعة. حاول لاحقًا.');
-  if (prepare) {
-    if (!cloud) return Response.json({ local: true });
-    attempts.set(bucket, [...recent, now]);
-    const id = randomUUID();
-    const pathname = 'pending/' + index + '/' + id + '.' + ext;
-    const clientToken = await generateClientTokenFromReadWriteToken({
-      pathname, maximumSizeInBytes: size, allowedContentTypes: [formats[ext]],
-      validUntil: now + 600000, addRandomSuffix: false, allowOverwrite: false, ttlDays: 1,
-    });
-    return Response.json({ id, pathname, clientToken }, { headers: { 'Cache-Control': 'no-store' } });
-  }
-  // Serialize writes to the same Git branch and bound peak memory per instance.
-  if (busy) return error(429, 'هناك ملف قيد الرفع. حاول بعد قليل.');
-  busy = true;
-  attempts.set(bucket, [...recent, now]);
-  const name = randomUUID() + '.' + ext;
-  const temp = path.join(mediaDir, name + '.part');
-  const staged = pending ? 'pending/' + index + '/' + pending + '.' + ext : null;
-  let cleanup: string | undefined;
+  const ticket = request.headers.get('x-upload-ticket');
+  let session;
   try {
-    let data: Buffer;
-    if (staged) {
-      const blob = await get(staged, { access: 'private', useCache: false });
-      if (!blob || blob.statusCode !== 200 || blob.blob.size !== size) {
-        return error(422, 'لم يكتمل رفع الملف. حاول مجددًا.');
-      }
-      data = Buffer.from(await new Response(blob.stream).arrayBuffer());
-    } else {
-      data = Buffer.from(await request.arrayBuffer());
+    session = uploadSession(token, codes[index], repo, ext, size, ticket);
+  } catch {
+    return error(400, 'انتهت جلسة الرفع أو تغيّرت بيانات الملف. ابدأ الرفع مجددًا.');
+  }
+  if (length !== Math.min(partBytes, session.remaining)) return error(400, 'حجم الجزء غير صحيح.');
+
+  const now = Date.now();
+  // Separate limits for starting uploads and resuming a ticket on this instance.
+  const bucket = ticket ? -index - 1 : index;
+  const recent = (attempts.get(bucket) ?? []).filter(time => time > now - 3600000);
+  if (recent.length >= (ticket ? 120 : 20)) return error(429, 'وصلت إلى حد الرفع في الساعة. حاول لاحقًا.');
+  attempts.set(bucket, [...recent, now]);
+
+  try {
+    const part = Buffer.from(await request.arrayBuffer());
+    if (part.length !== length) return error(400, 'لم يكتمل إرسال الملف.');
+    if (session.remaining > partBytes) {
+      return Response.json({ ticket: await session.append(part) }, {
+        status: 202, headers: { 'Cache-Control': 'no-store' },
+      });
     }
+    const data = await session.assemble(part);
     if (data.length !== size || !validContent(data, ext)) {
       return error(422, ext === 'svg' ? 'استخدم SVG ثابتًا حتى 2 ميجابايت، بدون أكواد أو أنماط CSS أو روابط خارجية.' :
         'محتوى الملف لا يطابق الصيغة المدعومة. تحقق من الملف وأعد تصديره.');
@@ -98,15 +81,7 @@ export async function POST(request: Request) {
         metadata.full_name?.toLowerCase() !== repo.toLowerCase()) {
       return error(502, 'مستودع الملفات غير متاح. تواصل مع الدعم.');
     }
-    if (cloud) {
-      const saved = await put('media/' + name, data, {
-        access: 'private', contentType: formats[ext], addRandomSuffix: false,
-      });
-      cleanup = saved.url;
-    } else {
-      await mkdir(mediaDir, { recursive: true });
-      await writeFile(temp, data, { flag: 'wx' });
-    }
+    const name = randomUUID() + '.' + ext;
     const file = 'uploads/' + name;
     const result = await fetch(endpoint + '/contents/' + file, {
       method: 'PUT',
@@ -124,18 +99,10 @@ export async function POST(request: Request) {
     }
     const { commit } = await result.json();
     if (!/^[a-f0-9]{40}$/.test(commit?.sha)) throw new Error('Invalid commit');
-    if (!cloud) await rename(temp, path.join(/* turbopackIgnore: true */ mediaDir, name));
-    cleanup = undefined;
     return Response.json({
-      path: '/media/' + name,
       github: 'https://raw.githubusercontent.com/' + repo + '/' + commit.sha + '/' + file,
     }, { status: 201 });
   } catch {
     return error(503, 'تعذّر إتمام الرفع. حاول مرة أخرى أو تواصل مع الدعم.');
-  } finally {
-    busy = false;
-    if (!cloud) await rm(temp, { force: true }).catch(() => {});
-    if (cleanup) await del(cleanup).catch(() => console.error('Blob rollback failed'));
-    if (staged) await del(staged).catch(() => console.error('Pending blob cleanup failed'));
   }
 }

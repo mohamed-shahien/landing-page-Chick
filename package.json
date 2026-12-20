@@ -2,7 +2,9 @@
   "name": "chic",
   "version": "0.1.0",
   "private": true,
-  "engines": { "node": "24.x" },
+  "engines": {
+    "node": "24.x"
+  },
   "scripts": {
     "test": "tsx --test tests/upload.test.ts",
     "dev": "next dev",
@@ -13,7 +15,6 @@
   },
   "dependencies": {
     "@fontsource/ibm-plex-sans-arabic": "^5",
-    "@vercel/blob": "^3.0.0",
     "framer-motion": "^12",
     "lucide-react": "^1.94.0",
     "next": "16.5.3",

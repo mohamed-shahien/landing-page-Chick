@@ -2,40 +2,33 @@
 
 import { useRef, useState, type FormEvent } from 'react';
 import { ArrowUpLeft, Check, CloudUpload, Copy, FileCheck2, Globe2, KeyRound, Link2, X } from 'lucide-react';
-import { formatOf, formats, maxBytes } from './formats';
+import { formatOf, formats, maxBytes, partBytes } from './formats';
 import styles from './upload.module.css';
 
-type Links = { direct: string; github: string };
-
-function Result({ links, reset }: { links: Links; reset: () => void }) {
-  const [copied, setCopied] = useState('');
-  async function copy(url: string, field: HTMLInputElement | null) {
+function Result({ url, reset }: { url: string; reset: () => void }) {
+  const field = useRef<HTMLInputElement>(null);
+  const [message, setMessage] = useState('');
+  async function copy() {
     try {
       await navigator.clipboard.writeText(url);
-      setCopied(url);
+      setMessage('تم نسخ الرابط');
     } catch {
-      field?.select();
-      setCopied('manual');
+      field.current?.select();
+      setMessage('حدّد الرابط وانسخه يدويًا.');
     }
   }
   return (
     <div className={styles.panel} role="status">
       <h2 className="flex items-center gap-3"><Check className="text-teal-300" />تم رفع الملف</h2>
       <p className="mb-6 text-slate-300">انسخ الرابط المباشر والصقه في حقل الرابط على سلة.</p>
-      {([['رابط المتجر المباشر', links.direct], ['رابط GitHub المباشر', links.github]] as const).map(([label, url]) =>
-        <div key={url} className="mb-5">
-          <label className="text-sm" htmlFor={label === 'رابط المتجر المباشر' ? 'direct' : 'github'}>{label}</label>
-          <div className={styles.field}>
-            <Link2 size={18} />
-            <input id={url === links.direct ? 'direct' : 'github'} dir="ltr" readOnly value={url} onFocus={e => e.target.select()} />
-            <button type="button" aria-label={'نسخ ' + label} onClick={e => copy(url, e.currentTarget.parentElement?.querySelector('input') ?? null)}>
-              {copied === url ? <Check /> : <Copy size={19} />}
-            </button>
-          </div>
-        </div>
-      )}
-      {copied && <p>{copied === 'manual' ? 'حدّد الرابط وانسخه يدويًا.' : 'تم نسخ الرابط'}</p>}
-      <a className="inline-flex items-center gap-2 text-cyan-200" href={links.direct} target="_blank" rel="noopener noreferrer">فتح الملف <ArrowUpLeft size={17}/></a>
+      <label className="text-sm" htmlFor="github">رابط GitHub المباشر</label>
+      <div className={styles.field}>
+        <Link2 size={18} />
+        <input id="github" ref={field} dir="ltr" readOnly value={url} onFocus={e => e.target.select()} />
+        <button type="button" aria-label="نسخ رابط GitHub المباشر" onClick={copy}><Copy size={19} /></button>
+      </div>
+      {message && <p>{message}</p>}
+      <a className="mt-5 inline-flex items-center gap-2 text-cyan-200" href={url} target="_blank" rel="noopener noreferrer">فتح الملف <ArrowUpLeft size={17}/></a>
       <button className={styles.action} onClick={reset}>رفع ملف آخر</button>
     </div>
   );
@@ -48,9 +41,9 @@ export default function UploadForm() {
   const [drag, setDrag] = useState(false);
   const [progress, setProgress] = useState<number>();
   const [error, setError] = useState('');
-  const [links, setLinks] = useState<Links>();
+  const [url, setUrl] = useState<string>();
   const busy = progress !== undefined;
-  const request = useRef<AbortController | XMLHttpRequest | null>(null);
+  const request = useRef<XMLHttpRequest | null>(null);
 
   function select(files: FileList | null) {
     if (busy || !files?.length) return;
@@ -71,66 +64,49 @@ export default function UploadForm() {
     if (!/^[!-~]{16,128}$/.test(code.trim())) return setError('تحقق من كود الرفع الذي استلمته من الدعم.');
     setError('');
     setProgress(0);
-    const controller = new AbortController();
-    request.current = controller;
     const ext = formatOf(file.name)!;
-    const headers = {
-      'X-Upload-Code': code.trim(), 'X-File-Format': ext, 'X-File-Size': String(file.size),
-    };
+    let ticket = '';
     try {
-      const init = await fetch('/api/upload', {
-        method: 'POST', headers: { ...headers, 'X-Upload-Step': 'prepare' }, signal: controller.signal,
-      });
-      const ticket = await init.json();
-      if (!init.ok) {
-        setError(ticket.error || 'تعذّر بدء الرفع.');
-        setProgress(undefined);
-        return;
-      }
-      if (!ticket.local) {
-        const { put } = await import('@vercel/blob/client');
-        await put(ticket.pathname, file, {
-          access: 'private', token: ticket.clientToken, contentType: formats[ext],
-          abortSignal: controller.signal,
-          onUploadProgress: ({ percentage }) => setProgress(Math.floor(percentage)),
+      for (let offset = 0; offset < file.size; offset += partBytes) {
+        const xhr = new XMLHttpRequest();
+        request.current = xhr;
+        xhr.open('POST', '/api/upload');
+        xhr.responseType = 'json';
+        xhr.timeout = 210000;
+        xhr.setRequestHeader('X-Upload-Code', code.trim());
+        xhr.setRequestHeader('X-File-Format', ext);
+        xhr.setRequestHeader('X-File-Size', String(file.size));
+        if (ticket) xhr.setRequestHeader('X-Upload-Ticket', ticket);
+        xhr.upload.onprogress = e => setProgress(Math.floor((offset + e.loaded) * 100 / file.size));
+        await new Promise<void>((resolve, reject) => {
+          xhr.onload = () => resolve();
+          xhr.onerror = xhr.ontimeout = () => reject(new Error('connection'));
+          xhr.onabort = () => reject(new DOMException('Cancelled', 'AbortError'));
+          xhr.send(file.slice(offset, offset + partBytes));
         });
-        setProgress(100);
-        const result = await fetch('/api/upload', {
-          method: 'POST', headers: { ...headers, 'X-Upload-Id': ticket.id }, signal: controller.signal,
-        });
-        const data = await result.json();
-        if (result.status === 201 && data.path && data.github) {
-          setLinks({ direct: location.origin + data.path, github: data.github });
+        if (xhr.status === 201 && xhr.response?.github) {
+          setUrl(xhr.response.github);
           setFile(undefined);
-        } else setError(data.error || 'تعذّر إتمام الرفع.');
-        setProgress(undefined);
-        return;
+          return;
+        }
+        if (xhr.status !== 202 || !xhr.response?.ticket) {
+          setError(xhr.response?.error || 'تعذّر رفع الملف. حاول مجددًا.');
+          return;
+        }
+        ticket = xhr.response.ticket;
       }
-    } catch {
-      if (!controller.signal.aborted) setError('تعذّر الاتصال بخدمة الرفع. حاول مرة أخرى.');
+      setError('لم يكتمل الرفع. حاول مجددًا.');
+    } catch (err) {
+      if (!(err instanceof DOMException && err.name === 'AbortError')) {
+        setError('تعذّر الاتصال بخدمة الرفع. حاول مرة أخرى.');
+      }
+    } finally {
       setProgress(undefined);
-      return;
+      request.current = null;
     }
-    const xhr = new XMLHttpRequest();
-    request.current = xhr;
-    xhr.open('POST', '/api/upload');
-    xhr.responseType = 'json';
-    xhr.timeout = 180000;
-    xhr.setRequestHeader('X-Upload-Code', code.trim());
-    xhr.setRequestHeader('X-File-Format', formatOf(file.name)!);
-    xhr.upload.onprogress = e => { if (e.lengthComputable) setProgress(Math.floor(e.loaded * 100 / e.total)); };
-    xhr.onload = () => {
-      if (xhr.status === 201 && xhr.response?.path && xhr.response?.github) {
-        setLinks({ direct: location.origin + xhr.response.path, github: xhr.response.github });
-        setFile(undefined);
-      } else setError(xhr.response?.error || 'تعذّر الرفع. تحقق من حجم الملف وحاول مرة أخرى.');
-    };
-    xhr.onerror = xhr.ontimeout = () => setError('انقطع الاتصال. تحقق من الإنترنت وحاول مرة أخرى.');
-    xhr.onloadend = () => { setProgress(undefined); request.current = null; };
-    xhr.send(file);
   }
 
-  if (links) return <Result links={links} reset={() => setLinks(undefined)} />;
+  if (url) return <Result url={url} reset={() => setUrl(undefined)} />;
   return (
     <form className={styles.panel} onSubmit={submit}>
       <h2>رفع ملف</h2>

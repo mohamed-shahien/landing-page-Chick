@@ -8,12 +8,12 @@ RUN npm run typecheck && npm run lint && npm test && npm run build && npm prune 
 
 FROM node:24-bookworm-slim
 WORKDIR /app
-ENV NODE_ENV=production NEXT_TELEMETRY_DISABLED=1 MEDIA_DIR=/data/media
+ENV NODE_ENV=production NEXT_TELEMETRY_DISABLED=1
 COPY --from=build /app/package*.json ./
 COPY --from=build /app/node_modules ./node_modules
 COPY --from=build /app/.next ./.next
 COPY --from=build /app/public ./public
-RUN mkdir -p /data/media && chown -R node:node /data/media .next
+RUN chown -R node:node .next
 USER node
 EXPOSE 3000
 CMD ["npm","start"]

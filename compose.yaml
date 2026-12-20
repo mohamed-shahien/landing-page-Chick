@@ -6,8 +6,6 @@ services:
       ASSETS_GITHUB_REPO: ${ASSETS_GITHUB_REPO:?Set ASSETS_GITHUB_REPO}
       ASSETS_GITHUB_TOKEN: ${ASSETS_GITHUB_TOKEN:?Set ASSETS_GITHUB_TOKEN}
       UPLOAD_CODES: ${UPLOAD_CODES:?Set UPLOAD_CODES}
-    volumes:
-      - media:/data/media
   proxy:
     image: caddy:2-alpine
     restart: unless-stopped
@@ -20,5 +18,4 @@ services:
     depends_on:
       - site
 volumes:
-  media:
   certificates:
