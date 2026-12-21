@@ -464,16 +464,19 @@ button:disabled {
   font-weight: 600;
   font-size: 14px;
 }
-.contact small {
-  margin-inline-start: auto;
-  color: var(--secondary);
-  font-weight: 400;
-  font-size: 13px;
+.phoneRow {
+  display: grid;
+  grid-template-columns: 44% 1fr;
+  gap: 6px;
+}
+.contact select {
+  height: 56px;
 }
 .contact .wide {
   grid-column: 1/-1;
 }
 .contact input,
+.contact select,
 .contact textarea {
   display: block;
   width: 100%;
@@ -489,7 +492,7 @@ button:disabled {
   resize: vertical;
   min-height: 120px;
 }
-.contact :is(input, textarea):focus {
+.contact :is(input, textarea, select):focus {
   border-color: var(--ink);
   outline: 1px solid var(--ink);
   outline-offset: 0;

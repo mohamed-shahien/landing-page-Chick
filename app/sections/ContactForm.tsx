@@ -2,57 +2,62 @@
 
 import { useState, type FormEvent } from 'react';
 import { ArrowUpLeft, Check, LoaderCircle } from 'lucide-react';
+import { COUNTRY_CODES } from '../../data/country-codes';
+import { services } from '../../data/services';
 
 export default function ContactForm() {
-  const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle');
-  const [length, setLength] = useState(0);
-  async function handleSubmit(e: FormEvent<HTMLFormElement>) {
-    e.preventDefault();
-    if (status === 'sending') return;
-    const form = e.currentTarget;
-    const values = new FormData(form);
-    const formURL =
-      'https://docs.google.com/forms/u/0/d/e/1FAIpQLSe2Y40a_hx36UM0WmvXmcZkT19Y58j_A6hejWkM0uyt4ci2nw/formResponse';
-    const formBody = new URLSearchParams();
-    formBody.append('entry.25397604', String(values.get('name')).trim());
-    formBody.append('entry.838003227', String(values.get('email')).trim());
-    formBody.append('entry.1467162486', String(values.get('store')).trim());
-    formBody.append('entry.2108675564', String(values.get('message')).trim());
+  const [sending, setSending] = useState(false);
+  const [sent, setSent] = useState(false);
+  const [error, setError] = useState('');
+  const [other, setOther] = useState(false);
 
-    setStatus('sending');
+  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    if (sending) return;
+    const values = Object.fromEntries(new FormData(event.currentTarget));
+    setSending(true);
+    setError('');
     try {
-      await fetch(formURL, {
+      const response = await fetch('/api/inquiries', {
         method: 'POST',
-        mode: 'no-cors',
-        body: formBody,
-        signal: AbortSignal.timeout(20000),
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(values),
       });
-      setStatus('sent');
+      if (response.status === 429)
+        return setError('وصلت الطلبات للحد المسموح. جرّب لاحقًا أو تواصل عبر واتساب.');
+      if (response.status === 400)
+        return setError('راجع بيانات التواصل وتأكد أن تفاصيل المشروع لا تقل عن 10 أحرف.');
+      if (!response.ok || !(await response.json()).success) throw new Error();
+      setSent(true);
     } catch {
-      setStatus('error');
+      setError('تعذّر تأكيد استلام الطلب. تحقّق من اتصالك أو تواصل معنا عبر واتساب.');
+    } finally {
+      setSending(false);
     }
   }
-  if (status === 'sent')
+
+  if (sent)
     return (
       <div className="receipt" role="status">
         <Check />
-        <h3>شكرًا لتواصلك</h3>
-        <p>أرسلنا طلبك إلى نموذج الدعم. إذا احتجت متابعة سريعة، تواصل معنا عبر واتساب.</p>
+        <h3>استلمنا طلبك</h3>
+        <p>شكرًا لمشاركة تفاصيل مشروعك مع استوديو مريم.</p>
         <button
           className="btn"
           onClick={() => {
-            setLength(0);
-            setStatus('idle');
+            setOther(false);
+            setSent(false);
           }}
         >
-          رسالة جديدة
+          طلب جديد
         </button>
       </div>
     );
+
   return (
     <form onSubmit={handleSubmit}>
       <label>
-        الاسم الكامل
+        الاسم
         <input name="name" autoComplete="name" placeholder="اسمك الكامل" pattern=".*\S.*" required />
       </label>
       <label>
@@ -60,45 +65,98 @@ export default function ContactForm() {
         <input
           name="email"
           type="email"
-          dir="ltr"
           autoComplete="email"
-          placeholder="name@example.com"
+          dir="ltr"
+          placeholder="you@example.com"
           required
         />
       </label>
-      <label className="wide">
-        اسم المتجر أو رابطه
-        <input name="store" dir="auto" placeholder="متجرك على سلة" pattern=".*\S.*" required />
+      <div>
+        <label htmlFor="phone">رقم الهاتف</label>
+        <div className="phoneRow" dir="ltr">
+          <select name="country" aria-label="مفتاح الدولة" defaultValue="+966">
+            {COUNTRY_CODES.map((c) => (
+              <option key={c.nameEn} value={c.code}>
+                {c.flag} {c.code} {c.nameAr}
+              </option>
+            ))}
+          </select>
+          <input
+            id="phone"
+            type="tel"
+            name="phone"
+            autoComplete="tel-national"
+            minLength={5}
+            placeholder="50 000 0000"
+            required
+          />
+        </div>
+      </div>
+      <label>
+        الخدمة
+        <select
+          name="service"
+          defaultValue=""
+          required
+          onChange={(e) => setOther(e.target.value === 'Other')}
+        >
+          <option value="" disabled>
+            اختر خدمة
+          </option>
+          {services.map(([value, title]) => (
+            <option key={value} value={value}>
+              {title}
+            </option>
+          ))}
+        </select>
+      </label>
+      {other && (
+        <label className="wide">
+          تفاصيل الخدمة
+          <input
+            name="serviceOther"
+            placeholder="ما نوع الخدمة التي تحتاجها؟"
+            pattern=".*\S.*"
+            required
+          />
+        </label>
+      )}
+      <label>
+        الميزانية المتوقعة
+        <input name="budget" placeholder="أدخل ميزانيتك" pattern=".*\S.*" required />
+      </label>
+      <label>
+        المدة (اختياري)
+        <input name="timeline" placeholder="أدخل الفترة الزمنية" />
       </label>
       <label className="wide">
-        <span className="row">
-          رسالتك <small dir="ltr">{length} / 1500</small>
-        </span>
+        تفاصيل المشروع
         <textarea
           name="message"
           rows={5}
-          placeholder="اذكر اسم القسم وما الذي ترغب في تعديله…"
-          maxLength={1500}
-          onChange={(e) => {
-            setLength(e.target.value.length);
-            e.target.setCustomValidity(e.target.value.trim() ? '' : 'اكتب رسالتك أولًا');
-          }}
+          minLength={10}
           required
+          placeholder="حدثني عن مشروعك وأهدافك وأي مراجع…"
+          onChange={(e) =>
+            e.target.setCustomValidity(
+              e.target.value.trim().length < 10 ? 'اكتب 10 أحرف على الأقل.' : '',
+            )
+          }
         />
       </label>
-      {status === 'error' && (
-        <p className="error wide" role="alert">
-          تعذّر تأكيد الإرسال. تحقّق من اتصالك أو تواصل عبر واتساب.
+      {error && (
+        <p className="wide error" role="alert">
+          {error}
         </p>
       )}
-      <button className="btn wide" disabled={status === 'sending'}>
-        {status === 'sending' ? (
+      <button className="btn wide" disabled={sending}>
+        {sending ? (
           <>
             جارٍ الإرسال <LoaderCircle />
           </>
         ) : (
           <>
-            إرسال الرسالة <ArrowUpLeft />
+            إرسال الطلب <ArrowUpLeft />
           </>
         )}
       </button>

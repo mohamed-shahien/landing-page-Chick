@@ -159,7 +159,10 @@ export default function Home() {
             CHIC / SUPPORT
           </div>
           <h2 id="contactTitle">كيف نقدر نساعدك؟</h2>
-          <p>عندك سؤال عن تخصيص ثيم شيك؟ أرسل لنا تفاصيله واسم متجرك على سلة عشان نقدر نساعدك.</p>
+          <p>
+            اختر الخدمة وشاركنا تفاصيل مشروعك. يصل طلبك مباشرة إلى استوديو مريم، وللدعم الخاص بثيم شيك
+            تواصل معنا عبر واتساب.
+          </p>
           <a className="btn light" href={site.support}>
             <MessageCircle /> تواصل عبر واتساب <ArrowUpLeft />
           </a>
