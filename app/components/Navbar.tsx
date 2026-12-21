@@ -11,6 +11,7 @@ const routes = [
   ['/guide', 'دليل التجار'],
   ['/guide?library=prompts', 'برومبتات الصور'],
   ['/upload', 'رفع الملفات'],
+  ['/#contact', 'تواصل معنا'],
 ];
 
 function Routes({ close, current }: { close: () => void; current?: string }) {

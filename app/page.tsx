@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { ArrowLeft, ArrowUpLeft, Plus } from 'lucide-react';
+import { ArrowLeft, ArrowUpLeft, Plus, MessageCircle, UploadCloud, Images } from 'lucide-react';
 import { site } from '../data/site';
 import { guideUrl } from '../data/types';
 import stats from '../data/stats.json';
@@ -111,10 +111,16 @@ export default function Home() {
         </div>
       </section>
       <section className="wrap block">
-        <h2>خصّص صفحات متجرك</h2>
+        <div className="row sectionTitle">
+          <h2>خصّص صفحات متجرك</h2>
+          <Link className="row" href={guideUrl('global-settings')}>
+            الإعدادات العامة <ArrowLeft />
+          </Link>
+        </div>
         <div className="pages">
           {catalog.slice(stats.components + 1).map((e, i) => (
             <Link key={e.slug} href={guideUrl(e.slug)}>
+              <img className="pageThumb" width="880" height="495" src={e.image} loading="lazy" alt="" />
               <span className="row small">
                 <bdi dir="ltr">
                   0{i + 1} / {e.en}
@@ -127,13 +133,38 @@ export default function Home() {
           ))}
         </div>
       </section>
-      <section className="wrap block contact">
-        <details className="fold">
-          <summary className="row">
-            عندك سؤال عن الثيم؟ راسلنا <Plus />
-          </summary>
-          <ContactForm />
-        </details>
+      <section className="toolStrip">
+        <div className="wrap tools">
+          <Link href="/guide?library=prompts">
+            <Images />
+            <div>
+              <h3>جهّز صور متجرك</h3>
+              <p>اختر المقاس وانسخ برومبت الصورة المناسبة لكل قسم.</p>
+            </div>
+            <ArrowLeft />
+          </Link>
+          <Link href="/upload">
+            <UploadCloud />
+            <div>
+              <h3>ارفع ملفاتك</h3>
+              <p>احصل على رابط مباشر للفيديو أو الصورة أو المجسّم.</p>
+            </div>
+            <ArrowLeft />
+          </Link>
+        </div>
+      </section>
+      <section id="contact" className="wrap block contact" aria-labelledby="contactTitle">
+        <div className="contactIntro">
+          <div className="eyebrow" dir="ltr">
+            CHIC / SUPPORT
+          </div>
+          <h2 id="contactTitle">كيف نقدر نساعدك؟</h2>
+          <p>عندك سؤال عن تخصيص ثيم شيك؟ أرسل لنا تفاصيله واسم متجرك على سلة عشان نقدر نساعدك.</p>
+          <a className="btn light" href={site.support}>
+            <MessageCircle /> تواصل عبر واتساب <ArrowUpLeft />
+          </a>
+        </div>
+        <ContactForm />
       </section>
     </main>
   );

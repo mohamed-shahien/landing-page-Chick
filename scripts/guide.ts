@@ -198,8 +198,8 @@ function addEntry(path: string, ar: string, en: string, fields: Field[], origina
   )
     flags.push('تمرير تفاعلي');
   if (slug === 'chic-opening-reveal' || slug === 'global-settings') flags.push('WebGL2');
-  const image = group ? '' : '/chic/' + slug + '.webp';
-  if (image) assert(existsSync('public' + image), image);
+  const image = '/chic/' + slug + '.webp';
+  assert(existsSync('public' + image), image);
   const media = group
     ? mediaOf(preview.settings).filter((x) => ids.includes(x.key.split('.')[0]))
     : preview.layout.filter((x) => x.path === slug).flatMap((x) => mediaOf(x.fields));

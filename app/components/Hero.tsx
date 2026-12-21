@@ -47,8 +47,15 @@ export default function Hero() {
             <a className="btn light" href={site.store}>
               استكشف الثيم <ArrowUpLeft />
             </a>
-            <Link className="btn ghost" href="/guide">
-              دليل التجار <ArrowLeft />
+            <Link
+              className="btn ghost"
+              href={
+                ['/guide', '/guide?component=chic-metal-rack', '/guide?component=chic-shop-the-look'][
+                  slide
+                ]
+              }
+            >
+              {['دليل التجار', 'اكتشف الستاند', 'تسوّق الإطلالة'][slide]} <ArrowLeft />
             </Link>
           </div>
         </div>
