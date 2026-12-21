@@ -1,0 +1,519 @@
+{
+  "original": "",
+  "fields": [
+    {
+      "id": "static-chic-footer-brand",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "الهوية والشعار والمظهر",
+      "groups": [
+        "footer"
+      ]
+    },
+    {
+      "id": "footer_tone",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-format-fill",
+      "label": "مظهر تذييل الصفحة",
+      "source": "Manual",
+      "multichoice": false,
+      "selected": [
+        {
+          "label": "داكن — افتراضي (CHIC Dark)",
+          "value": "dark",
+          "key": "kze",
+          "icon": "sicon-moon"
+        }
+      ],
+      "options": [
+        {
+          "label": "داكن — افتراضي (CHIC Dark)",
+          "value": "dark",
+          "key": "kze",
+          "icon": "sicon-moon"
+        },
+        {
+          "label": "فاتح (CHIC Light)",
+          "value": "light",
+          "key": "kzf",
+          "icon": "sicon-sun"
+        }
+      ],
+      "groups": [
+        "footer"
+      ]
+    },
+    {
+      "id": "footer_logo_type",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-format-shapes",
+      "label": "نوع شعار الفوتر",
+      "source": "Manual",
+      "multichoice": false,
+      "selected": [
+        {
+          "label": "شعار ثلاثي الأبعاد (3D .glb)",
+          "value": "model",
+          "key": "kzi",
+          "icon": "sicon-d-rotate"
+        }
+      ],
+      "options": [
+        {
+          "label": "شعار المتجر الافتراضي",
+          "value": "store",
+          "key": "kzg",
+          "icon": "sicon-store"
+        },
+        {
+          "label": "شعار مخصص (صورة)",
+          "value": "custom",
+          "key": "kzh",
+          "icon": "sicon-images"
+        },
+        {
+          "label": "شعار ثلاثي الأبعاد (3D .glb)",
+          "value": "model",
+          "key": "kzi",
+          "icon": "sicon-d-rotate"
+        }
+      ],
+      "groups": [
+        "footer"
+      ]
+    },
+    {
+      "id": "footer_custom_logo",
+      "type": "string",
+      "format": "image",
+      "icon": "sicon-image",
+      "label": "صورة شعار الفوتر المخصص",
+      "value": "",
+      "conditions": [
+        {
+          "id": "footer_logo_type",
+          "operation": "=",
+          "value": "custom"
+        }
+      ],
+      "groups": [
+        "footer"
+      ]
+    },
+    {
+      "id": "footer_logo_glb_url",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-d-rotate",
+      "label": "رابط ملف الشعار ثلاثي الأبعاد (.glb)",
+      "description": "رابط مباشر يبدأ بـ https لملف ‎.glb‎ (يدعم ملفات Draco و Meshopt المضغوطة، ويُفضّل أقل من 1 ميجابايت). يظهر شعار المتجر حتى يجهز النموذج.",
+      "multilanguage": false,
+      "maxLength": 500,
+      "value": "https://cdn.jsdelivr.net/gh/mariam-themes/3d@main/compressed_1740158472229_logo_lighting.glb",
+      "conditions": [
+        {
+          "id": "footer_logo_type",
+          "operation": "=",
+          "value": "model"
+        }
+      ],
+      "groups": [
+        "footer"
+      ]
+    },
+    {
+      "id": "footer_show_store_name",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار اسم المتجر بجانب الشعار",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "footer"
+      ]
+    },
+    {
+      "id": "footer_show_description",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار وصف المتجر",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "footer"
+      ]
+    },
+    {
+      "id": "footer_show_apps",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار أيقونات تطبيقات المتجر (Google Play / App Store)",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "footer"
+      ]
+    },
+    {
+      "id": "static-chic-footer-menus",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "القوائم والروابط",
+      "groups": [
+        "footer"
+      ]
+    },
+    {
+      "id": "footer_show_categories",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار قائمة التصنيفات المميزة",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "footer"
+      ]
+    },
+    {
+      "id": "footer_categories_title",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-format-text-alt",
+      "label": "عنوان عمود التصنيفات",
+      "multilanguage": true,
+      "maxLength": 50,
+      "value": "تسوّق",
+      "conditions": [
+        {
+          "id": "footer_show_categories",
+          "operation": "=",
+          "value": true
+        }
+      ],
+      "groups": [
+        "footer"
+      ]
+    },
+    {
+      "id": "footer_categories",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-folder-open",
+      "label": "التصنيفات المميزة (اتركه فارغًا لعرض أول 6 تصنيفات تلقائيًا)",
+      "source": "categories",
+      "multichoice": true,
+      "searchable": true,
+      "selected": [],
+      "options": [],
+      "conditions": [
+        {
+          "id": "footer_show_categories",
+          "operation": "=",
+          "value": true
+        }
+      ],
+      "groups": [
+        "footer"
+      ]
+    },
+    {
+      "id": "footer_show_account",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار عمود حسابي",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "footer"
+      ]
+    },
+    {
+      "id": "static-chic-footer-contact",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "التواصل والشبكات الاجتماعية",
+      "groups": [
+        "footer"
+      ]
+    },
+    {
+      "id": "footer_show_contacts",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار وسائل التواصل",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "footer"
+      ]
+    },
+    {
+      "id": "footer_contacts_style",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-chat-bubbles",
+      "label": "طريقة عرض وسائل التواصل",
+      "source": "Manual",
+      "multichoice": false,
+      "selected": [
+        {
+          "label": "قائمة نصية مع الأيقونة",
+          "value": "list",
+          "key": "kzj",
+          "icon": "sicon-list"
+        }
+      ],
+      "options": [
+        {
+          "label": "قائمة نصية مع الأيقونة",
+          "value": "list",
+          "key": "kzj",
+          "icon": "sicon-list"
+        },
+        {
+          "label": "أيقونات دائرية فقط",
+          "value": "icons",
+          "key": "kzk",
+          "icon": "sicon-grid"
+        }
+      ],
+      "conditions": [
+        {
+          "id": "footer_show_contacts",
+          "operation": "=",
+          "value": true
+        }
+      ],
+      "groups": [
+        "footer"
+      ]
+    },
+    {
+      "id": "footer_show_social",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار أيقونات تابعنا على",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "footer"
+      ]
+    },
+    {
+      "id": "static-chic-footer-newsletter",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "النشرة البريدية (تستخدم مفتاح Web3Forms العام)",
+      "groups": [
+        "footer"
+      ]
+    },
+    {
+      "id": "footer_show_newsletter",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار شريط الاشتراك في النشرة البريدية",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "footer"
+      ]
+    },
+    {
+      "id": "footer_newsletter_title",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-mail-letter",
+      "label": "عنوان النشرة البريدية",
+      "multilanguage": true,
+      "maxLength": 80,
+      "value": "اشترك في نشرتنا",
+      "conditions": [
+        {
+          "id": "footer_show_newsletter",
+          "operation": "=",
+          "value": true
+        }
+      ],
+      "groups": [
+        "footer"
+      ]
+    },
+    {
+      "id": "footer_newsletter_desc",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-typography",
+      "label": "وصف النشرة البريدية",
+      "multilanguage": true,
+      "maxLength": 180,
+      "value": "اشترك في نشرتنا ليصلك كل جديد وعروضنا الحصرية.",
+      "conditions": [
+        {
+          "id": "footer_show_newsletter",
+          "operation": "=",
+          "value": true
+        }
+      ],
+      "groups": [
+        "footer"
+      ]
+    },
+    {
+      "id": "footer_newsletter_placeholder",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-edit",
+      "label": "النص الإرشادي لحقل البريد",
+      "multilanguage": true,
+      "maxLength": 60,
+      "value": "أدخل بريدك الإلكتروني",
+      "conditions": [
+        {
+          "id": "footer_show_newsletter",
+          "operation": "=",
+          "value": true
+        }
+      ],
+      "groups": [
+        "footer"
+      ]
+    },
+    {
+      "id": "footer_newsletter_btn",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-magic-wand",
+      "label": "نص زر الاشتراك",
+      "multilanguage": true,
+      "maxLength": 40,
+      "value": "اشترك",
+      "conditions": [
+        {
+          "id": "footer_show_newsletter",
+          "operation": "=",
+          "value": true
+        }
+      ],
+      "groups": [
+        "footer"
+      ]
+    },
+    {
+      "id": "static-chic-footer-wordmark",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "كلمة المتجر التفاعلية والشهادات",
+      "groups": [
+        "footer"
+      ]
+    },
+    {
+      "id": "footer_show_wordmark",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار كلمة المتجر العملاقة المتحركة",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "footer"
+      ]
+    },
+    {
+      "id": "footer_wordmark_effect",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-crown",
+      "label": "تأثير التفاعل على كلمة المتجر (سطح المكتب)",
+      "source": "Manual",
+      "multichoice": false,
+      "selected": [
+        {
+          "label": "ميتاليك + انزياح ناعم مع المؤشر (v1)",
+          "value": "metallic_repel",
+          "key": "kzl",
+          "icon": "sicon-magic-wand"
+        }
+      ],
+      "options": [
+        {
+          "label": "ميتاليك + انزياح ناعم مع المؤشر (v1)",
+          "value": "metallic_repel",
+          "key": "kzl",
+          "icon": "sicon-magic-wand"
+        },
+        {
+          "label": "دوران ثلاثي الأبعاد 3D + ميتاليك (v2)",
+          "value": "spin_3d",
+          "key": "kzm",
+          "icon": "sicon-d-rotate"
+        }
+      ],
+      "conditions": [
+        {
+          "id": "footer_show_wordmark",
+          "operation": "=",
+          "value": true
+        }
+      ],
+      "groups": [
+        "footer"
+      ]
+    },
+    {
+      "id": "footer_wordmark_text",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-format-bold",
+      "label": "نص كلمة المتجر التفاعلية (اتركه فارغًا لاستخدام اسم المتجر)",
+      "multilanguage": true,
+      "maxLength": 40,
+      "value": "",
+      "conditions": [
+        {
+          "id": "footer_show_wordmark",
+          "operation": "=",
+          "value": true
+        }
+      ],
+      "groups": [
+        "footer"
+      ]
+    },
+    {
+      "id": "footer_show_trust",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار شهادات التوثيق والرقم الضريبي",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "footer"
+      ]
+    },
+    {
+      "id": "footer_show_back_to_top",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار زر العودة للأعلى",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "footer"
+      ]
+    }
+  ],
+  "media": [
+    {
+      "key": "footer_logo_glb_url",
+      "url": "https://cdn.jsdelivr.net/gh/mariam-themes/3d@main/compressed_1740158472229_logo_lighting.glb"
+    }
+  ]
+}

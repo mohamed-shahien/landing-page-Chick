@@ -1,0 +1,1323 @@
+{
+  "original": "https://cdn.files.salla.network/other/1516338577/f555c026-b638-4cb2-b943-3c2488a23986-original.png",
+  "fields": [
+    {
+      "id": "mr_hdr_ctrl",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "إعدادات المكون والتحكم"
+    },
+    {
+      "id": "in_container",
+      "type": "boolean",
+      "format": "switch",
+      "label": "عرض المكون داخل حدود الصفحة (Container)",
+      "value": false,
+      "selected": false,
+      "required": false
+    },
+    {
+      "id": "enable_motion",
+      "type": "boolean",
+      "format": "switch",
+      "label": "تفعيل الحركة الفيزيائية للتعليق والتأرجح",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "show_price_tag",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار بطاقة السعر المتأرجحة (Hang Tag)",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "show_hover_label",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار اسم ووصف القطعة أسفل الستاند",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "rack_style",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "شكل الستاند المعدني",
+      "icon": "sicon-border-all",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "ستاند معدني كامل (أرجل وقواعد — CHIC)",
+          "value": "stand",
+          "key": "ki1",
+          "icon": "sicon-clothes-tag"
+        }
+      ],
+      "options": [
+        {
+          "label": "ستاند معدني كامل (أرجل وقواعد — CHIC)",
+          "value": "stand",
+          "key": "ki1",
+          "icon": "sicon-clothes-tag"
+        },
+        {
+          "label": "ماسورة عرض ممتدة من الحافة للحافة",
+          "value": "rail",
+          "key": "ki2",
+          "icon": "sicon-align-justify"
+        }
+      ]
+    },
+    {
+      "id": "desktop_layout",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "توزيع القطع على شاشة الديسكتوب",
+      "icon": "sicon-align-justify",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "حجم ثابت كامل + سحب يمين ويسار لباقي القطع (موصى به)",
+          "value": "scroll_track",
+          "key": "ki3",
+          "icon": "sicon-arrow-swap"
+        }
+      ],
+      "options": [
+        {
+          "label": "حجم ثابت كامل + سحب يمين ويسار لباقي القطع (موصى به)",
+          "value": "scroll_track",
+          "key": "ki3",
+          "icon": "sicon-arrow-swap"
+        },
+        {
+          "label": "ضغط وعرض كل القطع في شاشة الديسكتوب الواحدة",
+          "value": "fit_all",
+          "key": "ki4",
+          "icon": "sicon-grid"
+        }
+      ]
+    },
+    {
+      "id": "hanger_style",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "نمط الشماعات",
+      "icon": "sicon-pause",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "بدون شماعة (للصور الشاملة للشماعة)",
+          "value": "none",
+          "key": "ki5",
+          "icon": "sicon-eye-off"
+        }
+      ],
+      "options": [
+        {
+          "label": "بدون شماعة (للصور الشاملة للشماعة)",
+          "value": "none",
+          "key": "ki5",
+          "icon": "sicon-eye-off"
+        },
+        {
+          "label": "شماعة خشب طبيعي (Wood)",
+          "value": "wood",
+          "key": "ki6",
+          "icon": "sicon-swatchbook"
+        },
+        {
+          "label": "شماعة سوداء مطفية (Matte)",
+          "value": "matte",
+          "key": "ki7",
+          "icon": "sicon-moon"
+        }
+      ]
+    },
+    {
+      "id": "stage_height",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "ارتفاع مسرح العرض",
+      "icon": "sicon-ruler",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "متوازن (Balanced)",
+          "value": "balanced",
+          "key": "ki9",
+          "icon": "sicon-align-justify"
+        }
+      ],
+      "options": [
+        {
+          "label": "مدمج (Compact)",
+          "value": "compact",
+          "key": "ki8",
+          "icon": "sicon-arrow-shrink"
+        },
+        {
+          "label": "متوازن (Balanced)",
+          "value": "balanced",
+          "key": "ki9",
+          "icon": "sicon-align-justify"
+        },
+        {
+          "label": "ممتد فخم (Tall)",
+          "value": "tall",
+          "key": "kia",
+          "icon": "sicon-arrow-expand"
+        }
+      ]
+    },
+    {
+      "id": "section_spacing",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "المسافات الرأسية للقسم",
+      "icon": "sicon-expand",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "بدون مسافة",
+          "value": "none",
+          "key": "kib",
+          "icon": "sicon-minus-circle"
+        }
+      ],
+      "options": [
+        {
+          "label": "بدون مسافة",
+          "value": "none",
+          "key": "kib",
+          "icon": "sicon-minus-circle"
+        },
+        {
+          "label": "مضغوط (Compact)",
+          "value": "compact",
+          "key": "kic",
+          "icon": "sicon-arrow-shrink"
+        },
+        {
+          "label": "متوازن (Balanced)",
+          "value": "balanced",
+          "key": "kid",
+          "icon": "sicon-align-justify"
+        },
+        {
+          "label": "واسع (Spacious)",
+          "value": "spacious",
+          "key": "kie",
+          "icon": "sicon-arrow-expand"
+        }
+      ]
+    },
+    {
+      "id": "spacing_trim",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "إزالة مسافة طرف القسم",
+      "icon": "sicon-arrow-shrink",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "الإبقاء على المسافتين",
+          "value": "none",
+          "key": "kif",
+          "icon": "sicon-align-justify"
+        }
+      ],
+      "options": [
+        {
+          "label": "الإبقاء على المسافتين",
+          "value": "none",
+          "key": "kif",
+          "icon": "sicon-align-justify"
+        },
+        {
+          "label": "إزالة المسافة العلوية",
+          "value": "top",
+          "key": "kig",
+          "icon": "sicon-arrow-up"
+        },
+        {
+          "label": "إزالة المسافة السفلية",
+          "value": "bottom",
+          "key": "kih",
+          "icon": "sicon-arrow-down"
+        }
+      ]
+    },
+    {
+      "id": "show_divider",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "خط الفاصل الحدودي",
+      "icon": "sicon-format-border-color",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "بدون فاصل",
+          "value": "none",
+          "key": "kii",
+          "icon": "sicon-minus-circle"
+        }
+      ],
+      "options": [
+        {
+          "label": "بدون فاصل",
+          "value": "none",
+          "key": "kii",
+          "icon": "sicon-minus-circle"
+        },
+        {
+          "label": "فاصل علوي",
+          "value": "top",
+          "key": "kij",
+          "icon": "sicon-add_row_before"
+        },
+        {
+          "label": "فاصل سفلي",
+          "value": "bottom",
+          "key": "kik",
+          "icon": "sicon-add_row_after"
+        },
+        {
+          "label": "علوي وسفلي",
+          "value": "both",
+          "key": "kil",
+          "icon": "sicon-align-justify"
+        }
+      ]
+    },
+    {
+      "id": "autoplay",
+      "type": "boolean",
+      "format": "switch",
+      "label": "عرض القطع تلقائياً بالتتابع (Autoplay)",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "autoplay_interval",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "سرعة التبديل التلقائي",
+      "icon": "sicon-timer",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "متوسطة (2.6 ثانية)",
+          "value": "medium",
+          "key": "kin",
+          "icon": "sicon-dashboard-low"
+        }
+      ],
+      "options": [
+        {
+          "label": "هادئة (3.6 ثوانٍ)",
+          "value": "slow",
+          "key": "kim",
+          "icon": "sicon-clock"
+        },
+        {
+          "label": "متوسطة (2.6 ثانية)",
+          "value": "medium",
+          "key": "kin",
+          "icon": "sicon-dashboard-low"
+        },
+        {
+          "label": "سريعة (1.8 ثانية)",
+          "value": "fast",
+          "key": "kio",
+          "icon": "sicon-flash"
+        }
+      ],
+      "conditions": [
+        {
+          "id": "autoplay",
+          "operation": "=",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "mr_hdr_backdrop",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "خلفية العلامة التجارية (نص متحرك أو شعار)"
+    },
+    {
+      "id": "backdrop_mode",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "نوع خلفية المسرح",
+      "description": "اختر بين نص ضخم بتأثير Split-Text يتكيف حجمه تلقائياً مع أي طول، أو شعار المتجر في الخلفية",
+      "icon": "sicon-eye",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "نص ضخم بحركة Split-Text (تحجيم ذكي)",
+          "value": "text",
+          "key": "kip",
+          "icon": "sicon-format-text"
+        }
+      ],
+      "options": [
+        {
+          "label": "نص ضخم بحركة Split-Text (تحجيم ذكي)",
+          "value": "text",
+          "key": "kip",
+          "icon": "sicon-format-text"
+        },
+        {
+          "label": "شعار المتجر أو شعار مخصص",
+          "value": "logo",
+          "key": "kiq",
+          "icon": "sicon-grid"
+        },
+        {
+          "label": "بدون خلفية (مساحة نظيفة)",
+          "value": "none",
+          "key": "kir",
+          "icon": "sicon-eye-off"
+        }
+      ]
+    },
+    {
+      "id": "backdrop_opacity",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "وضوح النص / الشعار الخلفي",
+      "icon": "sicon-bookmark",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "متوازن (Balanced)",
+          "value": "balanced",
+          "key": "kit",
+          "icon": "sicon-dashboard-low"
+        }
+      ],
+      "options": [
+        {
+          "label": "خفيف هادئ (Subtle)",
+          "value": "subtle",
+          "key": "kis",
+          "icon": "sicon-cloud"
+        },
+        {
+          "label": "متوازن (Balanced)",
+          "value": "balanced",
+          "key": "kit",
+          "icon": "sicon-dashboard-low"
+        },
+        {
+          "label": "واضح بارز (Bold)",
+          "value": "bold",
+          "key": "kiu",
+          "icon": "sicon-bold"
+        }
+      ],
+      "conditions": [
+        {
+          "id": "backdrop_mode",
+          "operation": "!=",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "id": "backdrop_logo",
+      "type": "string",
+      "format": "image",
+      "icon": "sicon-photo",
+      "label": "شعار الخلفية المخصص (اختياري)",
+      "maxLength": 500,
+      "value": "",
+      "conditions": [
+        {
+          "id": "backdrop_mode",
+          "operation": "=",
+          "value": "logo"
+        }
+      ]
+    },
+    {
+      "id": "backdrop_text",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-minimize",
+      "label": "نص الخلفية الضخم",
+      "description": "يتكيف حجم النص تلقائياً مهما كان طوله ليبقى متوازناً داخل الشاشة بدون قص أو تمدد",
+      "multilanguage": true,
+      "maxLength": 50,
+      "value": "CHIC",
+      "conditions": [
+        {
+          "id": "backdrop_mode",
+          "operation": "=",
+          "value": "text"
+        }
+      ]
+    },
+    {
+      "id": "mr_hdr_design",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "التصميم وألوان الهوية"
+    },
+    {
+      "id": "surface_tone",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "نمط خلفية القسم",
+      "icon": "sicon-swatchbook",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "فاتح نقي (Default)",
+          "value": "default",
+          "key": "kiv",
+          "icon": "sicon-sun"
+        }
+      ],
+      "options": [
+        {
+          "label": "فاتح نقي (Default)",
+          "value": "default",
+          "key": "kiv",
+          "icon": "sicon-sun"
+        },
+        {
+          "label": "رمادي تحريري (Subtle)",
+          "value": "subtle",
+          "key": "kiw",
+          "icon": "sicon-cloud"
+        },
+        {
+          "label": "داكن عكسي (Inverse)",
+          "value": "inverse",
+          "key": "kix",
+          "icon": "sicon-moon"
+        }
+      ]
+    },
+    {
+      "id": "use_brand_colors",
+      "type": "boolean",
+      "format": "switch",
+      "label": "استخدام ألوان هوية المتجر",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "section_bg",
+      "type": "string",
+      "format": "color",
+      "inputType": "color",
+      "label": "لون خلفية القسم",
+      "icon": "sicon-format-fill",
+      "value": "#FFFFFF",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_text_color",
+      "type": "string",
+      "format": "color",
+      "inputType": "color",
+      "label": "لون العناوين الرئيسي",
+      "icon": "sicon-type-square",
+      "value": "#000000",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_muted_text_color",
+      "type": "string",
+      "format": "color",
+      "inputType": "color",
+      "label": "لون النصوص الثانوية",
+      "icon": "sicon-format-text",
+      "value": "#6B6B6B",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_btn_bg",
+      "type": "string",
+      "format": "color",
+      "inputType": "color",
+      "label": "لون خلفية الزر",
+      "icon": "sicon-box",
+      "value": "#000000",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_btn_label",
+      "type": "string",
+      "format": "color",
+      "inputType": "color",
+      "label": "لون نص الزر",
+      "icon": "sicon-format-text-alt",
+      "value": "#FFFFFF",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "mr_hdr_content",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "المحتوى النصي والزر"
+    },
+    {
+      "id": "eyebrow",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-badge",
+      "label": "العنوان الفرعي العلوي",
+      "multilanguage": true,
+      "maxLength": 80,
+      "value": "موسم جديد · عشر قطع على الستاند"
+    },
+    {
+      "id": "title",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-pen",
+      "label": "العنوان الرئيسي",
+      "multilanguage": true,
+      "maxLength": 90,
+      "value": "ستاند ملابس تتفاعل معه مباشرة."
+    },
+    {
+      "id": "caption",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-paragraph",
+      "label": "النص الإرشادي أسفل الستاند",
+      "description": "يظهر أسفل الستاند في حالة السكون ويُستبدل تلقائياً باسم ووصف القطعة عند التمرير",
+      "multilanguage": true,
+      "maxLength": 140,
+      "value": "مرّر على الستاند، اسحب أي شماعة، واضغط لرفع القطعة ومعاينتها من الأمام والخلف."
+    },
+    {
+      "id": "cta_label",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-magic-wand",
+      "label": "نص زر التسوق الرئيسي",
+      "multilanguage": true,
+      "maxLength": 50,
+      "value": "تسوّق التشكيلة"
+    },
+    {
+      "id": "cta_url",
+      "type": "items",
+      "format": "variable-list",
+      "inputType": "url",
+      "label": "رابط زر التسوق الرئيسي",
+      "icon": "sicon-link",
+      "maxLength": 1500,
+      "searchable": true,
+      "source": "custom",
+      "sources": [
+        {
+          "label": "منتج",
+          "key": "products",
+          "value": "products"
+        },
+        {
+          "label": "تصنيف",
+          "key": "categories",
+          "value": "categories"
+        },
+        {
+          "label": "ماركة تجارية",
+          "key": "brands",
+          "value": "brands"
+        },
+        {
+          "label": "صفحة تعريفية",
+          "key": "pages",
+          "value": "pages"
+        },
+        {
+          "label": "مقالة",
+          "key": "blog_articles",
+          "value": "blog_articles"
+        },
+        {
+          "label": "تصنيف ضمن المدونة",
+          "key": "blog_categories",
+          "value": "blog_categories"
+        },
+        {
+          "label": "التخفيضات",
+          "key": "offers_link",
+          "value": "offers_link"
+        },
+        {
+          "label": "الماركات التجارية",
+          "key": "brands_link",
+          "value": "brands_link"
+        },
+        {
+          "label": "المدونة",
+          "key": "blog_link",
+          "value": "blog_link"
+        },
+        {
+          "label": "رابط خارجي",
+          "key": "custom",
+          "value": "custom"
+        }
+      ],
+      "value": "/products"
+    },
+    {
+      "id": "mr_hdr_source",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "مصدر القطع المعلّقة على الستاند"
+    },
+    {
+      "id": "items_source",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-shopping-bag",
+      "label": "مصدر القطع المعروضة",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "قطع مخصصة (مع العرض الافتراضي الجاهز)",
+          "value": "custom",
+          "key": "kiy",
+          "icon": "sicon-edit"
+        }
+      ],
+      "options": [
+        {
+          "label": "قطع مخصصة (مع العرض الافتراضي الجاهز)",
+          "value": "custom",
+          "key": "kiy",
+          "icon": "sicon-edit"
+        },
+        {
+          "label": "منتجات مختارة يدوياً",
+          "value": "selected",
+          "key": "kiz",
+          "icon": "sicon-list-check"
+        },
+        {
+          "label": "منتجات من تصنيف محدد",
+          "value": "category",
+          "key": "kj0",
+          "icon": "sicon-folder-open"
+        },
+        {
+          "label": "أحدث المنتجات",
+          "value": "latest",
+          "key": "kj1",
+          "icon": "sicon-clock"
+        },
+        {
+          "label": "منتجات العروض والتخفيضات",
+          "value": "sales",
+          "key": "kj2",
+          "icon": "sicon-discount-calculator"
+        }
+      ]
+    },
+    {
+      "id": "selected_products",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-list-check",
+      "label": "اختر المنتجات المعلّقة",
+      "description": "حدد من 3 إلى 40 منتجاً لتعليقها على الستاند (يتحول تلقائياً لوضع الكاروسيل السلس للأعداد الكبيرة)",
+      "source": "products",
+      "multichoice": true,
+      "searchable": true,
+      "value": [],
+      "conditions": [
+        {
+          "id": "items_source",
+          "operation": "=",
+          "value": "selected"
+        }
+      ]
+    },
+    {
+      "id": "category_id",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-filter",
+      "label": "اختر التصنيف",
+      "source": "categories",
+      "multichoice": false,
+      "searchable": true,
+      "value": [],
+      "conditions": [
+        {
+          "id": "items_source",
+          "operation": "=",
+          "value": "category"
+        }
+      ]
+    },
+    {
+      "id": "products_limit",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-list-numbered",
+      "label": "عدد القطع على الستاند",
+      "description": "الأعداد حتى 10 تُعرض معاً على الستاند، والأعداد الأكبر حتى 40 تتحول تلقائياً لوضع كاروسيل الستاند الانسيابي",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "10 قطع (المثالي للستاند الواسع)",
+          "value": "10",
+          "key": "kj4",
+          "icon": "sicon-layout-grid"
+        }
+      ],
+      "options": [
+        {
+          "label": "6 قطع",
+          "value": "6",
+          "key": "kj3",
+          "icon": "sicon-minus-square"
+        },
+        {
+          "label": "10 قطع (المثالي للستاند الواسع)",
+          "value": "10",
+          "key": "kj4",
+          "icon": "sicon-layout-grid"
+        },
+        {
+          "label": "16 قطعة (كاروسيل تلقائي)",
+          "value": "16",
+          "key": "kj5",
+          "icon": "sicon-three-square"
+        },
+        {
+          "label": "24 قطعة (كاروسيل تلقائي)",
+          "value": "24",
+          "key": "kj6",
+          "icon": "sicon-grid"
+        },
+        {
+          "label": "40 قطعة (سعة قصوى — كاروسيل)",
+          "value": "40",
+          "key": "kj7",
+          "icon": "sicon-list-numbered"
+        }
+      ],
+      "conditions": [
+        {
+          "id": "items_source",
+          "operation": "!=",
+          "value": "custom"
+        }
+      ]
+    },
+    {
+      "id": "garments",
+      "type": "collection",
+      "icon": "sicon-images",
+      "label": "القطع المعلّقة المخصصة (حتى 40 قطعة)",
+      "minLength": 1,
+      "maxLength": 40,
+      "value": [
+        {
+          "name": "هودي جرافيك بارز · أزرق رمادي",
+          "tag": "419 ر.س",
+          "description": "هودي بياقة مرتفعة وقصّات منحنية مع شعار ثلاثي الأبعاد ونقاط بارزة على الكم.",
+          "details": "خامة سكوبا ثقيلة، طباعة منتفخة 3D، قصّة منحنية",
+          "front_image": "https://cdn.files.salla.network/other/1982544170/5fe595ff-600e-4be3-bf63-a7e146ea39e2-original.webp",
+          "back_image": "https://cdn.files.salla.network/other/1982544170/e6473582-36d4-47ad-abb7-0aab810ae3e5-original.webp",
+          "side_image": "https://cdn.files.salla.network/other/1982544170/f44258b2-09d9-4fa6-85a0-5bb1e3497930-original.webp",
+          "url": "/products"
+        },
+        {
+          "name": "هودي بارز الأكمام · كريمي فاتح",
+          "tag": "429 ر.س",
+          "description": "هودي كريمي واسع بأحرف بارزة ثلاثية الأبعاد على طول الأكمام وجيب أمامي منحوت.",
+          "details": "قطن ثقيل 480 جم، حروف بارزة على الأكمام، قصّة بوكسي",
+          "front_image": "https://cdn.files.salla.network/other/1982544170/b445f8df-4e29-4309-8891-20a58f648d16-original.webp",
+          "back_image": "https://cdn.files.salla.network/other/1982544170/72da7472-5127-4c7c-9aed-f4eed04d1c07-original.webp",
+          "side_image": "https://cdn.files.salla.network/other/1982544170/17da4c7c-924c-4403-849b-dfea349f03f4-original.webp",
+          "url": "/products"
+        },
+        {
+          "name": "جاكيت بومبر مبطن · تيل مغسول",
+          "tag": "549 ر.س",
+          "description": "جاكيت كانفاس ثقيل بغسلة تيل رمادية وتضليعات مبطنة على الأكمام مع سحّاب كامل.",
+          "details": "كانفاس قطني مبطن، خياطة مضلعة للأكمام، سحّاب معدني كامل",
+          "front_image": "https://cdn.files.salla.network/other/1982544170/64b5da30-5f35-40c8-967e-ff1e454e9898-original.webp",
+          "back_image": "https://cdn.files.salla.network/other/1982544170/57b3996e-9a3b-4f49-9eb6-427ff2782f48-original.webp",
+          "side_image": "https://cdn.files.salla.network/other/1982544170/073b6a77-bbee-4b1c-95b3-b46de0092eab-original.webp",
+          "url": "/products"
+        },
+        {
+          "name": "هودي جرافيك بارز · رمادي حجري",
+          "tag": "419 ر.س",
+          "description": "هودي بياقة مرتفعة وقصّات هندسية مع شعار ثلاثي الأبعاد ونقاط بارزة على الأكمام.",
+          "details": "خامة سكوبا ثقيلة، طباعة منتفخة 3D، ياقة هود مرتفعة",
+          "front_image": "https://cdn.files.salla.network/other/1982544170/fa64c2f7-f932-415a-af42-298e835d535f-standard.webp",
+          "back_image": "https://cdn.files.salla.network/other/1982544170/c0671be1-33ff-4367-8f98-390575d6dd31-original.webp",
+          "side_image": "https://cdn.files.salla.network/other/1982544170/0bb734dc-17a3-4b6a-a978-78a61b367790-standard.webp",
+          "url": "/products"
+        },
+        {
+          "name": "هودي دينم مبطن · أسود مغسول",
+          "tag": "469 ر.س",
+          "description": "هودي دينم أسود مغسول بتضليعات مبطنة على الأكمام وجيب أمامي مع رقعة جلدية.",
+          "details": "دينم ثقيل مغسول، أكمام مضلعة، رقعة جلدية على الكم",
+          "front_image": "https://cdn.files.salla.network/other/1982544170/c33dc337-e318-4969-848d-c56ae9dc6b91-original.webp",
+          "back_image": "https://cdn.files.salla.network/other/1982544170/9054f32a-2318-46b6-83fe-6292f3c40b47-original.webp",
+          "side_image": "https://cdn.files.salla.network/other/1982544170/a4ae0759-dd24-4b3d-9dbd-bb5bee401195-original.webp",
+          "url": "/products"
+        },
+        {
+          "name": "سويتشيرت ثقيل أوفرسايز · زيتي",
+          "tag": "289 ر.س",
+          "description": "قطن ثقيل ناعم بقصّة أكتاف منسدلة وياقة دائرية مريحة للاستخدام اليومي.",
+          "details": "قطن 420 جم، قصّة أوفرسايز، أطراف مضلعة متماسكة",
+          "front_image": "https://cdn.files.salla.network/other/1982544170/05279c1f-5852-4d7f-bfab-e2b7f97887b1-original.webp",
+          "back_image": "https://cdn.files.salla.network/other/1982544170/78ac6ff7-81f6-4bc2-a949-4fe5651fe372-original.webp",
+          "side_image": "https://cdn.files.salla.network/other/1982544170/4d73cd92-0c22-488a-9829-a0e454a45348-original.webp",
+          "url": "/products"
+        },
+        {
+          "name": "هودي معماري ببطانة برتقالية · فحمي",
+          "tag": "449 ر.س",
+          "description": "هودي فحمي ثقيل بقصّات أكمام مفتوحة تكشف بطانة برتقالية جريئة وهود مبطن.",
+          "details": "قطن ثقيل 480 جم، فتحات أكمام معمارية، بطانة برتقالية مزدوجة",
+          "front_image": "https://cdn.files.salla.network/other/1982544170/522151e6-5e27-4c5c-bf2d-f4d3b9fce1c4-original.png",
+          "back_image": "https://cdn.files.salla.network/other/1982544170/9439a480-7f67-493c-b430-9037687958a3-original.png",
+          "side_image": "https://cdn.files.salla.network/other/1982544170/c9b978ef-7b03-4a92-bd51-5dade7c58a4e-original.png",
+          "url": "/products"
+        },
+        {
+          "name": "هودي تيك ثنائي اللون · كحلي ورملي",
+          "tag": "459 ر.س",
+          "description": "هودي تقني بياقة بأزرار معدنية مزدوجة وجيب كارجو جانبي على الكم وتفاصيل رملية.",
+          "details": "خامة سكوبا ثقيلة، ياقة كباسين مزدوجة، جيب كارجو على الكم",
+          "front_image": "https://cdn.files.salla.network/other/1982544170/a8b0177d-b8c4-4d40-a071-f8e06753a766-original.png",
+          "back_image": "https://cdn.files.salla.network/other/1982544170/bff968b6-9485-4a4a-b997-f14918427f01-original.png",
+          "side_image": "https://cdn.files.salla.network/other/1982544170/455ad3b1-6e31-4f20-8926-6c56d5996453-original.png",
+          "url": "/products"
+        },
+        {
+          "name": "هودي بخطوط منحنية · بني إسبريسو",
+          "tag": "439 ر.س",
+          "description": "هودي بني إسبريسو غني بألواح كريمية منحنية تمتد على الهود والجانبين والأكمام.",
+          "details": "قطن ممشط 460 جم، قصّات بانلز كريمية، جيب كنغر أمامي",
+          "front_image": "https://cdn.files.salla.network/other/1982544170/b7f54108-87bc-41ff-a66f-95ba50c94669-original.png",
+          "back_image": "https://cdn.files.salla.network/other/1982544170/ba99eecd-0800-4392-9718-3db1707ca208-original.png",
+          "side_image": "https://cdn.files.salla.network/other/1982544170/ae5d99fe-2434-48f2-9e0e-5b1154bca496-original.png",
+          "url": "/products"
+        },
+        {
+          "name": "هودي بسحّاب مائل وياقة مرتفعة · أسود وتوب",
+          "tag": "479 ر.س",
+          "description": "هودي أسود مطفي بياقة قمعية مرتفعة وسحّاب صدري معدني مائل مع ألواح توب منحوتة.",
+          "details": "ياقة مرتفعة متماسكة، جيب صدري بسحّاب معدني، قصّة بوكسي",
+          "front_image": "https://cdn.files.salla.network/other/1982544170/9c4e1e36-7ffd-48fe-83d2-f325dcc3f7de-original.png",
+          "back_image": "https://cdn.files.salla.network/other/1982544170/651d79bc-8651-4a12-978f-a65111167430-original.png",
+          "side_image": "https://cdn.files.salla.network/other/1982544170/30b987d3-4d72-46c7-9042-74b4939f5bd9-original.png",
+          "url": "/products"
+        },
+        {
+          "name": "هودي مضلّع بسحّاب مائل · بيج رملي",
+          "tag": "459 ر.س",
+          "description": "هودي بيج رملي بنسيج مضلّع فاخر مع سحّاب معدني مائل بالكامل وجيب جانبي مائل.",
+          "details": "نسيج مضلّع ثقيل، سحّاب مائل كامل، قصّة أوفرسايز",
+          "front_image": "https://cdn.files.salla.network/other/1982544170/d29c0da5-517a-4952-8a14-6e41dfc93965-original.webp",
+          "back_image": "https://cdn.files.salla.network/other/1982544170/08ce9d20-dfa0-4868-b58a-eb6dafbf0e3a-original.webp",
+          "side_image": "https://cdn.files.salla.network/other/1982544170/dd420024-d98c-4136-82c3-43712fcc360a-original.webp",
+          "url": "/products",
+          "linked_product": []
+        },
+        {
+          "name": "سويتشيرت بنصف سحّاب · رمادي ميلانج",
+          "tag": "319 ر.س",
+          "description": "سويتشيرت رمادي ميلانج ثقيل بياقة قائمة مريحة وسحّاب معدني نصفي للاستخدام اليومي.",
+          "details": "قطن ممشط 420 جم، نصف سحّاب معدني، ياقة قائمة متماسكة",
+          "front_image": "https://cdn.files.salla.network/other/1982544170/eeef3cb2-e288-4a5c-850c-6e1b478ea4b3-original.webp",
+          "back_image": "https://cdn.files.salla.network/other/1982544170/1f0bd51d-9e2a-4174-bbaf-e3038ae4be78-original.webp",
+          "side_image": "https://cdn.files.salla.network/other/1982544170/7c060fa7-1c2f-4eed-92ef-32fc99853132-original.webp",
+          "url": "/products",
+          "linked_product": []
+        }
+      ],
+      "conditions": [
+        {
+          "id": "items_source",
+          "operation": "=",
+          "value": "custom"
+        }
+      ],
+      "fields": [
+        {
+          "id": "garments.linked_product",
+          "type": "items",
+          "format": "dropdown-list",
+          "icon": "sicon-shopping-bag2",
+          "label": "المنتج المرتبط (اختياري)",
+          "description": "عند اختيار منتج من المتجر تُجلب بياناته (الاسم، السعر، الوصف، زر الإضافة للسلة) تلقائيًا مع الحفاظ على صور الشماعة المخصصة",
+          "source": "products",
+          "multichoice": false,
+          "searchable": true,
+          "selected": [],
+          "options": [],
+          "required": false
+        },
+        {
+          "id": "garments.name",
+          "type": "string",
+          "format": "text",
+          "icon": "sicon-user",
+          "label": "اسم القطعة",
+          "multilanguage": true,
+          "maxLength": 90,
+          "value": "هودي جرافيك بارز · أزرق رمادي"
+        },
+        {
+          "id": "garments.tag",
+          "type": "string",
+          "format": "text",
+          "icon": "sicon-clothes-tag",
+          "label": "نص بطاقة السعر المعلّقة (Tag)",
+          "multilanguage": true,
+          "maxLength": 24,
+          "value": "419 ر.س"
+        },
+        {
+          "id": "garments.description",
+          "type": "string",
+          "format": "textarea",
+          "icon": "sicon-align-left",
+          "label": "وصف القطعة",
+          "multilanguage": true,
+          "maxLength": 240,
+          "value": "هودي بياقة مرتفعة وقصّات منحنية مع شعار ثلاثي الأبعاد ونقاط بارزة على الكم."
+        },
+        {
+          "id": "garments.details",
+          "type": "string",
+          "format": "text",
+          "icon": "sicon-crop",
+          "label": "مواصفات مختصرة (مفصولة بفاصلة)",
+          "multilanguage": true,
+          "maxLength": 100,
+          "value": "خامة سكوبا ثقيلة، طباعة منتفخة 3D، قصّة منحنية"
+        },
+        {
+          "id": "garments.front_image",
+          "type": "string",
+          "format": "image",
+          "icon": "sicon-image",
+          "label": "صورة القطعة الأمامية (اختياري)",
+          "maxLength": 500,
+          "value": "https://cdn.files.salla.network/other/1982544170/5fe595ff-600e-4be3-bf63-a7e146ea39e2-original.webp"
+        },
+        {
+          "id": "garments.back_image",
+          "type": "string",
+          "format": "image",
+          "icon": "sicon-camera",
+          "label": "صورة القطعة الخلفية عند التدوير (اختياري)",
+          "maxLength": 500,
+          "value": "https://cdn.files.salla.network/other/1982544170/e6473582-36d4-47ad-abb7-0aab810ae3e5-original.webp"
+        },
+        {
+          "id": "garments.side_image",
+          "type": "string",
+          "format": "image",
+          "icon": "sicon-photos",
+          "label": "صورة القطعة الجانبية المعلّقة (اختياري)",
+          "maxLength": 500,
+          "value": "https://cdn.files.salla.network/other/1982544170/f44258b2-09d9-4fa6-85a0-5bb1e3497930-original.webp"
+        },
+        {
+          "id": "garments.url",
+          "type": "items",
+          "format": "variable-list",
+          "inputType": "url",
+          "label": "رابط صفحة المنتج",
+          "icon": "sicon-link",
+          "maxLength": 1500,
+          "searchable": true,
+          "source": "custom",
+          "sources": [
+            {
+              "label": "منتج",
+              "key": "products",
+              "value": "products"
+            },
+            {
+              "label": "تصنيف",
+              "key": "categories",
+              "value": "categories"
+            },
+            {
+              "label": "ماركة تجارية",
+              "key": "brands",
+              "value": "brands"
+            },
+            {
+              "label": "صفحة تعريفية",
+              "key": "pages",
+              "value": "pages"
+            },
+            {
+              "label": "مقالة",
+              "key": "blog_articles",
+              "value": "blog_articles"
+            },
+            {
+              "label": "تصنيف ضمن المدونة",
+              "key": "blog_categories",
+              "value": "blog_categories"
+            },
+            {
+              "label": "التخفيضات",
+              "key": "offers_link",
+              "value": "offers_link"
+            },
+            {
+              "label": "الماركات التجارية",
+              "key": "brands_link",
+              "value": "brands_link"
+            },
+            {
+              "label": "المدونة",
+              "key": "blog_link",
+              "value": "blog_link"
+            },
+            {
+              "label": "رابط خارجي",
+              "key": "custom",
+              "value": "custom"
+            }
+          ],
+          "value": "/products"
+        }
+      ]
+    }
+  ],
+  "media": [
+    {
+      "key": "garments.0.front_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/5fe595ff-600e-4be3-bf63-a7e146ea39e2-original.webp"
+    },
+    {
+      "key": "garments.0.back_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/e6473582-36d4-47ad-abb7-0aab810ae3e5-original.webp"
+    },
+    {
+      "key": "garments.0.side_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/f44258b2-09d9-4fa6-85a0-5bb1e3497930-original.webp"
+    },
+    {
+      "key": "garments.1.front_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/b445f8df-4e29-4309-8891-20a58f648d16-original.webp"
+    },
+    {
+      "key": "garments.1.back_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/72da7472-5127-4c7c-9aed-f4eed04d1c07-original.webp"
+    },
+    {
+      "key": "garments.1.side_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/17da4c7c-924c-4403-849b-dfea349f03f4-original.webp"
+    },
+    {
+      "key": "garments.2.front_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/64b5da30-5f35-40c8-967e-ff1e454e9898-original.webp"
+    },
+    {
+      "key": "garments.2.back_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/57b3996e-9a3b-4f49-9eb6-427ff2782f48-original.webp"
+    },
+    {
+      "key": "garments.2.side_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/073b6a77-bbee-4b1c-95b3-b46de0092eab-original.webp"
+    },
+    {
+      "key": "garments.3.front_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/fa64c2f7-f932-415a-af42-298e835d535f-standard.webp"
+    },
+    {
+      "key": "garments.3.back_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/c0671be1-33ff-4367-8f98-390575d6dd31-original.webp"
+    },
+    {
+      "key": "garments.3.side_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/0bb734dc-17a3-4b6a-a978-78a61b367790-standard.webp"
+    },
+    {
+      "key": "garments.4.front_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/c33dc337-e318-4969-848d-c56ae9dc6b91-original.webp"
+    },
+    {
+      "key": "garments.4.back_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/9054f32a-2318-46b6-83fe-6292f3c40b47-original.webp"
+    },
+    {
+      "key": "garments.4.side_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/a4ae0759-dd24-4b3d-9dbd-bb5bee401195-original.webp"
+    },
+    {
+      "key": "garments.5.front_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/05279c1f-5852-4d7f-bfab-e2b7f97887b1-original.webp"
+    },
+    {
+      "key": "garments.5.back_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/78ac6ff7-81f6-4bc2-a949-4fe5651fe372-original.webp"
+    },
+    {
+      "key": "garments.5.side_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/4d73cd92-0c22-488a-9829-a0e454a45348-original.webp"
+    },
+    {
+      "key": "garments.6.front_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/522151e6-5e27-4c5c-bf2d-f4d3b9fce1c4-original.png"
+    },
+    {
+      "key": "garments.6.back_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/9439a480-7f67-493c-b430-9037687958a3-original.png"
+    },
+    {
+      "key": "garments.6.side_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/c9b978ef-7b03-4a92-bd51-5dade7c58a4e-original.png"
+    },
+    {
+      "key": "garments.7.front_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/a8b0177d-b8c4-4d40-a071-f8e06753a766-original.png"
+    },
+    {
+      "key": "garments.7.back_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/bff968b6-9485-4a4a-b997-f14918427f01-original.png"
+    },
+    {
+      "key": "garments.7.side_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/455ad3b1-6e31-4f20-8926-6c56d5996453-original.png"
+    },
+    {
+      "key": "garments.8.front_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/b7f54108-87bc-41ff-a66f-95ba50c94669-original.png"
+    },
+    {
+      "key": "garments.8.back_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/ba99eecd-0800-4392-9718-3db1707ca208-original.png"
+    },
+    {
+      "key": "garments.8.side_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/ae5d99fe-2434-48f2-9e0e-5b1154bca496-original.png"
+    },
+    {
+      "key": "garments.9.front_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/9c4e1e36-7ffd-48fe-83d2-f325dcc3f7de-original.png"
+    },
+    {
+      "key": "garments.9.back_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/651d79bc-8651-4a12-978f-a65111167430-original.png"
+    },
+    {
+      "key": "garments.9.side_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/30b987d3-4d72-46c7-9042-74b4939f5bd9-original.png"
+    },
+    {
+      "key": "garments.10.front_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/d29c0da5-517a-4952-8a14-6e41dfc93965-original.webp"
+    },
+    {
+      "key": "garments.10.back_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/08ce9d20-dfa0-4868-b58a-eb6dafbf0e3a-original.webp"
+    },
+    {
+      "key": "garments.10.side_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/dd420024-d98c-4136-82c3-43712fcc360a-original.webp"
+    },
+    {
+      "key": "garments.11.front_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/eeef3cb2-e288-4a5c-850c-6e1b478ea4b3-original.webp"
+    },
+    {
+      "key": "garments.11.back_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/1f0bd51d-9e2a-4174-bbaf-e3038ae4be78-original.webp"
+    },
+    {
+      "key": "garments.11.side_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/7c060fa7-1c2f-4eed-92ef-32fc99853132-original.webp"
+    }
+  ]
+}

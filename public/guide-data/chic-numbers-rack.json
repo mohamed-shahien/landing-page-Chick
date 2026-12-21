@@ -1,0 +1,447 @@
+{
+  "original": "https://cdn.files.salla.network/other/1982544170/4a5ce84f-75a3-49df-b86b-5724f06eb22e-original.png",
+  "fields": [
+    {
+      "id": "nrack_hdr_ctrl",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "إعدادات المكون والتحكم"
+    },
+    {
+      "id": "in_container",
+      "type": "boolean",
+      "format": "switch",
+      "label": "عرض المكون داخل حاوية المتجر",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "enable_motion",
+      "type": "boolean",
+      "format": "switch",
+      "label": "تفعيل الحركات والتأثيرات البصرية",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "show_barcode",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار الباركود أسفل كل بطاقة",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "stagger_strings",
+      "type": "boolean",
+      "format": "switch",
+      "label": "تفاوت أطوال خيوط التعليق (تأثير الراك الطبيعي)",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "swing_style",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-clothes-hanger",
+      "label": "حركة تأرجح البطاقات",
+      "source": "Manual",
+      "required": false,
+      "multichoice": false,
+      "selected": [
+        {
+          "label": "تأرجح هادئ ومستمر",
+          "value": "gentle",
+          "key": "mq",
+          "icon": "sicon-clothes-hanger"
+        }
+      ],
+      "options": [
+        {
+          "label": "تأرجح هادئ ومستمر",
+          "value": "gentle",
+          "key": "mq",
+          "icon": "sicon-clothes-hanger"
+        },
+        {
+          "label": "تأرجح حيوي وواضح",
+          "value": "lively",
+          "key": "mr",
+          "icon": "sicon-flash"
+        },
+        {
+          "label": "تفاعل عند تمرير الماوس فقط",
+          "value": "hover_only",
+          "key": "ms",
+          "icon": "sicon-mouse-buttons"
+        },
+        {
+          "label": "ثابت بدون تأرجح",
+          "value": "none",
+          "key": "mt",
+          "icon": "sicon-pause-circle"
+        }
+      ]
+    },
+    {
+      "id": "nrack_hdr_design",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "التصميم والألوان"
+    },
+    {
+      "id": "section_spacing",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-align-justify",
+      "label": "المسافات العلوية والسفلية",
+      "source": "Manual",
+      "required": false,
+      "multichoice": false,
+      "selected": [
+        {
+          "label": "واسعة (إيديتوريال)",
+          "value": "spacious",
+          "key": "mx",
+          "icon": "sicon-expand"
+        }
+      ],
+      "options": [
+        {
+          "label": "بدون مسافات",
+          "value": "none",
+          "key": "mu",
+          "icon": "sicon-minimize"
+        },
+        {
+          "label": "مضغوطة",
+          "value": "compact",
+          "key": "mv",
+          "icon": "sicon-align-center"
+        },
+        {
+          "label": "متوازنة",
+          "value": "balanced",
+          "key": "mw",
+          "icon": "sicon-align-justify"
+        },
+        {
+          "label": "واسعة (إيديتوريال)",
+          "value": "spacious",
+          "key": "mx",
+          "icon": "sicon-expand"
+        }
+      ]
+    },
+    {
+      "id": "surface_tone",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-format-fill",
+      "label": "درجة خلفية القسم",
+      "source": "Manual",
+      "required": false,
+      "multichoice": false,
+      "selected": [
+        {
+          "label": "داكن (معكوس)",
+          "value": "inverse",
+          "key": "m10",
+          "icon": "sicon-moon"
+        }
+      ],
+      "options": [
+        {
+          "label": "أساسي (أبيض)",
+          "value": "default",
+          "key": "my",
+          "icon": "sicon-sun"
+        },
+        {
+          "label": "خلفية هادئة (رمادي فاتح)",
+          "value": "subtle",
+          "key": "mz",
+          "icon": "sicon-cloud"
+        },
+        {
+          "label": "داكن (معكوس)",
+          "value": "inverse",
+          "key": "m10",
+          "icon": "sicon-moon"
+        }
+      ]
+    },
+    {
+      "id": "section_divider",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-align-justify",
+      "label": "الفواصل الأفقية للقسم",
+      "source": "Manual",
+      "required": false,
+      "multichoice": false,
+      "selected": [
+        {
+          "label": "بدون فاصل",
+          "value": "none",
+          "key": "m11",
+          "icon": "sicon-minus-circle"
+        }
+      ],
+      "options": [
+        {
+          "label": "بدون فاصل",
+          "value": "none",
+          "key": "m11",
+          "icon": "sicon-minus-circle"
+        },
+        {
+          "label": "خط علوي",
+          "value": "top",
+          "key": "m12",
+          "icon": "sicon-add_row_before"
+        },
+        {
+          "label": "خط سفلي",
+          "value": "bottom",
+          "key": "m13",
+          "icon": "sicon-add_row_after"
+        },
+        {
+          "label": "خط علوي وسفلي",
+          "value": "both",
+          "key": "m14",
+          "icon": "sicon-align-justify"
+        }
+      ]
+    },
+    {
+      "id": "use_brand_colors",
+      "type": "boolean",
+      "format": "switch",
+      "label": "استخدام ألوان هوية المتجر",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "section_bg",
+      "type": "string",
+      "format": "color",
+      "icon": "sicon-format-fill",
+      "label": "لون خلفية القسم المخصص",
+      "value": "#000000",
+      "required": false,
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_text_color",
+      "type": "string",
+      "format": "color",
+      "icon": "sicon-format-text-color",
+      "label": "لون النصوص المخصص",
+      "value": "#FFFFFF",
+      "required": false,
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_btn_bg",
+      "type": "string",
+      "format": "color",
+      "icon": "sicon-format-shapes",
+      "label": "لون خلفية الأزرار المخصص",
+      "value": "#FFFFFF",
+      "required": false,
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "nrack_hdr_content",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "المحتوى النصي"
+    },
+    {
+      "id": "eyebrow",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-format-text-alt",
+      "label": "النص العلوي الصغير",
+      "multilanguage": true,
+      "maxLength": 60,
+      "required": false,
+      "value": "CHIC بالأرقام"
+    },
+    {
+      "id": "title",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-format-bold",
+      "label": "العنوان الرئيسي للقسم",
+      "multilanguage": true,
+      "maxLength": 100,
+      "required": false,
+      "value": "أرقامنا معلّقة على الراك"
+    },
+    {
+      "id": "brand_footer_text",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-tag",
+      "label": "النص الافتراضي أسفل كل بطاقة (تحت الباركود)",
+      "multilanguage": true,
+      "maxLength": 60,
+      "required": false,
+      "value": "CHIC — STREETWEAR"
+    },
+    {
+      "id": "nrack_hdr_tags",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "بطاقات الأرقام المعلّقة"
+    },
+    {
+      "id": "tags",
+      "type": "collection",
+      "icon": "sicon-chart-bar",
+      "label": "بطاقات الإحصائيات على الراك",
+      "item_label": "بطاقة رقم",
+      "minLength": 1,
+      "maxLength": 6,
+      "required": false,
+      "fields": [
+        {
+          "id": "tags.eyebrow",
+          "type": "string",
+          "format": "text",
+          "icon": "sicon-format-text-alt",
+          "label": "التصنيف العلوي للبطاقة",
+          "multilanguage": true,
+          "maxLength": 40,
+          "required": false,
+          "value": "عملاء"
+        },
+        {
+          "id": "tags.number",
+          "type": "string",
+          "format": "text",
+          "icon": "sicon-hashtag",
+          "label": "الرقم البارز",
+          "multilanguage": true,
+          "maxLength": 30,
+          "required": true,
+          "value": "+٢٠ ألف"
+        },
+        {
+          "id": "tags.label",
+          "type": "string",
+          "format": "text",
+          "icon": "sicon-typography",
+          "label": "وصف الرقم",
+          "multilanguage": true,
+          "maxLength": 80,
+          "required": false,
+          "value": "عميل يثق بنا"
+        },
+        {
+          "id": "tags.footer_text",
+          "type": "string",
+          "format": "text",
+          "icon": "sicon-tag",
+          "label": "نص مخصص أسفل الباركود (اتركه فارغًا لاستخدام النص الافتراضي)",
+          "multilanguage": true,
+          "maxLength": 60,
+          "required": false,
+          "value": ""
+        },
+        {
+          "id": "tags.url",
+          "type": "items",
+          "format": "variable-list",
+          "inputType": "url",
+          "icon": "sicon-link",
+          "label": "رابط البطاقة (اختياري)",
+          "maxLength": 1500,
+          "searchable": true,
+          "required": false,
+          "multichoice": false,
+          "source": "custom",
+          "sources": [
+            {
+              "label": "رابط خارجي",
+              "key": "custom",
+              "value": "custom"
+            },
+            {
+              "label": "المنتجات",
+              "key": "products",
+              "value": "products"
+            },
+            {
+              "label": "التصنيفات",
+              "key": "categories",
+              "value": "categories"
+            }
+          ],
+          "value": ""
+        }
+      ],
+      "value": [
+        {
+          "eyebrow": "عملاء",
+          "number": "+٢٠ ألف",
+          "label": "عميل يثق بنا",
+          "footer_text": "CHIC — STREETWEAR",
+          "url": ""
+        },
+        {
+          "eyebrow": "تقييم",
+          "number": "٤٫٨",
+          "label": "متوسط تقييم العملاء",
+          "footer_text": "CHIC — STREETWEAR",
+          "url": ""
+        },
+        {
+          "eyebrow": "تشكيلة",
+          "number": "+٣٠٠",
+          "label": "منتج في التشكيلة",
+          "footer_text": "CHIC — STREETWEAR",
+          "url": ""
+        },
+        {
+          "eyebrow": "توصيل",
+          "number": "+٥٠",
+          "label": "مدينة نوصل إليها",
+          "footer_text": "CHIC — STREETWEAR",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "media": []
+}

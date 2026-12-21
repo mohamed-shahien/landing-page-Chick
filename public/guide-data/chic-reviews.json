@@ -1,0 +1,796 @@
+{
+  "original": "https://cdn.files.salla.network/other/1516338577/6838ccfe-1d8c-4453-9a9d-79d3dcc45b6c-original.png",
+  "fields": [
+    {
+      "id": "rev_hdr_ctrl",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "إعدادات المكون والتحكم"
+    },
+    {
+      "id": "in_container",
+      "type": "boolean",
+      "format": "switch",
+      "label": "عرض المكون داخل حدود الصفحة (Container)",
+      "value": false,
+      "selected": false,
+      "required": false
+    },
+    {
+      "id": "enable_motion",
+      "type": "boolean",
+      "format": "switch",
+      "label": "تفعيل حركات GSAP والانسيابية",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "section_spacing",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "المسافات الرأسية للقسم",
+      "icon": "sicon-expand",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "واسع (Spacious)",
+          "value": "spacious",
+          "key": "k50",
+          "icon": "sicon-arrow-expand"
+        }
+      ],
+      "options": [
+        {
+          "label": "بدون مسافة",
+          "value": "none",
+          "key": "k4x",
+          "icon": "sicon-minus-circle"
+        },
+        {
+          "label": "مضغوط (Compact)",
+          "value": "compact",
+          "key": "k4y",
+          "icon": "sicon-arrow-shrink"
+        },
+        {
+          "label": "متوازن (افتراضي)",
+          "value": "balanced",
+          "key": "k4z",
+          "icon": "sicon-align-justify"
+        },
+        {
+          "label": "واسع (Spacious)",
+          "value": "spacious",
+          "key": "k50",
+          "icon": "sicon-arrow-expand"
+        }
+      ]
+    },
+    {
+      "id": "spacing_trim",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "إزالة مسافة طرف القسم",
+      "icon": "sicon-arrow-shrink",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "الإبقاء على المسافتين",
+          "value": "none",
+          "key": "k51",
+          "icon": "sicon-align-justify"
+        }
+      ],
+      "options": [
+        {
+          "label": "الإبقاء على المسافتين",
+          "value": "none",
+          "key": "k51",
+          "icon": "sicon-align-justify"
+        },
+        {
+          "label": "إزالة المسافة العلوية",
+          "value": "top",
+          "key": "k52",
+          "icon": "sicon-arrow-up"
+        },
+        {
+          "label": "إزالة المسافة السفلية",
+          "value": "bottom",
+          "key": "k53",
+          "icon": "sicon-arrow-down"
+        }
+      ]
+    },
+    {
+      "id": "show_divider",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "خط الفاصل الحدودي",
+      "icon": "sicon-format-border-color",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "بدون فاصل",
+          "value": "none",
+          "key": "k54",
+          "icon": "sicon-minus-circle"
+        }
+      ],
+      "options": [
+        {
+          "label": "بدون فاصل",
+          "value": "none",
+          "key": "k54",
+          "icon": "sicon-minus-circle"
+        },
+        {
+          "label": "فاصل علوي",
+          "value": "top",
+          "key": "k55",
+          "icon": "sicon-add_row_before"
+        },
+        {
+          "label": "فاصل سفلي",
+          "value": "bottom",
+          "key": "k56",
+          "icon": "sicon-add_row_after"
+        },
+        {
+          "label": "علوي وسفلي",
+          "value": "both",
+          "key": "k57",
+          "icon": "sicon-align-justify"
+        }
+      ]
+    },
+    {
+      "id": "rev_hdr_design",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "التصميم وألوان الهوية"
+    },
+    {
+      "id": "show_verified_badge",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار شارة \"عميل موثّق\"",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "show_rating_summary",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار لوحة ملخص التقييم العام والأشرطة",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "show_distribution_bars",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار أشرطة توزيع النجوم (5 إلى 1)",
+      "value": true,
+      "selected": true,
+      "conditions": [
+        {
+          "id": "show_rating_summary",
+          "operation": "=",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "cards_per_view_desktop",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "عدد البطاقات في الصف (سطح المكتب)",
+      "icon": "sicon-grid",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "3 بطاقات (افتراضي)",
+          "value": "3",
+          "key": "k59",
+          "icon": "sicon-layout-grid"
+        }
+      ],
+      "options": [
+        {
+          "label": "بطاقتان",
+          "value": "2",
+          "key": "k58",
+          "icon": "sicon-minus-square"
+        },
+        {
+          "label": "3 بطاقات (افتراضي)",
+          "value": "3",
+          "key": "k59",
+          "icon": "sicon-layout-grid"
+        }
+      ]
+    },
+    {
+      "id": "auto_play",
+      "type": "boolean",
+      "format": "switch",
+      "label": "تمرير التقييمات تلقائياً",
+      "value": false,
+      "selected": false,
+      "required": false
+    },
+    {
+      "id": "auto_play_speed",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "سرعة التبديل التلقائي",
+      "icon": "sicon-flash",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "5 ثوانٍ",
+          "value": "5000",
+          "key": "k5b",
+          "icon": "sicon-layout-grid"
+        }
+      ],
+      "options": [
+        {
+          "label": "3.5 ثانية",
+          "value": "3500",
+          "key": "k5a",
+          "icon": "sicon-minus-square"
+        },
+        {
+          "label": "5 ثوانٍ",
+          "value": "5000",
+          "key": "k5b",
+          "icon": "sicon-layout-grid"
+        },
+        {
+          "label": "7 ثوانٍ",
+          "value": "7000",
+          "key": "k5c",
+          "icon": "sicon-three-square"
+        }
+      ],
+      "conditions": [
+        {
+          "id": "auto_play",
+          "operation": "=",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "surface_tone",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "نغمة خلفية المكون",
+      "icon": "sicon-sun",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "خلفية المتجر الأساسية (فاتح)",
+          "value": "default",
+          "key": "k5d",
+          "icon": "sicon-sun"
+        }
+      ],
+      "options": [
+        {
+          "label": "خلفية المتجر الأساسية (فاتح)",
+          "value": "default",
+          "key": "k5d",
+          "icon": "sicon-sun"
+        },
+        {
+          "label": "خلفية ثانوية هادئة (رمادي ناعم)",
+          "value": "subtle",
+          "key": "k5e",
+          "icon": "sicon-cloud"
+        },
+        {
+          "label": "خلفية معكوسة داكنة",
+          "value": "inverse",
+          "key": "k5f",
+          "icon": "sicon-moon"
+        }
+      ]
+    },
+    {
+      "id": "use_brand_colors",
+      "type": "boolean",
+      "format": "switch",
+      "label": "استخدام ألوان هوية المتجر",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "section_bg",
+      "type": "string",
+      "format": "color",
+      "inputType": "color",
+      "label": "لون خلفية القسم المخصص",
+      "icon": "sicon-page",
+      "value": "#FFFFFF",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_card_bg",
+      "type": "string",
+      "format": "color",
+      "inputType": "color",
+      "label": "لون خلفية البطاقات / الصناديق الثانوية",
+      "icon": "sicon-fabric-swatch",
+      "value": "#F3F3F3",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_text_color",
+      "type": "string",
+      "format": "color",
+      "inputType": "color",
+      "label": "لون النصوص الأساسية",
+      "icon": "sicon-format-text-color",
+      "value": "#000000",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_muted_text_color",
+      "type": "string",
+      "format": "color",
+      "inputType": "color",
+      "label": "لون النصوص الثانوية والوصف",
+      "icon": "sicon-format-text",
+      "value": "#6B6B6B",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_btn_bg",
+      "type": "string",
+      "format": "color",
+      "inputType": "color",
+      "label": "لون خلفية الزر الرئيسي",
+      "icon": "sicon-box",
+      "value": "#000000",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_btn_label",
+      "type": "string",
+      "format": "color",
+      "inputType": "color",
+      "label": "لون نص الزر الرئيسي",
+      "icon": "sicon-typography",
+      "value": "#FFFFFF",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "rev_hdr_text",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "العناوين وملخص التقييم"
+    },
+    {
+      "id": "write_review_url",
+      "type": "items",
+      "format": "variable-list",
+      "inputType": "url",
+      "label": "رابط زر إضافة تقييم",
+      "icon": "sicon-link",
+      "maxLength": 1500,
+      "searchable": true,
+      "source": "custom",
+      "sources": [
+        {
+          "label": "منتج",
+          "key": "products",
+          "value": "products"
+        },
+        {
+          "label": "تصنيف",
+          "key": "categories",
+          "value": "categories"
+        },
+        {
+          "label": "ماركة تجارية",
+          "key": "brands",
+          "value": "brands"
+        },
+        {
+          "label": "صفحة تعريفية",
+          "key": "pages",
+          "value": "pages"
+        },
+        {
+          "label": "مقالة",
+          "key": "blog_articles",
+          "value": "blog_articles"
+        },
+        {
+          "label": "تصنيف ضمن المدونة",
+          "key": "blog_categories",
+          "value": "blog_categories"
+        },
+        {
+          "label": "التخفيضات",
+          "key": "offers_link",
+          "value": "offers_link"
+        },
+        {
+          "label": "الماركات التجارية",
+          "key": "brands_link",
+          "value": "brands_link"
+        },
+        {
+          "label": "المدونة",
+          "key": "blog_link",
+          "value": "blog_link"
+        },
+        {
+          "label": "رابط خارجي",
+          "key": "custom",
+          "value": "custom"
+        }
+      ],
+      "value": "",
+      "conditions": [
+        {
+          "id": "show_rating_summary",
+          "operation": "=",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "eyebrow",
+      "type": "string",
+      "format": "text",
+      "label": "العنوان التمهيدي",
+      "icon": "sicon-clothes-tag",
+      "multilanguage": true,
+      "maxLength": 40,
+      "value": "آراء العملاء"
+    },
+    {
+      "id": "title",
+      "type": "string",
+      "format": "text",
+      "label": "العنوان الرئيسي",
+      "icon": "sicon-format-bold",
+      "multilanguage": true,
+      "maxLength": 80,
+      "value": "ما يقوله من ارتدوا شيك"
+    },
+    {
+      "id": "summary_eyebrow",
+      "type": "string",
+      "format": "text",
+      "label": "عنوان متوسط التقييم",
+      "icon": "sicon-medal",
+      "multilanguage": true,
+      "maxLength": 40,
+      "value": "متوسط التقييم",
+      "conditions": [
+        {
+          "id": "show_rating_summary",
+          "operation": "=",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "average_score",
+      "type": "string",
+      "format": "text",
+      "label": "تقييم مخصص (اختياري)",
+      "icon": "sicon-star",
+      "multilanguage": true,
+      "maxLength": 10,
+      "value": "٤٫٩",
+      "description": "اتركه فارغاً ليُحسب المتوسط تلقائياً من التقييمات المضافة.",
+      "conditions": [
+        {
+          "id": "show_rating_summary",
+          "operation": "=",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "total_reviews_caption",
+      "type": "string",
+      "format": "text",
+      "label": "نص عدد التقييمات (اختياري)",
+      "icon": "sicon-users",
+      "multilanguage": true,
+      "maxLength": 60,
+      "value": "بناءً على ١٬٢٤٠ تقييم موثّق",
+      "description": "اتركه فارغاً ليُعرض العدد التلقائي.",
+      "conditions": [
+        {
+          "id": "show_rating_summary",
+          "operation": "=",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "write_review_label",
+      "type": "string",
+      "format": "text",
+      "label": "نص زر إضافة تقييم",
+      "icon": "sicon-edit",
+      "multilanguage": true,
+      "maxLength": 40,
+      "value": "اكتب تقييمك",
+      "conditions": [
+        {
+          "id": "show_rating_summary",
+          "operation": "=",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "rev_hdr_items",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "بطاقات التقييمات"
+    },
+    {
+      "id": "reviews",
+      "type": "collection",
+      "format": "collection",
+      "icon": "sicon-quote",
+      "label": "قائمة آراء العملاء",
+      "item_label": "تقييم",
+      "minLength": 1,
+      "maxLength": 15,
+      "value": [
+        {
+          "reviewer_name": "نورة ك.",
+          "rating": 5,
+          "verified": true,
+          "review_text": "تغليف أنيق وتوصيل سريع. القماش مريح للاستخدام اليومي وألوانه تطابق الصور تماماً.",
+          "purchased_label": "اشترت: بنطلون كارجو",
+          "product_image": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=760&q=80"
+        },
+        {
+          "reviewer_name": "محمد ع.",
+          "rating": 5,
+          "verified": true,
+          "review_text": "الجودة تفوق السعر بكثير. اشتريت القطعة الثانية بعد أسبوع من وصول الأولى، والمقاس مضبوط تماماً.",
+          "purchased_label": "اشترى: جاكيت أوفرسايز",
+          "product_image": "https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?auto=format&fit=crop&w=760&q=80"
+        },
+        {
+          "reviewer_name": "سارة م.",
+          "rating": 5,
+          "verified": true,
+          "review_text": "قطعة تحسّها عليك من أول لبسة. الخامة ثقيلة والقصّة تماماً كما توقعتها، وصلتني بعد يومين فقط.",
+          "purchased_label": "اشترت: هودي روزوود",
+          "product_image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=760&q=80"
+        },
+        {
+          "reviewer_name": "فيصل ر.",
+          "rating": 5,
+          "verified": true,
+          "review_text": "قصّة الأكتاف المنسدلة متوازنة جداً وما تفقد شكلها بعد الغسيل. أفضل هودي في خزانتي حالياً.",
+          "purchased_label": "اشترى: سويت شيرت أسود",
+          "product_image": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=760&q=80"
+        },
+        {
+          "reviewer_name": "ريما هـ.",
+          "rating": 5,
+          "verified": true,
+          "review_text": "خدمة استبدال المقاس كانت أسرع تجربة تعاملت معها، واللون الأحادي يتنسق مع كل قطع التشكيلة.",
+          "purchased_label": "اشترت: بليزر صوفي واسع",
+          "product_image": "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=760&q=80"
+        },
+        {
+          "reviewer_name": "عمر ش.",
+          "rating": 4,
+          "verified": true,
+          "review_text": "تفاصيل الخياطة والسحابات تعطي إحساساً فاخراً، وخامة النسيج التقني مثالية لأيام السفر والتنقل.",
+          "purchased_label": "اشترى: سترة نايلون تقنية",
+          "product_image": "https://images.unsplash.com/photo-1483985988635-7672837f91c9?auto=format&fit=crop&w=760&q=80"
+        }
+      ],
+      "fields": [
+        {
+          "id": "reviews.reviewer_name",
+          "type": "string",
+          "format": "text",
+          "icon": "sicon-user",
+          "label": "اسم العميل",
+          "multilanguage": true,
+          "maxLength": 60,
+          "value": "سارة م."
+        },
+        {
+          "id": "reviews.rating",
+          "type": "items",
+          "format": "dropdown-list",
+          "icon": "sicon-pause",
+          "label": "عدد النجوم",
+          "source": "Manual",
+          "multichoice": false,
+          "searchable": false,
+          "selected": [
+            {
+              "label": "5 نجوم",
+              "value": "5",
+              "key": "k5g",
+              "icon": "sicon-minus-square"
+            }
+          ],
+          "options": [
+            {
+              "label": "5 نجوم",
+              "value": "5",
+              "key": "k5g",
+              "icon": "sicon-minus-square"
+            },
+            {
+              "label": "4 نجوم",
+              "value": "4",
+              "key": "k5h",
+              "icon": "sicon-layout-grid"
+            },
+            {
+              "label": "3 نجوم",
+              "value": "3",
+              "key": "k5i",
+              "icon": "sicon-three-square"
+            },
+            {
+              "label": "نجمتان",
+              "value": "2",
+              "key": "k5j",
+              "icon": "sicon-grid"
+            },
+            {
+              "label": "نجمة واحدة",
+              "value": "1",
+              "key": "k5k",
+              "icon": "sicon-list-numbered"
+            }
+          ]
+        },
+        {
+          "id": "reviews.verified",
+          "type": "boolean",
+          "format": "switch",
+          "label": "عميل موثّق",
+          "value": true,
+          "selected": true
+        },
+        {
+          "id": "reviews.review_text",
+          "type": "string",
+          "format": "textarea",
+          "icon": "sicon-quote-open",
+          "label": "نص التقييم",
+          "multilanguage": true,
+          "maxLength": 600,
+          "value": "قطعة تحسّها عليك من أول لبسة. الخامة ثقيلة والقصّة تماماً كما توقعتها."
+        },
+        {
+          "id": "reviews.product",
+          "type": "items",
+          "format": "dropdown-list",
+          "icon": "sicon-shopping-bag2",
+          "label": "المنتج المشترى (من المتجر - اختياري)",
+          "source": "products",
+          "multichoice": false,
+          "searchable": true,
+          "selected": [],
+          "options": []
+        },
+        {
+          "id": "reviews.purchased_label",
+          "type": "string",
+          "format": "text",
+          "icon": "sicon-tag",
+          "label": "نص المنتج يدوياً (اختياري)",
+          "multilanguage": true,
+          "maxLength": 80,
+          "value": "اشترت: هودي روزوود"
+        },
+        {
+          "id": "reviews.product_image",
+          "type": "string",
+          "format": "image",
+          "icon": "sicon-image",
+          "label": "صورة مصغرة للمنتج (عند عدم ربط منتج من المتجر)",
+          "value": null
+        }
+      ]
+    }
+  ],
+  "media": [
+    {
+      "key": "reviews.0.product_image",
+      "url": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=760&q=80"
+    },
+    {
+      "key": "reviews.1.product_image",
+      "url": "https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?auto=format&fit=crop&w=760&q=80"
+    },
+    {
+      "key": "reviews.2.product_image",
+      "url": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=760&q=80"
+    },
+    {
+      "key": "reviews.3.product_image",
+      "url": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=760&q=80"
+    },
+    {
+      "key": "reviews.4.product_image",
+      "url": "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=760&q=80"
+    },
+    {
+      "key": "reviews.5.product_image",
+      "url": "https://images.unsplash.com/photo-1483985988635-7672837f91c9?auto=format&fit=crop&w=760&q=80"
+    }
+  ]
+}

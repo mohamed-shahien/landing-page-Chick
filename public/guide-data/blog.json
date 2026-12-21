@@ -1,0 +1,435 @@
+{
+  "original": "https://cdn.files.salla.network/other/1982544170/7f0fc0c3-5d99-4c90-bda0-5a2baa1c5ee4-original.png",
+  "fields": [
+    {
+      "id": "hb_hdr_ctrl",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "إعدادات المكون والتحكم"
+    },
+    {
+      "id": "in_container",
+      "type": "boolean",
+      "format": "switch",
+      "label": "عرض المكون داخل حدود الصفحة (Container)",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "enable_motion",
+      "type": "boolean",
+      "format": "switch",
+      "label": "تفعيل حركة قلب الصفحات وتوليد العناوين",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "show_author_date",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار الكاتب والتاريخ",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "show_excerpt",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار مقتطف المقال",
+      "value": false,
+      "selected": false,
+      "required": false
+    },
+    {
+      "id": "show_tags",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار وسوم المقال",
+      "value": false,
+      "selected": false,
+      "required": false
+    },
+    {
+      "id": "show_stats",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار عداد الإعجابات والتعليقات",
+      "value": false,
+      "selected": false,
+      "required": false
+    },
+    {
+      "id": "max_posts",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-list-numbered",
+      "label": "عدد المقالات المعروضة",
+      "source": "Manual",
+      "multichoice": false,
+      "required": false,
+      "selected": [
+        {
+          "label": "4 مقالات (افتراضي)",
+          "value": "4",
+          "key": "kz7",
+          "icon": "sicon-layout-grid"
+        }
+      ],
+      "options": [
+        {
+          "label": "3 مقالات",
+          "value": "3",
+          "key": "kz6",
+          "icon": "sicon-minus-square"
+        },
+        {
+          "label": "4 مقالات (افتراضي)",
+          "value": "4",
+          "key": "kz7",
+          "icon": "sicon-layout-grid"
+        },
+        {
+          "label": "6 مقالات",
+          "value": "6",
+          "key": "kz8",
+          "icon": "sicon-three-square"
+        }
+      ]
+    },
+    {
+      "id": "card_aspect",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-frame-portrait",
+      "label": "نسبة أبعاد صور البطاقات",
+      "source": "Manual",
+      "multichoice": false,
+      "required": false,
+      "selected": [
+        {
+          "label": "إيديتوريال طولي 7:10 (افتراضي)",
+          "value": "editorial",
+          "key": "kza",
+          "icon": "sicon-frame-portrait"
+        }
+      ],
+      "options": [
+        {
+          "label": "إيديتوريال طولي 7:10 (افتراضي)",
+          "value": "editorial",
+          "key": "kza",
+          "icon": "sicon-frame-portrait"
+        },
+        {
+          "label": "طولي كلاسيكي (4:5)",
+          "value": "portrait",
+          "key": "kzb",
+          "icon": "sicon-iphone"
+        },
+        {
+          "label": "مربع (1:1)",
+          "value": "square",
+          "key": "kzc",
+          "icon": "sicon-layout-grid"
+        },
+        {
+          "label": "أفقي (4:3)",
+          "value": "landscape",
+          "key": "kzd",
+          "icon": "sicon-cellphone-landscape"
+        }
+      ]
+    },
+    {
+      "id": "hb_hdr_design",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "التصميم والألوان"
+    },
+    {
+      "id": "section_spacing",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-expand",
+      "label": "المسافات الرأسية للقسم",
+      "source": "Manual",
+      "multichoice": false,
+      "required": false,
+      "selected": [
+        {
+          "label": "واسع (افتراضي)",
+          "value": "spacious",
+          "key": "ky7",
+          "icon": "sicon-arrow-expand"
+        }
+      ],
+      "options": [
+        {
+          "label": "بدون مسافة",
+          "value": "none",
+          "key": "ky4",
+          "icon": "sicon-minus-circle"
+        },
+        {
+          "label": "مضغوط",
+          "value": "compact",
+          "key": "ky5",
+          "icon": "sicon-arrow-shrink"
+        },
+        {
+          "label": "متوازن",
+          "value": "balanced",
+          "key": "ky6",
+          "icon": "sicon-align-justify"
+        },
+        {
+          "label": "واسع (افتراضي)",
+          "value": "spacious",
+          "key": "ky7",
+          "icon": "sicon-arrow-expand"
+        }
+      ]
+    },
+    {
+      "id": "surface_tone",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-format-fill",
+      "label": "درجة خلفية القسم",
+      "source": "Manual",
+      "multichoice": false,
+      "required": false,
+      "selected": [
+        {
+          "label": "أساسي (أبيض)",
+          "value": "default",
+          "key": "ky8",
+          "icon": "sicon-sun"
+        }
+      ],
+      "options": [
+        {
+          "label": "أساسي (أبيض)",
+          "value": "default",
+          "key": "ky8",
+          "icon": "sicon-sun"
+        },
+        {
+          "label": "خلفية هادئة (رمادي فاتح)",
+          "value": "subtle",
+          "key": "ky9",
+          "icon": "sicon-cloud"
+        },
+        {
+          "label": "داكن (معكوس)",
+          "value": "inverse",
+          "key": "kz1",
+          "icon": "sicon-moon"
+        }
+      ]
+    },
+    {
+      "id": "section_divider",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-align-justify",
+      "label": "الفواصل الأفقية للقسم",
+      "source": "Manual",
+      "multichoice": false,
+      "required": false,
+      "selected": [
+        {
+          "label": "بدون فاصل",
+          "value": "none",
+          "key": "kz2",
+          "icon": "sicon-minus-circle"
+        }
+      ],
+      "options": [
+        {
+          "label": "بدون فاصل",
+          "value": "none",
+          "key": "kz2",
+          "icon": "sicon-minus-circle"
+        },
+        {
+          "label": "خط علوي",
+          "value": "top",
+          "key": "kz3",
+          "icon": "sicon-add_row_before"
+        },
+        {
+          "label": "خط سفلي",
+          "value": "bottom",
+          "key": "kz4",
+          "icon": "sicon-add_row_after"
+        },
+        {
+          "label": "خط علوي وسفلي",
+          "value": "both",
+          "key": "kz5",
+          "icon": "sicon-align-justify"
+        }
+      ]
+    },
+    {
+      "id": "use_brand_colors",
+      "type": "boolean",
+      "format": "switch",
+      "label": "استخدام ألوان هوية المتجر",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "section_bg",
+      "type": "string",
+      "format": "color",
+      "icon": "sicon-format-fill",
+      "label": "لون خلفية القسم المخصص",
+      "value": "#FFFFFF",
+      "required": false,
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_text_color",
+      "type": "string",
+      "format": "color",
+      "icon": "sicon-format-text-color",
+      "label": "لون النصوص المخصص",
+      "value": "#000000",
+      "required": false,
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_btn_bg",
+      "type": "string",
+      "format": "color",
+      "icon": "sicon-format-shapes",
+      "label": "لون خلفية الأزرار المخصص",
+      "value": "#000000",
+      "required": false,
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "hb_hdr_content",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "المحتوى النصي والمقالات"
+    },
+    {
+      "id": "eyebrow",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-format-text-alt",
+      "label": "النص العلوي الصغير",
+      "multilanguage": true,
+      "maxLength": 60,
+      "required": false,
+      "value": "من المدونة"
+    },
+    {
+      "id": "title",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-format-bold",
+      "label": "العنوان الرئيسي — السطر الأول",
+      "multilanguage": true,
+      "maxLength": 100,
+      "required": false,
+      "value": "إطلالتك تبدأ من هنا."
+    },
+    {
+      "id": "description",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-typography",
+      "label": "العنوان الرئيسي — السطر الثاني (بلون خافت)",
+      "multilanguage": true,
+      "maxLength": 160,
+      "required": false,
+      "value": "اقرأ قبل أن تختار."
+    },
+    {
+      "id": "cta_label",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-magic-wand",
+      "label": "نص زر عرض كل المقالات",
+      "multilanguage": true,
+      "maxLength": 50,
+      "required": false,
+      "value": "عرض كل المقالات"
+    },
+    {
+      "id": "cta_link",
+      "type": "items",
+      "format": "variable-list",
+      "inputType": "url",
+      "icon": "sicon-link",
+      "label": "رابط زر عرض الكل",
+      "maxLength": 1500,
+      "searchable": true,
+      "required": false,
+      "multichoice": false,
+      "source": "custom",
+      "sources": [
+        {
+          "label": "المدونة",
+          "key": "blog_link",
+          "value": "blog_link"
+        },
+        {
+          "label": "تصنيف ضمن المدونة",
+          "key": "blog_categories",
+          "value": "blog_categories"
+        },
+        {
+          "label": "رابط خارجي",
+          "key": "custom",
+          "value": "custom"
+        }
+      ],
+      "value": "/blog"
+    },
+    {
+      "id": "posts",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-window-layout",
+      "label": "مقالات مخصصة (اتركه فارغًا لعرض أحدث المقالات تلقائيًا)",
+      "selected": [],
+      "options": [],
+      "required": false,
+      "multichoice": true,
+      "source": "blog_articles",
+      "searchable": true,
+      "maxLength": 10
+    }
+  ],
+  "media": []
+}

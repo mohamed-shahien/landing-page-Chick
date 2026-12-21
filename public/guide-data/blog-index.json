@@ -1,0 +1,395 @@
+{
+  "original": "",
+  "fields": [
+    {
+      "id": "static-chic-blog",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "إعدادات صفحة المدونة والمقالات",
+      "groups": [
+        "blog.index"
+      ]
+    },
+    {
+      "id": "blog_show_featured_gallery",
+      "type": "boolean",
+      "format": "switch",
+      "icon": "sicon-image-carousel",
+      "label": "إظهار معرض المقالات المميزة بالتمرير (3D Gallery)",
+      "value": true,
+      "groups": [
+        "blog.index"
+      ]
+    },
+    {
+      "id": "blog_show_breadcrumbs",
+      "type": "boolean",
+      "format": "switch",
+      "icon": "sicon-link",
+      "label": "إظهار مسار التنقل (Breadcrumb)",
+      "value": true,
+      "groups": [
+        "blog.index"
+      ]
+    },
+    {
+      "id": "blog_show_popular",
+      "type": "boolean",
+      "format": "switch",
+      "icon": "sicon-books",
+      "label": "إظهار قسم الأكثر قراءة",
+      "value": true,
+      "groups": [
+        "blog.index"
+      ]
+    },
+    {
+      "id": "blog_show_related",
+      "type": "boolean",
+      "format": "switch",
+      "icon": "sicon-book-open",
+      "label": "إظهار المقالات المشابهة أسفل المقال",
+      "value": true,
+      "groups": [
+        "blog.index"
+      ]
+    },
+    {
+      "id": "blog_show_excerpt",
+      "type": "boolean",
+      "format": "switch",
+      "icon": "sicon-paragraph",
+      "label": "إظهار مقتطف المقال داخل البطاقات",
+      "value": true,
+      "groups": [
+        "blog.index"
+      ]
+    },
+    {
+      "id": "blog_show_tags",
+      "type": "boolean",
+      "format": "switch",
+      "icon": "sicon-hashtag",
+      "label": "إظهار الوسوم داخل بطاقات المقالات",
+      "value": true,
+      "groups": [
+        "blog.index"
+      ]
+    },
+    {
+      "id": "blog_show_author_date",
+      "type": "boolean",
+      "format": "switch",
+      "icon": "sicon-calendar-user",
+      "label": "إظهار اسم الكاتب وتاريخ النشر",
+      "value": true,
+      "groups": [
+        "blog.index"
+      ]
+    },
+    {
+      "id": "blog_show_stats",
+      "type": "boolean",
+      "format": "switch",
+      "icon": "sicon-eye",
+      "label": "إظهار عداد الإعجابات والتعليقات في البطاقات",
+      "value": true,
+      "groups": [
+        "blog.index"
+      ]
+    },
+    {
+      "id": "blog_show_share_button",
+      "type": "boolean",
+      "format": "switch",
+      "icon": "sicon-share-alt",
+      "label": "إظهار زر مشاركة المقال",
+      "value": true,
+      "groups": [
+        "blog.index"
+      ]
+    },
+    {
+      "id": "blog_show_reading_progress",
+      "type": "boolean",
+      "format": "switch",
+      "icon": "sicon-timer",
+      "label": "إظهار شريط تقدم القراءة أعلى صفحة المقال",
+      "value": true,
+      "groups": [
+        "blog.index"
+      ]
+    },
+    {
+      "id": "blog_enable_animations",
+      "type": "boolean",
+      "format": "switch",
+      "icon": "sicon-magic-wand",
+      "label": "تفعيل حركات الظهور والبارالاكس في المدونة",
+      "value": true,
+      "groups": [
+        "blog.index"
+      ]
+    },
+    {
+      "id": "static-chic-blog-layout",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "التخطيط والشبكة",
+      "groups": [
+        "blog.index"
+      ]
+    },
+    {
+      "id": "blog_grid_columns",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-layout-grid",
+      "label": "عدد أعمدة المقالات في سطح المكتب",
+      "source": "Manual",
+      "multichoice": false,
+      "selected": [
+        {
+          "label": "4 أعمدة (افتراضي)",
+          "value": "4",
+          "key": "kq3",
+          "icon": "sicon-three-square"
+        }
+      ],
+      "options": [
+        {
+          "label": "عمودان (عرض تحريري واسع)",
+          "value": "2",
+          "key": "kq1",
+          "icon": "sicon-minus-square"
+        },
+        {
+          "label": "3 أعمدة (متوازن)",
+          "value": "3",
+          "key": "kq2",
+          "icon": "sicon-layout-grid"
+        },
+        {
+          "label": "4 أعمدة (افتراضي)",
+          "value": "4",
+          "key": "kq3",
+          "icon": "sicon-three-square"
+        }
+      ],
+      "groups": [
+        "blog.index"
+      ]
+    },
+    {
+      "id": "blog_card_aspect_ratio",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-frame-portrait",
+      "label": "نسبة أبعاد صور بطاقات المقالات",
+      "source": "Manual",
+      "multichoice": false,
+      "selected": [
+        {
+          "label": "إيديتوريال طولي 7:10 (افتراضي)",
+          "value": "editorial",
+          "key": "kq4",
+          "icon": "sicon-frame-portrait"
+        }
+      ],
+      "options": [
+        {
+          "label": "إيديتوريال طولي 7:10 (افتراضي)",
+          "value": "editorial",
+          "key": "kq4",
+          "icon": "sicon-frame-portrait"
+        },
+        {
+          "label": "طولي كلاسيكي (4:5)",
+          "value": "portrait",
+          "key": "kq5",
+          "icon": "sicon-iphone"
+        },
+        {
+          "label": "مربع (1:1)",
+          "value": "square",
+          "key": "kq6",
+          "icon": "sicon-layout-grid"
+        },
+        {
+          "label": "أفقي (4:3)",
+          "value": "landscape",
+          "key": "kq7",
+          "icon": "sicon-cellphone-landscape"
+        }
+      ],
+      "groups": [
+        "blog.index"
+      ]
+    },
+    {
+      "id": "blog_featured_count",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-list-numbered",
+      "label": "عدد المقالات في المعرض ثلاثي الأبعاد",
+      "source": "Manual",
+      "multichoice": false,
+      "conditions": [
+        {
+          "id": "blog_show_featured_gallery",
+          "operation": "=",
+          "value": true
+        }
+      ],
+      "selected": [
+        {
+          "label": "4 مقالات (افتراضي)",
+          "value": "4",
+          "key": "kr2",
+          "icon": "sicon-layout-grid"
+        }
+      ],
+      "options": [
+        {
+          "label": "3 مقالات",
+          "value": "3",
+          "key": "kr1",
+          "icon": "sicon-minus-square"
+        },
+        {
+          "label": "4 مقالات (افتراضي)",
+          "value": "4",
+          "key": "kr2",
+          "icon": "sicon-layout-grid"
+        },
+        {
+          "label": "5 مقالات",
+          "value": "5",
+          "key": "kr3",
+          "icon": "sicon-three-square"
+        },
+        {
+          "label": "6 مقالات",
+          "value": "6",
+          "key": "kr4",
+          "icon": "sicon-grid"
+        }
+      ],
+      "groups": [
+        "blog.index"
+      ]
+    },
+    {
+      "id": "blog_popular_count",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-newspaper",
+      "label": "عدد مقالات قسم الأكثر قراءة",
+      "source": "Manual",
+      "multichoice": false,
+      "conditions": [
+        {
+          "id": "blog_show_popular",
+          "operation": "=",
+          "value": true
+        }
+      ],
+      "selected": [
+        {
+          "label": "4 مقالات (افتراضي)",
+          "value": "4",
+          "key": "kr7",
+          "icon": "sicon-three-square"
+        }
+      ],
+      "options": [
+        {
+          "label": "مقالان",
+          "value": "2",
+          "key": "kr5",
+          "icon": "sicon-minus-square"
+        },
+        {
+          "label": "3 مقالات",
+          "value": "3",
+          "key": "kr6",
+          "icon": "sicon-layout-grid"
+        },
+        {
+          "label": "4 مقالات (افتراضي)",
+          "value": "4",
+          "key": "kr7",
+          "icon": "sicon-three-square"
+        }
+      ],
+      "groups": [
+        "blog.index"
+      ]
+    },
+    {
+      "id": "static-chic-blog-copy",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "العناوين والوصف",
+      "groups": [
+        "blog.index"
+      ]
+    },
+    {
+      "id": "blog_hero_eyebrow",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-tag",
+      "label": "العنوان الفرعي العلوي",
+      "multilanguage": true,
+      "maxLength": 40,
+      "value": "المدونة",
+      "groups": [
+        "blog.index"
+      ]
+    },
+    {
+      "id": "blog_hero_title_line1",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-type-square",
+      "label": "العنوان الرئيسي — السطر الأول",
+      "multilanguage": true,
+      "maxLength": 80,
+      "value": "ستايل الشارع،",
+      "groups": [
+        "blog.index"
+      ]
+    },
+    {
+      "id": "blog_hero_title_line2",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-pencil",
+      "label": "العنوان الرئيسي — السطر الثاني (الهادئ)",
+      "multilanguage": true,
+      "maxLength": 80,
+      "value": "خطوة بسيطة كل مرة.",
+      "groups": [
+        "blog.index"
+      ]
+    },
+    {
+      "id": "blog_hero_description",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-paragraph",
+      "label": "وصف المدونة",
+      "multilanguage": true,
+      "maxLength": 220,
+      "value": "نصائح تنسيق ودلائل خامات من فريق CHIC، كل مقال مبني على إطلالة حقيقية.",
+      "groups": [
+        "blog.index"
+      ]
+    }
+  ],
+  "media": []
+}

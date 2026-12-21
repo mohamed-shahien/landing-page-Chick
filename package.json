@@ -6,7 +6,10 @@
     "node": "24.x"
   },
   "scripts": {
-    "test": "tsx --test tests/upload.test.ts",
+    "test": "tsx --test tests/upload.test.ts tests/guide.test.tsx",
+    "guide:generate": "tsx scripts/guide.ts generate",
+    "guide:check": "tsx scripts/guide.ts check",
+    "guide:apply": "tsx scripts/guide.ts apply",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",

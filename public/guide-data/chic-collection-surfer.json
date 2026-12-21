@@ -1,0 +1,547 @@
+{
+  "original": "https://cdn.files.salla.network/other/1516338577/42fde461-7039-445e-8bf9-64c8172a5d5b-original.png",
+  "fields": [
+    {
+      "id": "cs_hdr_ctrl",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "إعدادات المكون والتحكم"
+    },
+    {
+      "id": "in_container",
+      "type": "boolean",
+      "format": "switch",
+      "label": "عرض المكون داخل حدود الصفحة (Container)",
+      "value": false,
+      "selected": false,
+      "required": false
+    },
+    {
+      "id": "enable_motion",
+      "type": "boolean",
+      "format": "switch",
+      "label": "تفعيل حركة التصفح ثلاثي الأبعاد والانتقالات",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "scroll_mode",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "وضع التفاعل والتمرير",
+      "description": "اختر بين تصفح المنتجات مع تمرير الصفحة أو منصة ثابتة بالسحب باليد/الماوس والأزرار دون حجز التمرير",
+      "icon": "sicon-magic-wand",
+      "source": "Manual",
+      "required": true,
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "تثبيت وتصفح المنتجات مع تمرير الصفحة (Pinned Scroll)",
+          "value": "pinned_scroll",
+          "key": "ksm5",
+          "icon": "sicon-layout-grid"
+        }
+      ],
+      "options": [
+        {
+          "label": "تثبيت وتصفح المنتجات مع تمرير الصفحة (Pinned Scroll)",
+          "value": "pinned_scroll",
+          "key": "ksm5",
+          "icon": "sicon-layout-grid"
+        },
+        {
+          "label": "منصة ثابتة تفاعلية بالسحب والأزرار (بدون حجز التمرير)",
+          "value": "interactive_stage",
+          "key": "ksm6",
+          "icon": "sicon-hand"
+        }
+      ]
+    },
+    {
+      "id": "section_spacing",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "المسافات الرأسية للقسم",
+      "icon": "sicon-expand",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "بدون مسافة",
+          "value": "none",
+          "key": "kgn",
+          "icon": "sicon-minus-circle"
+        }
+      ],
+      "options": [
+        {
+          "label": "بدون مسافة",
+          "value": "none",
+          "key": "kgn",
+          "icon": "sicon-minus-circle"
+        },
+        {
+          "label": "مضغوط (Compact)",
+          "value": "compact",
+          "key": "kgo",
+          "icon": "sicon-arrow-shrink"
+        },
+        {
+          "label": "متوازن (Balanced)",
+          "value": "balanced",
+          "key": "kgp",
+          "icon": "sicon-align-justify"
+        },
+        {
+          "label": "واسع (Spacious)",
+          "value": "spacious",
+          "key": "kgq",
+          "icon": "sicon-arrow-expand"
+        }
+      ]
+    },
+    {
+      "id": "spacing_trim",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "إزالة مسافة طرف القسم",
+      "icon": "sicon-arrow-shrink",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "الإبقاء على المسافتين",
+          "value": "none",
+          "key": "kgr",
+          "icon": "sicon-align-justify"
+        }
+      ],
+      "options": [
+        {
+          "label": "الإبقاء على المسافتين",
+          "value": "none",
+          "key": "kgr",
+          "icon": "sicon-align-justify"
+        },
+        {
+          "label": "إزالة المسافة العلوية",
+          "value": "top",
+          "key": "kgs",
+          "icon": "sicon-arrow-up"
+        },
+        {
+          "label": "إزالة المسافة السفلية",
+          "value": "bottom",
+          "key": "kgt",
+          "icon": "sicon-arrow-down"
+        }
+      ]
+    },
+    {
+      "id": "show_divider",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "خط الفاصل الحدودي",
+      "icon": "sicon-format-border-color",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "بدون فاصل",
+          "value": "none",
+          "key": "kgu",
+          "icon": "sicon-minus-circle"
+        }
+      ],
+      "options": [
+        {
+          "label": "بدون فاصل",
+          "value": "none",
+          "key": "kgu",
+          "icon": "sicon-minus-circle"
+        },
+        {
+          "label": "فاصل علوي",
+          "value": "top",
+          "key": "kgv",
+          "icon": "sicon-add_row_before"
+        },
+        {
+          "label": "فاصل سفلي",
+          "value": "bottom",
+          "key": "kgw",
+          "icon": "sicon-add_row_after"
+        },
+        {
+          "label": "علوي وسفلي",
+          "value": "both",
+          "key": "kgx",
+          "icon": "sicon-align-justify"
+        }
+      ]
+    },
+    {
+      "id": "interaction_mode",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-mouse-buttons",
+      "label": "تأثير التفاعل عند تمرير المؤشر",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "مغناطيسي (تكبير وتقريب)",
+          "value": "magnetic",
+          "key": "kgy",
+          "icon": "sicon-layout-grid"
+        }
+      ],
+      "options": [
+        {
+          "label": "مغناطيسي (تكبير وتقريب)",
+          "value": "magnetic",
+          "key": "kgy",
+          "icon": "sicon-layout-grid"
+        },
+        {
+          "label": "ارتفاع للأعلى (Uplift)",
+          "value": "uplift",
+          "key": "kgz",
+          "icon": "sicon-grid"
+        },
+        {
+          "label": "بسيط بدون تتبع مؤشر",
+          "value": "simple",
+          "key": "kh0",
+          "icon": "sicon-eye-off"
+        }
+      ]
+    },
+    {
+      "id": "cs_hdr_design",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "التصميم وألوان الهوية"
+    },
+    {
+      "id": "surface_tone",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "نمط خلفية القسم",
+      "icon": "sicon-swatchbook",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "داكن عكسي (Inverse)",
+          "value": "inverse",
+          "key": "kh3",
+          "icon": "sicon-moon"
+        }
+      ],
+      "options": [
+        {
+          "label": "فاتح نقي (Default)",
+          "value": "default",
+          "key": "kh1",
+          "icon": "sicon-sun"
+        },
+        {
+          "label": "رمادي تحريري (Subtle)",
+          "value": "subtle",
+          "key": "kh2",
+          "icon": "sicon-cloud"
+        },
+        {
+          "label": "داكن عكسي (Inverse)",
+          "value": "inverse",
+          "key": "kh3",
+          "icon": "sicon-moon"
+        }
+      ]
+    },
+    {
+      "id": "use_brand_colors",
+      "type": "boolean",
+      "format": "switch",
+      "label": "استخدام ألوان هوية المتجر",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "section_bg",
+      "type": "string",
+      "format": "color",
+      "inputType": "color",
+      "label": "لون خلفية القسم",
+      "icon": "sicon-format-fill",
+      "value": "#000000",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_text_color",
+      "type": "string",
+      "format": "color",
+      "inputType": "color",
+      "label": "لون العناوين الرئيسي",
+      "icon": "sicon-type-square",
+      "value": "#FFFFFF",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_muted_text_color",
+      "type": "string",
+      "format": "color",
+      "inputType": "color",
+      "label": "لون النصوص الثانوية",
+      "icon": "sicon-format-text",
+      "value": "#6B6B6B",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_btn_bg",
+      "type": "string",
+      "format": "color",
+      "inputType": "color",
+      "label": "لون خلفية الزر",
+      "icon": "sicon-box",
+      "value": "#FFFFFF",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_btn_label",
+      "type": "string",
+      "format": "color",
+      "inputType": "color",
+      "label": "لون نص الزر",
+      "icon": "sicon-format-text-alt",
+      "value": "#000000",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "cs_hdr_products",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "مصدر المنتجات المعروضة"
+    },
+    {
+      "id": "products_source",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-shopping-bag2",
+      "label": "مصدر المنتجات",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "أحدث المنتجات",
+          "value": "latest",
+          "key": "kh4",
+          "icon": "sicon-clock"
+        }
+      ],
+      "options": [
+        {
+          "label": "أحدث المنتجات",
+          "value": "latest",
+          "key": "kh4",
+          "icon": "sicon-clock"
+        },
+        {
+          "label": "منتجات مختارة يدوياً",
+          "value": "selected",
+          "key": "kh5",
+          "icon": "sicon-list-check"
+        },
+        {
+          "label": "من تصنيف محدد",
+          "value": "category",
+          "key": "kh6",
+          "icon": "sicon-folder-open"
+        },
+        {
+          "label": "المنتجات المخفّضة",
+          "value": "sales",
+          "key": "kh7",
+          "icon": "sicon-discount-calculator"
+        }
+      ]
+    },
+    {
+      "id": "selected_products",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-list-check",
+      "label": "اختر المنتجات",
+      "source": "products",
+      "multichoice": true,
+      "searchable": true,
+      "value": [],
+      "conditions": [
+        {
+          "id": "products_source",
+          "operation": "=",
+          "value": "selected"
+        }
+      ]
+    },
+    {
+      "id": "category_id",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-filter",
+      "label": "اختر التصنيف",
+      "source": "categories",
+      "multichoice": false,
+      "searchable": true,
+      "value": [],
+      "conditions": [
+        {
+          "id": "products_source",
+          "operation": "=",
+          "value": "category"
+        }
+      ]
+    },
+    {
+      "id": "products_limit",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-list-numbered",
+      "label": "عدد البطاقات المعروضة",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "10 منتجات (موصى به)",
+          "value": "10",
+          "key": "kha",
+          "icon": "sicon-three-square"
+        }
+      ],
+      "options": [
+        {
+          "label": "6 منتجات",
+          "value": "6",
+          "key": "kh8",
+          "icon": "sicon-minus-square"
+        },
+        {
+          "label": "8 منتجات",
+          "value": "8",
+          "key": "kh9",
+          "icon": "sicon-layout-grid"
+        },
+        {
+          "label": "10 منتجات (موصى به)",
+          "value": "10",
+          "key": "kha",
+          "icon": "sicon-three-square"
+        },
+        {
+          "label": "12 منتجاً",
+          "value": "12",
+          "key": "khb",
+          "icon": "sicon-grid"
+        },
+        {
+          "label": "16 منتجاً",
+          "value": "16",
+          "key": "khc",
+          "icon": "sicon-list-numbered"
+        }
+      ]
+    },
+    {
+      "id": "cs_hdr_content",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "المحتوى النصي"
+    },
+    {
+      "id": "eyebrow",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-tag-special",
+      "label": "العنوان الفرعي العلوي",
+      "multilanguage": true,
+      "maxLength": 60,
+      "value": "تشكيلة شيك ٢٠٢٦"
+    },
+    {
+      "id": "title",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-format-bold",
+      "label": "العنوان الرئيسي",
+      "multilanguage": true,
+      "maxLength": 80,
+      "value": "تصفّح الإصدار"
+    },
+    {
+      "id": "scroll_hint",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-eye",
+      "label": "نص تلميح التصفح",
+      "multilanguage": true,
+      "maxLength": 80,
+      "value": "مرّر للتصفح · اضغط على أي قطعة"
+    },
+    {
+      "id": "cta_label",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-magic-wand",
+      "label": "نص زر عرض المنتج (خلف البطاقة)",
+      "multilanguage": true,
+      "maxLength": 40,
+      "value": "عرض المنتج"
+    }
+  ],
+  "media": []
+}

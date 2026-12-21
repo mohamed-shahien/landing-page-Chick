@@ -1,0 +1,637 @@
+{
+  "original": "",
+  "fields": [
+    {
+      "id": "static-chic-offers-controls",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "إعدادات صفحة التخفيضات",
+      "groups": [
+        "product.offers"
+      ]
+    },
+    {
+      "id": "offers_show_breadcrumbs",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار مسار التنقل (Breadcrumb)",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.offers"
+      ]
+    },
+    {
+      "id": "offers_show_count",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار عدد المنتجات المخفضة",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.offers"
+      ]
+    },
+    {
+      "id": "offers_show_discount_tags",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار شرائح تصفية نسب الخصم",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.offers"
+      ]
+    },
+    {
+      "id": "offers_show_sort_bar",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار شريط الترتيب",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.offers"
+      ]
+    },
+    {
+      "id": "offers_desktop_cols",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-grid",
+      "label": "عدد أعمدة المنتجات على سطح المكتب",
+      "source": "Manual",
+      "multichoice": false,
+      "selected": [
+        {
+          "label": "4 أعمدة",
+          "value": "4",
+          "key": "k1a",
+          "icon": "sicon-layout-grid"
+        }
+      ],
+      "options": [
+        {
+          "label": "3 أعمدة",
+          "value": "3",
+          "key": "k19",
+          "icon": "sicon-minus-square"
+        },
+        {
+          "label": "4 أعمدة",
+          "value": "4",
+          "key": "k1a",
+          "icon": "sicon-layout-grid"
+        }
+      ],
+      "groups": [
+        "product.offers"
+      ]
+    },
+    {
+      "id": "static-chic-offers-content",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "العنوان والوصف",
+      "groups": [
+        "product.offers"
+      ]
+    },
+    {
+      "id": "offers_custom_title",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-type-square",
+      "label": "عنوان صفحة العروض",
+      "multilanguage": true,
+      "maxLength": 60,
+      "value": "العروض والتخفيضات",
+      "groups": [
+        "product.offers"
+      ]
+    },
+    {
+      "id": "offers_description",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-paragraph",
+      "label": "وصف صفحة العروض",
+      "multilanguage": true,
+      "maxLength": 200,
+      "value": "خصومات على قطع مختارة لفترة محدودة. الأسعار القديمة والجديدة ظاهرة، والعرض ينتهي بالتوقيت المكتوب على البطاقة.",
+      "groups": [
+        "product.offers"
+      ]
+    },
+    {
+      "id": "static-chic-offers-banner",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "بانر صفحة العروض",
+      "groups": [
+        "product.offers"
+      ]
+    },
+    {
+      "id": "offers_show_banner",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار بانر أعلى صفحة العروض",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.offers"
+      ]
+    },
+    {
+      "id": "offers_banner_style",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-magic-wand",
+      "label": "نمط بانر صفحة العروض",
+      "source": "Manual",
+      "multichoice": false,
+      "selected": [
+        {
+          "label": "البانر الكلاسيكي (صورة أو فيديو)",
+          "value": "media",
+          "key": "ky1",
+          "icon": "sicon-image"
+        }
+      ],
+      "options": [
+        {
+          "label": "البانر الكلاسيكي (صورة أو فيديو)",
+          "value": "media",
+          "key": "ky1",
+          "icon": "sicon-image"
+        },
+        {
+          "label": "تفاعلي — حروف تنتفخ مع المؤشر (الفكرة ٢)",
+          "value": "bulge_letters",
+          "key": "ky2",
+          "icon": "sicon-format-bold"
+        },
+        {
+          "label": "تفاعلي — شريط متحرك على مسار مع صور (الفكرة ٣)",
+          "value": "ribbon_path",
+          "key": "ky3",
+          "icon": "sicon-award-ribbon"
+        }
+      ],
+      "conditions": [
+        {
+          "id": "offers_show_banner",
+          "operation": "=",
+          "value": true
+        }
+      ],
+      "groups": [
+        "product.offers"
+      ]
+    },
+    {
+      "id": "offers_banner_eyebrow",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-format-text-alt",
+      "label": "النص العلوي الصغير للبانر التفاعلي",
+      "multilanguage": true,
+      "maxLength": 60,
+      "value": "تخفيضات نهاية الموسم",
+      "conditions": [
+        {
+          "id": "offers_show_banner",
+          "operation": "=",
+          "value": true
+        }
+      ],
+      "groups": [
+        "product.offers"
+      ]
+    },
+    {
+      "id": "offers_banner_bulge_text",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-format-bold",
+      "label": "نص الحروف الكبيرة المنتفخة",
+      "multilanguage": true,
+      "maxLength": 30,
+      "value": "SALE 70%",
+      "conditions": [
+        {
+          "id": "offers_show_banner",
+          "operation": "=",
+          "value": true
+        },
+        {
+          "id": "offers_banner_style",
+          "operation": "=",
+          "value": "bulge_letters"
+        }
+      ],
+      "groups": [
+        "product.offers"
+      ]
+    },
+    {
+      "id": "offers_banner_ribbon_text",
+      "type": "string",
+      "format": "textarea",
+      "icon": "sicon-award-ribbon",
+      "label": "عناصر نص الشريط المتحرك (سطر لكل عنصر)",
+      "description": "اكتب كل عبارة في سطر مستقل، وسيتم فصلها بنقطة تلقائيًا وتمريرها على المسار المنحني.",
+      "multilanguage": true,
+      "maxLength": 300,
+      "value": "تخفيضات نهاية الموسم\nحتى ٧٠٪\nينتهي قريبًا",
+      "conditions": [
+        {
+          "id": "offers_show_banner",
+          "operation": "=",
+          "value": true
+        },
+        {
+          "id": "offers_banner_style",
+          "operation": "=",
+          "value": "ribbon_path"
+        }
+      ],
+      "groups": [
+        "product.offers"
+      ]
+    },
+    {
+      "id": "offers_banner_cta_label",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-discount-calculator",
+      "label": "نص زر البانر التفاعلي",
+      "multilanguage": true,
+      "maxLength": 50,
+      "value": "تسوّق العروض",
+      "conditions": [
+        {
+          "id": "offers_show_banner",
+          "operation": "=",
+          "value": true
+        }
+      ],
+      "groups": [
+        "product.offers"
+      ]
+    },
+    {
+      "id": "offers_banner_ribbon_img_1",
+      "type": "string",
+      "format": "image",
+      "icon": "sicon-image",
+      "label": "صورة الشريط الأولى",
+      "value": "https://cdn.files.salla.network/other/1982544170/4b6dbefe-c16a-4d06-87a5-2ff4f6604565-original.jpeg",
+      "conditions": [
+        {
+          "id": "offers_show_banner",
+          "operation": "=",
+          "value": true
+        },
+        {
+          "id": "offers_banner_style",
+          "operation": "=",
+          "value": "ribbon_path"
+        }
+      ],
+      "groups": [
+        "product.offers"
+      ]
+    },
+    {
+      "id": "offers_banner_ribbon_img_2",
+      "type": "string",
+      "format": "image",
+      "icon": "sicon-images",
+      "label": "صورة الشريط الثانية",
+      "value": "https://cdn.files.salla.network/other/1982544170/1ec0b8cd-1c32-4216-8b5c-e96a09c841f2-original.jpeg",
+      "conditions": [
+        {
+          "id": "offers_show_banner",
+          "operation": "=",
+          "value": true
+        },
+        {
+          "id": "offers_banner_style",
+          "operation": "=",
+          "value": "ribbon_path"
+        }
+      ],
+      "groups": [
+        "product.offers"
+      ]
+    },
+    {
+      "id": "offers_banner_ribbon_img_3",
+      "type": "string",
+      "format": "image",
+      "icon": "sicon-image-carousel",
+      "label": "صورة الشريط الثالثة",
+      "value": "https://cdn.files.salla.network/other/1982544170/28a5221c-29fd-414b-b97e-df36861951dc-original.jpeg",
+      "conditions": [
+        {
+          "id": "offers_show_banner",
+          "operation": "=",
+          "value": true
+        },
+        {
+          "id": "offers_banner_style",
+          "operation": "=",
+          "value": "ribbon_path"
+        }
+      ],
+      "groups": [
+        "product.offers"
+      ]
+    },
+    {
+      "id": "offers_banner_height",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-expand",
+      "label": "ارتفاع البانر",
+      "source": "Manual",
+      "multichoice": false,
+      "selected": [
+        {
+          "label": "متوازن (280px — افتراضي)",
+          "value": "balanced",
+          "key": "k1c",
+          "icon": "sicon-align-justify"
+        }
+      ],
+      "options": [
+        {
+          "label": "مضغوط (220px)",
+          "value": "compact",
+          "key": "k1b",
+          "icon": "sicon-arrow-shrink"
+        },
+        {
+          "label": "متوازن (280px — افتراضي)",
+          "value": "balanced",
+          "key": "k1c",
+          "icon": "sicon-align-justify"
+        },
+        {
+          "label": "عالي (360px)",
+          "value": "tall",
+          "key": "k1d",
+          "icon": "sicon-arrow-expand"
+        }
+      ],
+      "conditions": [
+        {
+          "id": "offers_show_banner",
+          "operation": "=",
+          "value": true
+        },
+        {
+          "id": "offers_banner_style",
+          "operation": "=",
+          "value": "media"
+        }
+      ],
+      "groups": [
+        "product.offers"
+      ]
+    },
+    {
+      "id": "offers_banner_media_type",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-play-circle",
+      "label": "نوع وسائط البانر",
+      "source": "Manual",
+      "multichoice": false,
+      "selected": [
+        {
+          "label": "صورة",
+          "value": "image",
+          "key": "k1e",
+          "icon": "sicon-image"
+        }
+      ],
+      "options": [
+        {
+          "label": "صورة",
+          "value": "image",
+          "key": "k1e",
+          "icon": "sicon-image"
+        },
+        {
+          "label": "رابط فيديو",
+          "value": "video",
+          "key": "k1f",
+          "icon": "sicon-film"
+        }
+      ],
+      "conditions": [
+        {
+          "id": "offers_show_banner",
+          "operation": "=",
+          "value": true
+        },
+        {
+          "id": "offers_banner_style",
+          "operation": "=",
+          "value": "media"
+        }
+      ],
+      "groups": [
+        "product.offers"
+      ]
+    },
+    {
+      "id": "offers_banner_image",
+      "type": "string",
+      "format": "image",
+      "icon": "sicon-image",
+      "label": "صورة البانر (سطح المكتب)",
+      "value": "https://cdn.files.salla.network/other/1982544170/bba069be-e536-49be-bbbe-f65345a5db48-standard.webp",
+      "conditions": [
+        {
+          "id": "offers_show_banner",
+          "operation": "=",
+          "value": true
+        },
+        {
+          "id": "offers_banner_style",
+          "operation": "=",
+          "value": "media"
+        },
+        {
+          "id": "offers_banner_media_type",
+          "operation": "=",
+          "value": "image"
+        }
+      ],
+      "groups": [
+        "product.offers"
+      ]
+    },
+    {
+      "id": "offers_banner_mobile_image",
+      "type": "string",
+      "format": "image",
+      "icon": "sicon-iphone",
+      "label": "صورة البانر للجوال (اختياري)",
+      "value": "https://cdn.files.salla.network/other/1982544170/cdab97f5-5f99-4f10-8e86-543e993cb993-standard.webp",
+      "conditions": [
+        {
+          "id": "offers_show_banner",
+          "operation": "=",
+          "value": true
+        },
+        {
+          "id": "offers_banner_style",
+          "operation": "=",
+          "value": "media"
+        },
+        {
+          "id": "offers_banner_media_type",
+          "operation": "=",
+          "value": "image"
+        }
+      ],
+      "groups": [
+        "product.offers"
+      ]
+    },
+    {
+      "id": "offers_banner_video_url",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-film",
+      "label": "رابط فيديو البانر (.mp4)",
+      "multilanguage": false,
+      "maxLength": 500,
+      "value": "",
+      "conditions": [
+        {
+          "id": "offers_show_banner",
+          "operation": "=",
+          "value": true
+        },
+        {
+          "id": "offers_banner_style",
+          "operation": "=",
+          "value": "media"
+        },
+        {
+          "id": "offers_banner_media_type",
+          "operation": "=",
+          "value": "video"
+        }
+      ],
+      "groups": [
+        "product.offers"
+      ]
+    },
+    {
+      "id": "offers_banner_link",
+      "type": "items",
+      "format": "variable-list",
+      "inputType": "url",
+      "label": "رابط البانر (اختياري)",
+      "icon": "sicon-link",
+      "maxLength": 1500,
+      "searchable": true,
+      "source": "custom",
+      "sources": [
+        {
+          "label": "منتج",
+          "key": "products",
+          "value": "products"
+        },
+        {
+          "label": "تصنيف",
+          "key": "categories",
+          "value": "categories"
+        },
+        {
+          "label": "ماركة تجارية",
+          "key": "brands",
+          "value": "brands"
+        },
+        {
+          "label": "صفحة تعريفية",
+          "key": "pages",
+          "value": "pages"
+        },
+        {
+          "label": "مقالة",
+          "key": "blog_articles",
+          "value": "blog_articles"
+        },
+        {
+          "label": "تصنيف ضمن المدونة",
+          "key": "blog_categories",
+          "value": "blog_categories"
+        },
+        {
+          "label": "التخفيضات",
+          "key": "offers_link",
+          "value": "offers_link"
+        },
+        {
+          "label": "الماركات التجارية",
+          "key": "brands_link",
+          "value": "brands_link"
+        },
+        {
+          "label": "المدونة",
+          "key": "blog_link",
+          "value": "blog_link"
+        },
+        {
+          "label": "رابط خارجي",
+          "key": "custom",
+          "value": "custom"
+        }
+      ],
+      "value": "/products",
+      "conditions": [
+        {
+          "id": "offers_show_banner",
+          "operation": "=",
+          "value": true
+        }
+      ],
+      "groups": [
+        "product.offers"
+      ]
+    }
+  ],
+  "media": [
+    {
+      "key": "offers_banner_ribbon_img_1",
+      "url": "https://cdn.files.salla.network/other/1982544170/4b6dbefe-c16a-4d06-87a5-2ff4f6604565-original.jpeg"
+    },
+    {
+      "key": "offers_banner_ribbon_img_2",
+      "url": "https://cdn.files.salla.network/other/1982544170/1ec0b8cd-1c32-4216-8b5c-e96a09c841f2-original.jpeg"
+    },
+    {
+      "key": "offers_banner_ribbon_img_3",
+      "url": "https://cdn.files.salla.network/other/1982544170/28a5221c-29fd-414b-b97e-df36861951dc-original.jpeg"
+    },
+    {
+      "key": "offers_banner_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/bba069be-e536-49be-bbbe-f65345a5db48-standard.webp"
+    },
+    {
+      "key": "offers_banner_mobile_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/cdab97f5-5f99-4f10-8e86-543e993cb993-standard.webp"
+    }
+  ]
+}

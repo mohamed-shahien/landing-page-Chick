@@ -1,0 +1,710 @@
+{
+  "original": "https://cdn.files.salla.network/other/1982544170/f8b95198-6497-460e-ae99-a69248af6e5b-original.png",
+  "fields": [
+    {
+      "id": "vflip_hdr_ctrl",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "إعدادات المكون والتحكم"
+    },
+    {
+      "id": "in_container",
+      "type": "boolean",
+      "format": "switch",
+      "label": "عرض المكون داخل حاوية المتجر",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "enable_motion",
+      "type": "boolean",
+      "format": "switch",
+      "label": "تفعيل الحركات والتأثيرات البصرية",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "desktop_columns",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-grid",
+      "label": "عدد البطاقات في الصف (سطح المكتب)",
+      "source": "Manual",
+      "required": false,
+      "multichoice": false,
+      "selected": [
+        {
+          "label": "4 بطاقات (تصميم CHIC)",
+          "value": "4",
+          "key": "m3",
+          "icon": "sicon-layout-grid-rearrange"
+        }
+      ],
+      "options": [
+        {
+          "label": "بطاقتان (2)",
+          "value": "2",
+          "key": "m1",
+          "icon": "sicon-layout-grid"
+        },
+        {
+          "label": "3 بطاقات",
+          "value": "3",
+          "key": "m2",
+          "icon": "sicon-grid"
+        },
+        {
+          "label": "4 بطاقات (تصميم CHIC)",
+          "value": "4",
+          "key": "m3",
+          "icon": "sicon-layout-grid-rearrange"
+        }
+      ]
+    },
+    {
+      "id": "card_height",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-expand",
+      "label": "ارتفاع البطاقات",
+      "source": "Manual",
+      "required": false,
+      "multichoice": false,
+      "selected": [
+        {
+          "label": "متوازن (420px)",
+          "value": "balanced",
+          "key": "m5",
+          "icon": "sicon-align-justify"
+        }
+      ],
+      "options": [
+        {
+          "label": "مدمج (360px)",
+          "value": "compact",
+          "key": "m4",
+          "icon": "sicon-minimize"
+        },
+        {
+          "label": "متوازن (420px)",
+          "value": "balanced",
+          "key": "m5",
+          "icon": "sicon-align-justify"
+        },
+        {
+          "label": "طويل (480px)",
+          "value": "tall",
+          "key": "m6",
+          "icon": "sicon-expand"
+        }
+      ]
+    },
+    {
+      "id": "flip_trigger",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-rotate",
+      "label": "طريقة قلب البطاقة",
+      "source": "Manual",
+      "required": false,
+      "multichoice": false,
+      "selected": [
+        {
+          "label": "عند تمرير الماوس (والنقر في الجوال)",
+          "value": "hover",
+          "key": "m7",
+          "icon": "sicon-mouse-buttons"
+        }
+      ],
+      "options": [
+        {
+          "label": "عند تمرير الماوس (والنقر في الجوال)",
+          "value": "hover",
+          "key": "m7",
+          "icon": "sicon-mouse-buttons"
+        },
+        {
+          "label": "بالنقر فقط في جميع الأجهزة",
+          "value": "click",
+          "key": "m8",
+          "icon": "sicon-hand"
+        }
+      ]
+    },
+    {
+      "id": "mobile_layout",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-window-layout",
+      "label": "طريقة العرض على الجوال",
+      "source": "Manual",
+      "required": false,
+      "multichoice": false,
+      "selected": [
+        {
+          "label": "سلايدر أفقي قابل للسحب",
+          "value": "slider",
+          "key": "m9",
+          "icon": "sicon-play-library"
+        }
+      ],
+      "options": [
+        {
+          "label": "سلايدر أفقي قابل للسحب",
+          "value": "slider",
+          "key": "m9",
+          "icon": "sicon-play-library"
+        },
+        {
+          "label": "شبكة عمودية",
+          "value": "grid",
+          "key": "ma",
+          "icon": "sicon-grid"
+        }
+      ]
+    },
+    {
+      "id": "vflip_hdr_design",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "التصميم والألوان"
+    },
+    {
+      "id": "section_spacing",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-align-justify",
+      "label": "المسافات العلوية والسفلية",
+      "source": "Manual",
+      "required": false,
+      "multichoice": false,
+      "selected": [
+        {
+          "label": "واسعة (إيديتوريال)",
+          "value": "spacious",
+          "key": "me",
+          "icon": "sicon-expand"
+        }
+      ],
+      "options": [
+        {
+          "label": "بدون مسافات",
+          "value": "none",
+          "key": "mb",
+          "icon": "sicon-minimize"
+        },
+        {
+          "label": "مضغوطة",
+          "value": "compact",
+          "key": "mc",
+          "icon": "sicon-align-center"
+        },
+        {
+          "label": "متوازنة",
+          "value": "balanced",
+          "key": "md",
+          "icon": "sicon-align-justify"
+        },
+        {
+          "label": "واسعة (إيديتوريال)",
+          "value": "spacious",
+          "key": "me",
+          "icon": "sicon-expand"
+        }
+      ]
+    },
+    {
+      "id": "surface_tone",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-format-fill",
+      "label": "درجة خلفية القسم",
+      "source": "Manual",
+      "required": false,
+      "multichoice": false,
+      "selected": [
+        {
+          "label": "أساسي (أبيض)",
+          "value": "default",
+          "key": "mf",
+          "icon": "sicon-sun"
+        }
+      ],
+      "options": [
+        {
+          "label": "أساسي (أبيض)",
+          "value": "default",
+          "key": "mf",
+          "icon": "sicon-sun"
+        },
+        {
+          "label": "خلفية هادئة (رمادي فاتح)",
+          "value": "subtle",
+          "key": "mg",
+          "icon": "sicon-cloud"
+        },
+        {
+          "label": "داكن (معكوس)",
+          "value": "inverse",
+          "key": "mh",
+          "icon": "sicon-moon"
+        }
+      ]
+    },
+    {
+      "id": "section_divider",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-align-justify",
+      "label": "الفواصل الأفقية للقسم",
+      "source": "Manual",
+      "required": false,
+      "multichoice": false,
+      "selected": [
+        {
+          "label": "بدون فاصل",
+          "value": "none",
+          "key": "mi",
+          "icon": "sicon-minus-circle"
+        }
+      ],
+      "options": [
+        {
+          "label": "بدون فاصل",
+          "value": "none",
+          "key": "mi",
+          "icon": "sicon-minus-circle"
+        },
+        {
+          "label": "خط علوي",
+          "value": "top",
+          "key": "mj",
+          "icon": "sicon-add_row_before"
+        },
+        {
+          "label": "خط سفلي",
+          "value": "bottom",
+          "key": "mk",
+          "icon": "sicon-add_row_after"
+        },
+        {
+          "label": "خط علوي وسفلي",
+          "value": "both",
+          "key": "ml",
+          "icon": "sicon-align-justify"
+        }
+      ]
+    },
+    {
+      "id": "use_brand_colors",
+      "type": "boolean",
+      "format": "switch",
+      "label": "استخدام ألوان هوية المتجر",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "section_bg",
+      "type": "string",
+      "format": "color",
+      "icon": "sicon-format-fill",
+      "label": "لون خلفية القسم المخصص",
+      "value": "#FFFFFF",
+      "required": false,
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_text_color",
+      "type": "string",
+      "format": "color",
+      "icon": "sicon-format-text-color",
+      "label": "لون النصوص المخصص",
+      "value": "#000000",
+      "required": false,
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_btn_bg",
+      "type": "string",
+      "format": "color",
+      "icon": "sicon-format-shapes",
+      "label": "لون خلفية الأزرار المخصص",
+      "value": "#000000",
+      "required": false,
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "vflip_hdr_content",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "المحتوى النصي"
+    },
+    {
+      "id": "eyebrow",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-format-text-alt",
+      "label": "النص العلوي الصغير",
+      "multilanguage": true,
+      "maxLength": 60,
+      "required": false,
+      "value": "ليش CHIC؟"
+    },
+    {
+      "id": "title",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-format-bold",
+      "label": "العنوان الرئيسي للقسم",
+      "multilanguage": true,
+      "maxLength": 100,
+      "required": false,
+      "value": "ما الذي يميّزنا"
+    },
+    {
+      "id": "hover_hint",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-typography",
+      "label": "نص التلميح الجانبي (اختياري)",
+      "multilanguage": true,
+      "maxLength": 80,
+      "required": false,
+      "value": "مرّر على الكرت عشان تقلبه"
+    },
+    {
+      "id": "vflip_hdr_cards",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "بطاقات المزايا"
+    },
+    {
+      "id": "cards",
+      "type": "collection",
+      "icon": "sicon-badge",
+      "label": "بطاقات المزايا (وجه أمامي وخلفي)",
+      "item_label": "بطاقة ميزة",
+      "minLength": 1,
+      "maxLength": 8,
+      "required": false,
+      "fields": [
+        {
+          "id": "cards.card_type",
+          "type": "items",
+          "format": "dropdown-list",
+          "icon": "sicon-window-layout",
+          "label": "نوع الوجه الأمامي للبطاقة",
+          "source": "Manual",
+          "required": false,
+          "multichoice": false,
+          "selected": [
+            {
+              "label": "صورة كاملة مع شريط عنوان سفلي",
+              "value": "photo",
+              "key": "mm",
+              "icon": "sicon-image"
+            }
+          ],
+          "options": [
+            {
+              "label": "صورة كاملة مع شريط عنوان سفلي",
+              "value": "photo",
+              "key": "mm",
+              "icon": "sicon-image"
+            },
+            {
+              "label": "بطاقة داكنة بأيقونة كبيرة",
+              "value": "icon",
+              "key": "mn",
+              "icon": "sicon-star"
+            }
+          ]
+        },
+        {
+          "id": "cards.image",
+          "type": "string",
+          "format": "image",
+          "icon": "sicon-image",
+          "label": "صورة الوجه الأمامي",
+          "required": false,
+          "value": "https://cdn.files.salla.network/other/1982544170/4b6dbefe-c16a-4d06-87a5-2ff4f6604565-original.jpeg",
+          "conditions": [
+            {
+              "id": "cards.card_type",
+              "operation": "=",
+              "value": "photo",
+              "collection_id": "cards",
+              "value_index": "."
+            }
+          ]
+        },
+        {
+          "id": "cards.icon_type",
+          "type": "items",
+          "format": "dropdown-list",
+          "icon": "sicon-star",
+          "label": "مصدر الأيقونة",
+          "source": "Manual",
+          "required": false,
+          "multichoice": false,
+          "selected": [
+            {
+              "label": "أيقونة من سلة",
+              "value": "icon",
+              "key": "mo",
+              "icon": "sicon-star"
+            }
+          ],
+          "options": [
+            {
+              "label": "أيقونة من سلة",
+              "value": "icon",
+              "key": "mo",
+              "icon": "sicon-star"
+            },
+            {
+              "label": "صورة / أيقونة مخصصة",
+              "value": "image",
+              "key": "mp",
+              "icon": "sicon-images"
+            }
+          ],
+          "conditions": [
+            {
+              "id": "cards.card_type",
+              "operation": "=",
+              "value": "icon",
+              "collection_id": "cards",
+              "value_index": "."
+            }
+          ]
+        },
+        {
+          "id": "cards.icon",
+          "type": "string",
+          "format": "icon",
+          "icon": "sicon-star",
+          "label": "أيقونة الميزة",
+          "required": false,
+          "value": "sicon-shopping-bag",
+          "conditions": [
+            {
+              "id": "cards.card_type",
+              "operation": "=",
+              "value": "icon",
+              "collection_id": "cards",
+              "value_index": "."
+            },
+            {
+              "id": "cards.icon_type",
+              "operation": "=",
+              "value": "icon",
+              "collection_id": "cards",
+              "value_index": "."
+            }
+          ]
+        },
+        {
+          "id": "cards.icon_image",
+          "type": "string",
+          "format": "image",
+          "icon": "sicon-images",
+          "label": "صورة الأيقونة المخصصة",
+          "required": false,
+          "value": "",
+          "conditions": [
+            {
+              "id": "cards.card_type",
+              "operation": "=",
+              "value": "icon",
+              "collection_id": "cards",
+              "value_index": "."
+            },
+            {
+              "id": "cards.icon_type",
+              "operation": "=",
+              "value": "image",
+              "collection_id": "cards",
+              "value_index": "."
+            }
+          ]
+        },
+        {
+          "id": "cards.eyebrow",
+          "type": "string",
+          "format": "text",
+          "icon": "sicon-format-text-alt",
+          "label": "التصنيف الصغير (أعلى البطاقة والوجه الخلفي)",
+          "multilanguage": true,
+          "maxLength": 40,
+          "required": false,
+          "value": "القماش"
+        },
+        {
+          "id": "cards.title",
+          "type": "string",
+          "format": "text",
+          "icon": "sicon-format-bold",
+          "label": "عنوان الميزة",
+          "multilanguage": true,
+          "maxLength": 60,
+          "required": true,
+          "value": "خامات أصلية"
+        },
+        {
+          "id": "cards.description",
+          "type": "string",
+          "format": "textarea",
+          "icon": "sicon-typography",
+          "label": "الوصف التفصيلي (يظهر عند قلب البطاقة)",
+          "multilanguage": true,
+          "maxLength": 260,
+          "required": false,
+          "value": "أقمشة ثقيلة مختارة بعناية تحافظ على ثبات القصة واللون مع كل غسلة."
+        },
+        {
+          "id": "cards.footer_note",
+          "type": "string",
+          "format": "text",
+          "icon": "sicon-tag",
+          "label": "السطر السفلي في الوجه الخلفي (اختياري)",
+          "multilanguage": true,
+          "maxLength": 60,
+          "required": false,
+          "value": "CHIC — STREETWEAR"
+        },
+        {
+          "id": "cards.cta_label",
+          "type": "string",
+          "format": "text",
+          "icon": "sicon-magic-wand",
+          "label": "نص رابط إضافي في الخلف (اختياري)",
+          "multilanguage": true,
+          "maxLength": 40,
+          "required": false,
+          "value": ""
+        },
+        {
+          "id": "cards.cta_url",
+          "type": "items",
+          "format": "variable-list",
+          "inputType": "url",
+          "icon": "sicon-link",
+          "label": "رابط الزر الخلفي (اختياري)",
+          "maxLength": 1500,
+          "searchable": true,
+          "required": false,
+          "multichoice": false,
+          "source": "custom",
+          "sources": [
+            {
+              "label": "رابط خارجي",
+              "key": "custom",
+              "value": "custom"
+            },
+            {
+              "label": "المنتجات",
+              "key": "products",
+              "value": "products"
+            },
+            {
+              "label": "التصنيفات",
+              "key": "categories",
+              "value": "categories"
+            }
+          ],
+          "value": ""
+        }
+      ],
+      "value": [
+        {
+          "card_type": "photo",
+          "image": "https://cdn.files.salla.network/other/1982544170/4b6dbefe-c16a-4d06-87a5-2ff4f6604565-original.jpeg",
+          "icon_type": "icon",
+          "icon": "sicon-shirt",
+          "icon_image": "",
+          "eyebrow": "القماش",
+          "title": "خامات أصلية",
+          "description": "أقمشة قطنية ثقيلة مختارة بعناية تحافظ على ثبات القصة واللون مع الاستخدام اليومي.",
+          "footer_note": "CHIC — STREETWEAR",
+          "cta_label": "",
+          "cta_url": ""
+        },
+        {
+          "card_type": "icon",
+          "image": "",
+          "icon_type": "icon",
+          "icon": "sicon-shopping-bag",
+          "icon_image": "",
+          "eyebrow": "التوصيل",
+          "title": "شحن سريع",
+          "description": "تجهيز فوري لطلبك وتوصيل سريع وموثوق لأكثر من ٥٠ مدينة مع تتبع مباشر للشحنة.",
+          "footer_note": "CHIC — STREETWEAR",
+          "cta_label": "",
+          "cta_url": ""
+        },
+        {
+          "card_type": "photo",
+          "image": "https://cdn.files.salla.network/other/1982544170/1ec0b8cd-1c32-4216-8b5c-e96a09c841f2-original.jpeg",
+          "icon_type": "icon",
+          "icon": "sicon-star",
+          "icon_image": "",
+          "eyebrow": "التصميم",
+          "title": "تصميم مختلف",
+          "description": "قصّات ستريت وير مدروسة بإصدارات محدودة تمنحك حضورًا متفردًا في كل موسم.",
+          "footer_note": "CHIC — STREETWEAR",
+          "cta_label": "",
+          "cta_url": ""
+        },
+        {
+          "card_type": "icon",
+          "image": "",
+          "icon_type": "icon",
+          "icon": "sicon-rotate",
+          "icon_image": "",
+          "eyebrow": "الاستبدال",
+          "title": "استبدال سهل",
+          "description": "استبدال واسترجاع مرن خلال ٧ أيام بخطوات بسيطة لضمان المقاس المثالي لك.",
+          "footer_note": "CHIC — STREETWEAR",
+          "cta_label": "",
+          "cta_url": ""
+        }
+      ]
+    }
+  ],
+  "media": [
+    {
+      "key": "cards.0.image",
+      "url": "https://cdn.files.salla.network/other/1982544170/4b6dbefe-c16a-4d06-87a5-2ff4f6604565-original.jpeg"
+    },
+    {
+      "key": "cards.2.image",
+      "url": "https://cdn.files.salla.network/other/1982544170/1ec0b8cd-1c32-4216-8b5c-e96a09c841f2-original.jpeg"
+    }
+  ]
+}

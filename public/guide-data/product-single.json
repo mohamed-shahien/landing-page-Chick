@@ -1,0 +1,739 @@
+{
+  "original": "",
+  "fields": [
+    {
+      "type": "static",
+      "format": "title",
+      "id": "static-label6",
+      "value": "خيارات صفحة المنتج",
+      "variant": "h6",
+      "groups": [
+        "product.single"
+      ]
+    },
+    {
+      "type": "boolean",
+      "label": "إظهار مسار التنقل في صفحة المنتج",
+      "id": "product_show_breadcrumbs",
+      "format": "switch",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.single"
+      ]
+    },
+    {
+      "type": "boolean",
+      "label": "تفعيل إشعار الإضافة للسلة المحسن",
+      "id": "enable_add_product_toast",
+      "format": "switch",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.single"
+      ]
+    },
+    {
+      "type": "boolean",
+      "label": "تثبيت زر الإضافة والكمية أسفل شاشة الجوال",
+      "id": "sticky_add_to_cart",
+      "format": "switch",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.single"
+      ]
+    },
+    {
+      "type": "boolean",
+      "label": "عرض خيارات المنتج في لوحة قابلة للطي",
+      "id": "product_options_collapsible",
+      "format": "switch",
+      "value": false,
+      "selected": false,
+      "groups": [
+        "product.single"
+      ]
+    },
+    {
+      "type": "boolean",
+      "label": "اظهار الوسوم",
+      "id": "show_tags",
+      "format": "switch",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.single"
+      ]
+    },
+    {
+      "type": "boolean",
+      "label": "تكبير الصور في سليدر صور المنتج",
+      "id": "imageZoom",
+      "format": "switch",
+      "value": false,
+      "selected": false,
+      "groups": [
+        "product.single"
+      ]
+    },
+    {
+      "id": "slider_background_size",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "طريقة عرض الصور في سليدر صور المنتج",
+      "labelHTML": null,
+      "icon": "sicon-image",
+      "selected": [
+        {
+          "label": "اظهار الصورة كاملةً في المنتصف (Contain)",
+          "value": "contain",
+          "key": "kv",
+          "icon": "sicon-minimize"
+        }
+      ],
+      "options": [
+        {
+          "label": "تغطية الصورة كامل المساحة مع المحافظة على أبعاد الصورة (Cover)",
+          "value": "cover",
+          "key": "ku",
+          "icon": "sicon-expand"
+        },
+        {
+          "label": "اظهار الصورة كاملةً في المنتصف (Contain)",
+          "value": "contain",
+          "key": "kv",
+          "icon": "sicon-minimize"
+        }
+      ],
+      "source": "Manual",
+      "required": true,
+      "groups": [
+        "product.single"
+      ],
+      "multichoice": false
+    },
+    {
+      "id": "static-pdp-gallery",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "تخطيط ومعرض صور المنتج",
+      "groups": [
+        "product.single"
+      ]
+    },
+    {
+      "id": "product_gallery_desktop",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "نمط عرض صور المنتج (سطح المكتب)",
+      "description": "اختر بين الشبكة التحريرية المتناوبة (صورتان ثم صورة كاملة) أو السلايدر الكلاسيكي بالصور المصغّرة",
+      "icon": "sicon-laptop",
+      "selected": [
+        {
+          "label": "شبكة تحريرية متناوبة (Editorial Grid)",
+          "value": "editorial_grid",
+          "key": "k100",
+          "icon": "sicon-layout-grid"
+        }
+      ],
+      "options": [
+        {
+          "label": "شبكة تحريرية متناوبة (Editorial Grid)",
+          "value": "editorial_grid",
+          "key": "k100",
+          "icon": "sicon-layout-grid"
+        },
+        {
+          "label": "سلايدر كلاسيكي مع صور مصغّرة",
+          "value": "slider",
+          "key": "k101",
+          "icon": "sicon-image-carousel"
+        }
+      ],
+      "source": "Manual",
+      "required": true,
+      "multichoice": false,
+      "groups": [
+        "product.single"
+      ]
+    },
+    {
+      "id": "product_gallery_mobile",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "نمط عرض صور المنتج (الجوال)",
+      "description": "اختر طريقة عرض صور المنتج على شاشات الهواتف",
+      "icon": "sicon-iphone",
+      "selected": [
+        {
+          "label": "سلايدر أفقي بالتمرير",
+          "value": "slider",
+          "key": "k102",
+          "icon": "sicon-image-carousel"
+        }
+      ],
+      "options": [
+        {
+          "label": "سلايدر أفقي بالتمرير",
+          "value": "slider",
+          "key": "k102",
+          "icon": "sicon-image-carousel"
+        },
+        {
+          "label": "شبكة تحريرية عمودية (Editorial Grid)",
+          "value": "editorial_grid",
+          "key": "k103",
+          "icon": "sicon-layout-grid"
+        }
+      ],
+      "source": "Manual",
+      "required": true,
+      "multichoice": false,
+      "groups": [
+        "product.single"
+      ]
+    },
+    {
+      "id": "product_gallery_sticky_details",
+      "type": "boolean",
+      "format": "switch",
+      "label": "تثبيت عمود تفاصيل المنتج أثناء تمرير الصور (سطح المكتب)",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.single"
+      ]
+    },
+    {
+      "id": "product_gallery_show_indicator",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار مؤشر التمرير الجانبي لمعرض الصور",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.single"
+      ],
+      "conditions": [
+        {
+          "id": "product_gallery_desktop",
+          "operation": "=",
+          "value": "editorial_grid"
+        }
+      ]
+    },
+    {
+      "id": "product_gallery_show_badges",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار الشارات (العرض / الخصم / نفاد الكمية) على صور المنتج",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.single"
+      ]
+    },
+    {
+      "id": "product_gallery_marquee_badge",
+      "type": "boolean",
+      "format": "switch",
+      "label": "تحريك شارة العرض كشريط متحرك أعلى الصور",
+      "value": false,
+      "selected": false,
+      "groups": [
+        "product.single"
+      ],
+      "conditions": [
+        {
+          "id": "product_gallery_show_badges",
+          "operation": "=",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "static-pdp-coupon",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "شريط كود الخصم والعرض أعلى التفاصيل",
+      "groups": [
+        "product.single"
+      ]
+    },
+    {
+      "id": "product_show_coupon_strip",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار شريط كود الخصم القابل للنسخ أعلى تفاصيل المنتج",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.single"
+      ]
+    },
+    {
+      "id": "product_coupon_code",
+      "type": "string",
+      "format": "text",
+      "label": "كود الخصم",
+      "description": "الكود الذي يُنسخ مباشرة عند ضغط العميل على زر النسخ",
+      "icon": "sicon-discount-coupon",
+      "value": "CHIC15",
+      "maxLength": 32,
+      "multilanguage": false,
+      "groups": [
+        "product.single"
+      ],
+      "conditions": [
+        {
+          "id": "product_show_coupon_strip",
+          "operation": "=",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "product_coupon_badge",
+      "type": "string",
+      "format": "text",
+      "label": "شارة نسبة الخصم",
+      "icon": "sicon-tag",
+      "value": "خصم 15%",
+      "maxLength": 32,
+      "multilanguage": true,
+      "groups": [
+        "product.single"
+      ],
+      "conditions": [
+        {
+          "id": "product_show_coupon_strip",
+          "operation": "=",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "product_coupon_text",
+      "type": "string",
+      "format": "text",
+      "label": "نص العرض بجانب الكود",
+      "icon": "sicon-discount-calculator",
+      "value": "استخدم الكود عند إتمام الطلب",
+      "maxLength": 90,
+      "multilanguage": true,
+      "groups": [
+        "product.single"
+      ],
+      "conditions": [
+        {
+          "id": "product_show_coupon_strip",
+          "operation": "=",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "static-pdp-details",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "عناصر عمود تفاصيل المنتج",
+      "groups": [
+        "product.single"
+      ]
+    },
+    {
+      "id": "product_show_promotion_badge",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار العنوان الترويجي والسعرات الحرارية",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.single"
+      ]
+    },
+    {
+      "id": "product_show_category_brand",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار اسم التصنيف والعلامة التجارية",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.single"
+      ]
+    },
+    {
+      "id": "product_show_actions",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار أزرار المفضلة والمشاركة والمقارنة",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.single"
+      ]
+    },
+    {
+      "id": "product_show_subtitle",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار العنوان الفرعي أسفل اسم المنتج",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.single"
+      ]
+    },
+    {
+      "id": "product_show_savings_badge",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار نسبة الخصم ومبلغ التوفير",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.single"
+      ]
+    },
+    {
+      "id": "product_show_tax_note",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار ملاحظة (السعر شامل الضريبة)",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.single"
+      ]
+    },
+    {
+      "id": "product_show_rating",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار التقييم وعدد المراجعات",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.single"
+      ]
+    },
+    {
+      "id": "product_show_stock_sold",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار الكمية المتبقية وعدد مرات الشراء",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.single"
+      ]
+    },
+    {
+      "id": "product_show_sku_barcode",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار رمز المنتج (SKU) والباركود",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.single"
+      ]
+    },
+    {
+      "id": "product_show_branch_availability",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار قسم توفر المنتج والاستلام من الفروع",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.single"
+      ]
+    },
+    {
+      "id": "product_show_installments",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار خيارات التقسيط (تابي / تمارا)",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.single"
+      ]
+    },
+    {
+      "id": "static-pdp-highlights",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "مميزات الشراء والثقة في صفحة المنتج",
+      "groups": [
+        "product.single"
+      ]
+    },
+    {
+      "id": "product_show_highlights",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار شريط مميزات الشراء أسفل أزرار الإضافة للسلة",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.single"
+      ]
+    },
+    {
+      "id": "product_highlights",
+      "type": "collection",
+      "label": "قائمة مميزات الشراء",
+      "description": "تظهر أسفل زر الإضافة للسلة والإهداء لتعزيز ثقة العميل قبل إتمام الشراء",
+      "icon": "sicon-shield-check",
+      "maxLength": 6,
+      "item_label": "ميزة",
+      "groups": [
+        "product.single"
+      ],
+      "conditions": [
+        {
+          "id": "product_show_highlights",
+          "operation": "=",
+          "value": true
+        }
+      ],
+      "fields": [
+        {
+          "id": "product_highlights.icon_type",
+          "type": "items",
+          "format": "dropdown-list",
+          "label": "نوع الأيقونة",
+          "icon": "sicon-settings",
+          "selected": [
+            {
+              "label": "أيقونة من سلة",
+              "value": "icon",
+              "key": "k104",
+              "icon": "sicon-star-o"
+            }
+          ],
+          "options": [
+            {
+              "label": "أيقونة من سلة",
+              "value": "icon",
+              "key": "k104",
+              "icon": "sicon-star-o"
+            },
+            {
+              "label": "صورة / أيقونة مخصصة",
+              "value": "image",
+              "key": "k105",
+              "icon": "sicon-image"
+            }
+          ],
+          "source": "Manual",
+          "required": true,
+          "multichoice": false
+        },
+        {
+          "id": "product_highlights.icon",
+          "type": "string",
+          "format": "icon",
+          "label": "أيقونة سلة",
+          "value": "sicon-shipping-fast",
+          "conditions": [
+            {
+              "id": "product_highlights.icon_type",
+              "operation": "=",
+              "value": "icon",
+              "collection_id": "product_highlights",
+              "value_index": "."
+            }
+          ]
+        },
+        {
+          "id": "product_highlights.icon_image",
+          "type": "string",
+          "format": "image",
+          "label": "صورة الأيقونة المخصصة",
+          "value": "",
+          "conditions": [
+            {
+              "id": "product_highlights.icon_type",
+              "operation": "=",
+              "value": "image",
+              "collection_id": "product_highlights",
+              "value_index": "."
+            }
+          ]
+        },
+        {
+          "id": "product_highlights.title",
+          "type": "string",
+          "format": "text",
+          "label": "عنوان الميزة",
+          "icon": "sicon-format-text",
+          "value": "شحن سريع لجميع المناطق",
+          "maxLength": 60,
+          "multilanguage": true
+        },
+        {
+          "id": "product_highlights.subtitle",
+          "type": "string",
+          "format": "text",
+          "label": "وصف مختصر (اختياري)",
+          "icon": "sicon-align-justify",
+          "value": "توصيل خلال 2-4 أيام عمل مع تتبع مباشر",
+          "maxLength": 110,
+          "multilanguage": true
+        }
+      ],
+      "value": [
+        {
+          "icon_type": "icon",
+          "icon": "sicon-shipping-fast",
+          "icon_image": "",
+          "title": "شحن سريع لجميع المناطق",
+          "subtitle": "توصيل خلال 2-4 أيام عمل مع تتبع مباشر"
+        },
+        {
+          "icon_type": "icon",
+          "icon": "sicon-swap-fill",
+          "icon_image": "",
+          "title": "استبدال واسترجاع مرن",
+          "subtitle": "خلال 14 يومًا من استلام الطلب بكل سهولة"
+        },
+        {
+          "icon_type": "icon",
+          "icon": "sicon-shield-check",
+          "icon_image": "",
+          "title": "دفع آمن ومضمون 100%",
+          "subtitle": "خيارات دفع متعددة ومشفّرة بالكامل"
+        }
+      ]
+    },
+    {
+      "id": "static-pdp-description",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "طريقة عرض وصف المنتج",
+      "groups": [
+        "product.single"
+      ]
+    },
+    {
+      "id": "product_description_mode",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "نمط عرض وصف المنتج",
+      "description": "اختر عرض الوصف كاملًا، أو داخل أكورديون مفتوح، أو تقسيمه تلقائيًا لأكورديونات بناءً على العناوين",
+      "icon": "sicon-align-justify",
+      "selected": [
+        {
+          "label": "تقسيم الوصف تلقائيًا لأكورديونات حسب العناوين",
+          "value": "split_accordions",
+          "key": "k106",
+          "icon": "sicon-list"
+        }
+      ],
+      "options": [
+        {
+          "label": "تقسيم الوصف تلقائيًا لأكورديونات حسب العناوين",
+          "value": "split_accordions",
+          "key": "k106",
+          "icon": "sicon-list"
+        },
+        {
+          "label": "عرض الوصف الكامل داخل أكورديون مفتوح",
+          "value": "accordion",
+          "key": "k107",
+          "icon": "sicon-menu"
+        },
+        {
+          "label": "عرض الوصف الكامل مباشرة بدون طي",
+          "value": "full",
+          "key": "k108",
+          "icon": "sicon-format-text"
+        }
+      ],
+      "source": "Manual",
+      "required": true,
+      "multichoice": false,
+      "groups": [
+        "product.single"
+      ]
+    },
+    {
+      "id": "product_description_split_tag",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "مستوى العنوان المستخدم لتقسيم الأكورديونات",
+      "description": "يُحوّل كل عنوان بهذا الوسم داخل وصف المنتج إلى رأس أكورديون للمحتوى الذي تحته",
+      "icon": "sicon-format-text-alt",
+      "selected": [
+        {
+          "label": "العنوان الفرعي (H2)",
+          "value": "h2",
+          "key": "k109",
+          "icon": "sicon-format-text-alt"
+        }
+      ],
+      "options": [
+        {
+          "label": "العنوان الرئيسي (H1)",
+          "value": "h1",
+          "key": "k110",
+          "icon": "sicon-format-text"
+        },
+        {
+          "label": "العنوان الفرعي (H2)",
+          "value": "h2",
+          "key": "k109",
+          "icon": "sicon-format-text-alt"
+        },
+        {
+          "label": "العنوان الثانوي (H3)",
+          "value": "h3",
+          "key": "k111",
+          "icon": "sicon-format-text-color"
+        }
+      ],
+      "source": "Manual",
+      "required": true,
+      "multichoice": false,
+      "groups": [
+        "product.single"
+      ],
+      "conditions": [
+        {
+          "id": "product_description_mode",
+          "operation": "=",
+          "value": "split_accordions"
+        }
+      ]
+    },
+    {
+      "id": "product_description_open_first",
+      "type": "boolean",
+      "format": "switch",
+      "label": "فتح أول قسم وصف تلقائيًا",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.single"
+      ],
+      "conditions": [
+        {
+          "id": "product_description_mode",
+          "operation": "!=",
+          "value": "full"
+        }
+      ]
+    }
+  ],
+  "media": []
+}

@@ -1,0 +1,27 @@
+{
+  "original": "",
+  "fields": [
+    {
+      "id": "static-cart-settings",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "السلة الجانبية",
+      "groups": [
+        "cart"
+      ]
+    },
+    {
+      "id": "enable_side_cart",
+      "type": "boolean",
+      "format": "switch",
+      "label": "تفعيل السلة الجانبية",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "cart"
+      ]
+    }
+  ],
+  "media": []
+}

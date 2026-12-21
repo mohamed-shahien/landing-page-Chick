@@ -1,0 +1,549 @@
+{
+  "original": "https://cdn.files.salla.network/other/1516338577/16904903-0ad0-40e3-9ee7-bb2a1255a767-original.png",
+  "fields": [
+    {
+      "id": "cmp_hdr_ctrl",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "إعدادات المكون والتحكم"
+    },
+    {
+      "id": "in_container",
+      "type": "boolean",
+      "format": "switch",
+      "label": "عرض المكون داخل حدود الصفحة (Container)",
+      "value": false,
+      "selected": false,
+      "required": false
+    },
+    {
+      "id": "enable_motion",
+      "type": "boolean",
+      "format": "switch",
+      "label": "تفعيل حركات GSAP والبارالاكس",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "swap_sides",
+      "type": "boolean",
+      "format": "switch",
+      "label": "عكس موضع الصورة والنص",
+      "value": false,
+      "selected": false,
+      "required": false
+    },
+    {
+      "id": "section_spacing",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "المسافات الرأسية للقسم",
+      "icon": "sicon-expand",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "بدون مسافة",
+          "value": "none",
+          "key": "kec",
+          "icon": "sicon-minus-circle"
+        }
+      ],
+      "options": [
+        {
+          "label": "بدون مسافة",
+          "value": "none",
+          "key": "kec",
+          "icon": "sicon-minus-circle"
+        },
+        {
+          "label": "مضغوط (Compact)",
+          "value": "compact",
+          "key": "ked",
+          "icon": "sicon-arrow-shrink"
+        },
+        {
+          "label": "متوازن (Balanced)",
+          "value": "balanced",
+          "key": "kee",
+          "icon": "sicon-align-justify"
+        },
+        {
+          "label": "واسع (Spacious)",
+          "value": "spacious",
+          "key": "kef",
+          "icon": "sicon-arrow-expand"
+        }
+      ]
+    },
+    {
+      "id": "spacing_trim",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "إزالة مسافة طرف القسم",
+      "icon": "sicon-arrow-shrink",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "الإبقاء على المسافتين",
+          "value": "none",
+          "key": "keg",
+          "icon": "sicon-align-justify"
+        }
+      ],
+      "options": [
+        {
+          "label": "الإبقاء على المسافتين",
+          "value": "none",
+          "key": "keg",
+          "icon": "sicon-align-justify"
+        },
+        {
+          "label": "إزالة المسافة العلوية",
+          "value": "top",
+          "key": "keh",
+          "icon": "sicon-arrow-up"
+        },
+        {
+          "label": "إزالة المسافة السفلية",
+          "value": "bottom",
+          "key": "kei",
+          "icon": "sicon-arrow-down"
+        }
+      ]
+    },
+    {
+      "id": "show_divider",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "خط الفاصل الحدودي",
+      "icon": "sicon-format-border-color",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "بدون فاصل",
+          "value": "none",
+          "key": "kej",
+          "icon": "sicon-minus-circle"
+        }
+      ],
+      "options": [
+        {
+          "label": "بدون فاصل",
+          "value": "none",
+          "key": "kej",
+          "icon": "sicon-minus-circle"
+        },
+        {
+          "label": "فاصل علوي",
+          "value": "top",
+          "key": "kek",
+          "icon": "sicon-add_row_before"
+        },
+        {
+          "label": "فاصل سفلي",
+          "value": "bottom",
+          "key": "kel",
+          "icon": "sicon-add_row_after"
+        },
+        {
+          "label": "علوي وسفلي",
+          "value": "both",
+          "key": "kem",
+          "icon": "sicon-align-justify"
+        }
+      ]
+    },
+    {
+      "id": "banner_height",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "ارتفاع البانر",
+      "icon": "sicon-ruler",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "متوازن (640px — تصميم فيجما)",
+          "value": "balanced",
+          "key": "keo",
+          "icon": "sicon-align-justify"
+        }
+      ],
+      "options": [
+        {
+          "label": "مضغوط (520px)",
+          "value": "compact",
+          "key": "ken",
+          "icon": "sicon-arrow-shrink"
+        },
+        {
+          "label": "متوازن (640px — تصميم فيجما)",
+          "value": "balanced",
+          "key": "keo",
+          "icon": "sicon-align-justify"
+        },
+        {
+          "label": "طويل سينمائي (760px)",
+          "value": "tall",
+          "key": "kep",
+          "icon": "sicon-arrow-expand"
+        }
+      ]
+    },
+    {
+      "id": "media_width",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "نسبة عرض الصورة مقابل النص",
+      "icon": "sicon-crop",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "نصف بنصف (50% / 50%)",
+          "value": "50",
+          "key": "keq",
+          "icon": "sicon-format-text"
+        }
+      ],
+      "options": [
+        {
+          "label": "نصف بنصف (50% / 50%)",
+          "value": "50",
+          "key": "keq",
+          "icon": "sicon-format-text"
+        },
+        {
+          "label": "صورة 45% / نص 55%",
+          "value": "45",
+          "key": "ker",
+          "icon": "sicon-image"
+        },
+        {
+          "label": "صورة 55% / نص 45%",
+          "value": "55",
+          "key": "kes",
+          "icon": "sicon-minus-square"
+        }
+      ]
+    },
+    {
+      "id": "cmp_hdr_design",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "التصميم وألوان الهوية"
+    },
+    {
+      "id": "surface_tone",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "نمط خلفية القسم",
+      "icon": "sicon-swatchbook",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "داكن عكسي (Inverse)",
+          "value": "inverse",
+          "key": "kev",
+          "icon": "sicon-moon"
+        }
+      ],
+      "options": [
+        {
+          "label": "فاتح نقي (Default)",
+          "value": "default",
+          "key": "ket",
+          "icon": "sicon-sun"
+        },
+        {
+          "label": "رمادي تحريري (Subtle)",
+          "value": "subtle",
+          "key": "keu",
+          "icon": "sicon-cloud"
+        },
+        {
+          "label": "داكن عكسي (Inverse)",
+          "value": "inverse",
+          "key": "kev",
+          "icon": "sicon-moon"
+        }
+      ]
+    },
+    {
+      "id": "use_brand_colors",
+      "type": "boolean",
+      "format": "switch",
+      "label": "استخدام ألوان هوية المتجر",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "section_bg",
+      "type": "string",
+      "format": "color",
+      "inputType": "color",
+      "label": "لون خلفية القسم",
+      "icon": "sicon-format-fill",
+      "value": "#000000",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_text_color",
+      "type": "string",
+      "format": "color",
+      "inputType": "color",
+      "label": "لون العناوين الرئيسي",
+      "icon": "sicon-type-square",
+      "value": "#FFFFFF",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_muted_text_color",
+      "type": "string",
+      "format": "color",
+      "inputType": "color",
+      "label": "لون النصوص الثانوية",
+      "icon": "sicon-format-text",
+      "value": "#6B6B6B",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_btn_bg",
+      "type": "string",
+      "format": "color",
+      "inputType": "color",
+      "label": "لون خلفية الزر",
+      "icon": "sicon-box",
+      "value": "#FFFFFF",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_btn_label",
+      "type": "string",
+      "format": "color",
+      "inputType": "color",
+      "label": "لون نص الزر",
+      "icon": "sicon-format-text-alt",
+      "value": "#000000",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "cmp_hdr_content",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "المحتوى النصي والوسائط"
+    },
+    {
+      "id": "media_type",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "نوع الوسائط",
+      "icon": "sicon-images",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "صورة تحريرية",
+          "value": "image",
+          "key": "kew",
+          "icon": "sicon-image"
+        }
+      ],
+      "options": [
+        {
+          "label": "صورة تحريرية",
+          "value": "image",
+          "key": "kew",
+          "icon": "sicon-image"
+        },
+        {
+          "label": "فيديو تلقائي التشغيل",
+          "value": "video",
+          "key": "kex",
+          "icon": "sicon-film"
+        }
+      ]
+    },
+    {
+      "id": "video_url",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-film",
+      "label": "رابط الفيديو المباشر (MP4 / WebM)",
+      "maxLength": 500,
+      "value": "",
+      "conditions": [
+        {
+          "id": "media_type",
+          "operation": "=",
+          "value": "video"
+        }
+      ]
+    },
+    {
+      "id": "cta_url",
+      "type": "items",
+      "format": "variable-list",
+      "inputType": "url",
+      "label": "رابط الزر الرئيسي",
+      "icon": "sicon-link",
+      "maxLength": 1500,
+      "searchable": true,
+      "source": "custom",
+      "sources": [
+        {
+          "label": "منتج",
+          "key": "products",
+          "value": "products"
+        },
+        {
+          "label": "تصنيف",
+          "key": "categories",
+          "value": "categories"
+        },
+        {
+          "label": "ماركة تجارية",
+          "key": "brands",
+          "value": "brands"
+        },
+        {
+          "label": "صفحة تعريفية",
+          "key": "pages",
+          "value": "pages"
+        },
+        {
+          "label": "مقالة",
+          "key": "blog_articles",
+          "value": "blog_articles"
+        },
+        {
+          "label": "تصنيف ضمن المدونة",
+          "key": "blog_categories",
+          "value": "blog_categories"
+        },
+        {
+          "label": "التخفيضات",
+          "key": "offers_link",
+          "value": "offers_link"
+        },
+        {
+          "label": "الماركات التجارية",
+          "key": "brands_link",
+          "value": "brands_link"
+        },
+        {
+          "label": "المدونة",
+          "key": "blog_link",
+          "value": "blog_link"
+        },
+        {
+          "label": "رابط خارجي",
+          "key": "custom",
+          "value": "custom"
+        }
+      ],
+      "value": ""
+    },
+    {
+      "id": "editorial_image",
+      "type": "string",
+      "format": "image",
+      "icon": "sicon-image",
+      "label": "صورة البانر الجانبية",
+      "value": "https://cdn.files.salla.network/other/1982544170/49c38bb7-4d27-45d5-831e-62d9c8da0883-original.jpeg",
+      "required": false
+    },
+    {
+      "id": "eyebrow",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-align-center",
+      "label": "وسم علوي (اختياري)",
+      "multilanguage": true,
+      "maxLength": 40,
+      "value": ""
+    },
+    {
+      "id": "title",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-format-bold",
+      "label": "عنوان البانر الرئيسي",
+      "multilanguage": true,
+      "maxLength": 80,
+      "value": "الشتاء بطابع CHIC"
+    },
+    {
+      "id": "description",
+      "type": "string",
+      "format": "textarea",
+      "icon": "sicon-paragraph",
+      "label": "الوصف",
+      "multilanguage": true,
+      "maxLength": 240,
+      "value": "جاكيتات وطبقات بقصّات واسعة تحميك من البرد وتكمّل إطلالتك."
+    },
+    {
+      "id": "cta_label",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-eye",
+      "label": "نص الزر الرئيسي",
+      "multilanguage": true,
+      "maxLength": 40,
+      "value": "تسوّق الشتاء"
+    }
+  ],
+  "media": [
+    {
+      "key": "editorial_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/49c38bb7-4d27-45d5-831e-62d9c8da0883-original.jpeg"
+    }
+  ]
+}

@@ -1,0 +1,809 @@
+{
+  "original": "https://cdn.files.salla.network/other/1516338577/86ce4e1f-b391-4924-8539-04e6adfcd252-original.png",
+  "fields": [
+    {
+      "id": "d3d_hdr_ctrl",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "إعدادات المكون والتحكم"
+    },
+    {
+      "id": "in_container",
+      "type": "boolean",
+      "format": "switch",
+      "label": "عرض المكون داخل حدود الصفحة (Container)",
+      "value": false,
+      "selected": false,
+      "required": false
+    },
+    {
+      "id": "enable_motion",
+      "type": "boolean",
+      "format": "switch",
+      "label": "تفعيل حركة الستائر مع التمرير (ScrollTrigger)",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "auto_rotate",
+      "type": "boolean",
+      "format": "switch",
+      "label": "تحريك تلقائي مستمر",
+      "value": true
+    },
+    {
+      "id": "section_spacing",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "المسافات الرأسية للقسم",
+      "icon": "sicon-expand",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "بدون مسافة",
+          "value": "none",
+          "key": "khd",
+          "icon": "sicon-minus-circle"
+        }
+      ],
+      "options": [
+        {
+          "label": "بدون مسافة",
+          "value": "none",
+          "key": "khd",
+          "icon": "sicon-minus-circle"
+        },
+        {
+          "label": "مضغوط (Compact)",
+          "value": "compact",
+          "key": "khe",
+          "icon": "sicon-arrow-shrink"
+        },
+        {
+          "label": "متوازن (Balanced)",
+          "value": "balanced",
+          "key": "khf",
+          "icon": "sicon-align-justify"
+        },
+        {
+          "label": "واسع (Spacious)",
+          "value": "spacious",
+          "key": "khg",
+          "icon": "sicon-arrow-expand"
+        }
+      ]
+    },
+    {
+      "id": "spacing_trim",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "إزالة مسافة طرف القسم",
+      "icon": "sicon-arrow-shrink",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "الإبقاء على المسافتين",
+          "value": "none",
+          "key": "khh",
+          "icon": "sicon-align-justify"
+        }
+      ],
+      "options": [
+        {
+          "label": "الإبقاء على المسافتين",
+          "value": "none",
+          "key": "khh",
+          "icon": "sicon-align-justify"
+        },
+        {
+          "label": "إزالة المسافة العلوية",
+          "value": "top",
+          "key": "khi",
+          "icon": "sicon-arrow-up"
+        },
+        {
+          "label": "إزالة المسافة السفلية",
+          "value": "bottom",
+          "key": "khj",
+          "icon": "sicon-arrow-down"
+        }
+      ]
+    },
+    {
+      "id": "show_divider",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "خط الفاصل الحدودي",
+      "icon": "sicon-format-border-color",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "بدون فاصل",
+          "value": "none",
+          "key": "khk",
+          "icon": "sicon-minus-circle"
+        }
+      ],
+      "options": [
+        {
+          "label": "بدون فاصل",
+          "value": "none",
+          "key": "khk",
+          "icon": "sicon-minus-circle"
+        },
+        {
+          "label": "فاصل علوي",
+          "value": "top",
+          "key": "khl",
+          "icon": "sicon-add_row_before"
+        },
+        {
+          "label": "فاصل سفلي",
+          "value": "bottom",
+          "key": "khm",
+          "icon": "sicon-add_row_after"
+        },
+        {
+          "label": "علوي وسفلي",
+          "value": "both",
+          "key": "khn",
+          "icon": "sicon-align-justify"
+        }
+      ]
+    },
+    {
+      "id": "d3d_hdr_design",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "التصميم وألوان الهوية"
+    },
+    {
+      "id": "surface_tone",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "نمط خلفية القسم",
+      "icon": "sicon-swatchbook",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "داكن عكسي (Inverse)",
+          "value": "inverse",
+          "key": "khq",
+          "icon": "sicon-moon"
+        }
+      ],
+      "options": [
+        {
+          "label": "فاتح نقي (Default)",
+          "value": "default",
+          "key": "kho",
+          "icon": "sicon-sun"
+        },
+        {
+          "label": "رمادي تحريري (Subtle)",
+          "value": "subtle",
+          "key": "khp",
+          "icon": "sicon-cloud"
+        },
+        {
+          "label": "داكن عكسي (Inverse)",
+          "value": "inverse",
+          "key": "khq",
+          "icon": "sicon-moon"
+        }
+      ]
+    },
+    {
+      "id": "use_brand_colors",
+      "type": "boolean",
+      "format": "switch",
+      "label": "استخدام ألوان هوية المتجر",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "section_bg",
+      "type": "string",
+      "format": "color",
+      "inputType": "color",
+      "label": "لون خلفية القسم",
+      "icon": "sicon-format-fill",
+      "value": "#000000",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_text_color",
+      "type": "string",
+      "format": "color",
+      "inputType": "color",
+      "label": "لون العناوين الرئيسي",
+      "icon": "sicon-type-square",
+      "value": "#FFFFFF",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_muted_text_color",
+      "type": "string",
+      "format": "color",
+      "inputType": "color",
+      "label": "لون النصوص الثانوية",
+      "icon": "sicon-format-text",
+      "value": "#6B6B6B",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_btn_bg",
+      "type": "string",
+      "format": "color",
+      "inputType": "color",
+      "label": "لون خلفية الزر",
+      "icon": "sicon-box",
+      "value": "#FFFFFF",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_btn_label",
+      "type": "string",
+      "format": "color",
+      "inputType": "color",
+      "label": "لون نص الزر",
+      "icon": "sicon-format-text-alt",
+      "value": "#000000",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "d3d_hdr_content",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "المحتوى النصي والزر"
+    },
+    {
+      "id": "eyebrow",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-tag",
+      "label": "العنوان الفرعي العلوي",
+      "multilanguage": true,
+      "maxLength": 60,
+      "value": "الإصدار ٠١"
+    },
+    {
+      "id": "title",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-format-bold",
+      "label": "العنوان الرئيسي",
+      "multilanguage": true,
+      "maxLength": 90,
+      "value": "تفاصيل تصنع حضورك"
+    },
+    {
+      "id": "subtitle",
+      "type": "string",
+      "format": "textarea",
+      "icon": "sicon-align-left",
+      "label": "الوصف المختصر",
+      "multilanguage": true,
+      "maxLength": 200,
+      "value": "اكتشف ٨ إطلالات من الإصدار ٠١، وتعرّف على القطع التي تكوّن كل إطلالة."
+    },
+    {
+      "id": "cta_label",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-edit",
+      "label": "نص الزر السفلي",
+      "multilanguage": true,
+      "maxLength": 50,
+      "value": "اكتشف الإصدار ٠١"
+    },
+    {
+      "id": "cta_url",
+      "type": "items",
+      "format": "variable-list",
+      "inputType": "url",
+      "label": "رابط الزر السفلي",
+      "icon": "sicon-link",
+      "maxLength": 1500,
+      "searchable": true,
+      "source": "custom",
+      "sources": [
+        {
+          "label": "منتج",
+          "key": "products",
+          "value": "products"
+        },
+        {
+          "label": "تصنيف",
+          "key": "categories",
+          "value": "categories"
+        },
+        {
+          "label": "ماركة تجارية",
+          "key": "brands",
+          "value": "brands"
+        },
+        {
+          "label": "صفحة تعريفية",
+          "key": "pages",
+          "value": "pages"
+        },
+        {
+          "label": "مقالة",
+          "key": "blog_articles",
+          "value": "blog_articles"
+        },
+        {
+          "label": "تصنيف ضمن المدونة",
+          "key": "blog_categories",
+          "value": "blog_categories"
+        },
+        {
+          "label": "التخفيضات",
+          "key": "offers_link",
+          "value": "offers_link"
+        },
+        {
+          "label": "الماركات التجارية",
+          "key": "brands_link",
+          "value": "brands_link"
+        },
+        {
+          "label": "المدونة",
+          "key": "blog_link",
+          "value": "blog_link"
+        },
+        {
+          "label": "رابط خارجي",
+          "key": "custom",
+          "value": "custom"
+        }
+      ],
+      "value": "/products"
+    },
+    {
+      "id": "d3d_hdr_source",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "مصدر بطاقات الحلقة ثلاثية الأبعاد"
+    },
+    {
+      "id": "items_source",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-shopping-bag",
+      "label": "مصدر البطاقات",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "إطلالات وصور مخصصة",
+          "value": "custom",
+          "key": "khr",
+          "icon": "sicon-edit"
+        }
+      ],
+      "options": [
+        {
+          "label": "إطلالات وصور مخصصة",
+          "value": "custom",
+          "key": "khr",
+          "icon": "sicon-edit"
+        },
+        {
+          "label": "منتجات مختارة يدوياً",
+          "value": "selected",
+          "key": "khs",
+          "icon": "sicon-list-check"
+        },
+        {
+          "label": "منتجات من تصنيف محدد",
+          "value": "category",
+          "key": "kht",
+          "icon": "sicon-folder-open"
+        },
+        {
+          "label": "أحدث المنتجات",
+          "value": "latest",
+          "key": "khu",
+          "icon": "sicon-clock"
+        }
+      ]
+    },
+    {
+      "id": "selected_products",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-list-check",
+      "label": "اختر المنتجات",
+      "source": "products",
+      "multichoice": true,
+      "searchable": true,
+      "value": [],
+      "conditions": [
+        {
+          "id": "items_source",
+          "operation": "=",
+          "value": "selected"
+        }
+      ]
+    },
+    {
+      "id": "category_id",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-filter",
+      "label": "اختر التصنيف",
+      "source": "categories",
+      "multichoice": false,
+      "searchable": true,
+      "value": [],
+      "conditions": [
+        {
+          "id": "items_source",
+          "operation": "=",
+          "value": "category"
+        }
+      ]
+    },
+    {
+      "id": "products_limit",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-list-numbered",
+      "label": "عدد البطاقات",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "8 بطاقات (مطابق لتصميم فيجما)",
+          "value": "8",
+          "key": "khw",
+          "icon": "sicon-layout-grid"
+        }
+      ],
+      "options": [
+        {
+          "label": "6 بطاقات",
+          "value": "6",
+          "key": "khv",
+          "icon": "sicon-minus-square"
+        },
+        {
+          "label": "8 بطاقات (مطابق لتصميم فيجما)",
+          "value": "8",
+          "key": "khw",
+          "icon": "sicon-layout-grid"
+        },
+        {
+          "label": "10 بطاقات",
+          "value": "10",
+          "key": "khx",
+          "icon": "sicon-three-square"
+        },
+        {
+          "label": "12 بطاقة",
+          "value": "12",
+          "key": "khy",
+          "icon": "sicon-grid"
+        }
+      ],
+      "conditions": [
+        {
+          "id": "items_source",
+          "operation": "!=",
+          "value": "custom"
+        }
+      ]
+    },
+    {
+      "id": "slides",
+      "type": "collection",
+      "icon": "sicon-images",
+      "label": "بطاقات الإطلالات (صور مخصصة)",
+      "minLength": 1,
+      "maxLength": 12,
+      "value": [
+        {
+          "image": "https://cdn.files.salla.network/other/1982544170/9c48b3a0-d6cb-4d16-b6be-66fca05224e6-original.png",
+          "title": "إطلالة الإصدار ٠١",
+          "url": "/products",
+          "media_type": [
+            {
+              "value": "image"
+            }
+          ]
+        },
+        {
+          "image": "https://cdn.files.salla.network/other/1982544170/7ea67263-b081-46b8-8f61-e21d4ffcabfd-original.png",
+          "title": "إطلالة الإصدار ٠٢",
+          "url": "/products",
+          "media_type": [
+            {
+              "value": "image"
+            }
+          ]
+        },
+        {
+          "image": "https://cdn.files.salla.network/other/1982544170/8c58a792-6f6c-479e-94e8-fe53ff0a0a46-original.png",
+          "title": "إطلالة الإصدار ٠٣",
+          "url": "/products",
+          "media_type": [
+            {
+              "value": "image"
+            }
+          ]
+        },
+        {
+          "image": "https://cdn.files.salla.network/other/1982544170/c1e69e25-8c90-4424-abcb-7c666f7b502f-original.png",
+          "title": "إطلالة الإصدار ٠٤",
+          "url": "/products",
+          "media_type": [
+            {
+              "value": "image"
+            }
+          ]
+        },
+        {
+          "image": "https://cdn.files.salla.network/other/1982544170/8528a948-81b8-4b19-b320-0136527437f8-original.png",
+          "title": "إطلالة الإصدار ٠٥",
+          "url": "/products",
+          "media_type": [
+            {
+              "value": "image"
+            }
+          ]
+        },
+        {
+          "image": "https://cdn.files.salla.network/other/1982544170/e65e44cd-b4e4-4028-8576-0e320f9bc76d-original.png",
+          "title": "إطلالة الإصدار ٠٦",
+          "url": "/products",
+          "media_type": [
+            {
+              "value": "image"
+            }
+          ]
+        },
+        {
+          "image": "https://cdn.files.salla.network/other/1982544170/bcc67d3a-db50-46df-98ef-fda11faa7fde-original.png",
+          "title": "إطلالة الإصدار ٠٧",
+          "url": "/products",
+          "media_type": [
+            {
+              "value": "image"
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "id": "items_source",
+          "operation": "=",
+          "value": "custom"
+        }
+      ],
+      "fields": [
+        {
+          "id": "slides.media_type",
+          "type": "items",
+          "format": "dropdown-list",
+          "label": "نوع الوسيط (صورة / فيديو)",
+          "icon": "sicon-film",
+          "source": "Manual",
+          "multichoice": false,
+          "searchable": false,
+          "selected": [
+            {
+              "label": "صورة",
+              "value": "image",
+              "key": "khz",
+              "icon": "sicon-image"
+            }
+          ],
+          "options": [
+            {
+              "label": "صورة",
+              "value": "image",
+              "key": "khz",
+              "icon": "sicon-image"
+            },
+            {
+              "label": "رابط فيديو (MP4)",
+              "value": "video",
+              "key": "ki0",
+              "icon": "sicon-film"
+            }
+          ]
+        },
+        {
+          "id": "slides.image",
+          "type": "string",
+          "format": "image",
+          "icon": "sicon-image",
+          "label": "صورة الإطلالة",
+          "maxLength": 500,
+          "value": "https://cdn.files.salla.network/other/1982544170/71129832-840b-41db-b53b-00f70210bcb4-original.png",
+          "conditions": [
+            {
+              "id": "slides.media_type",
+              "operation": "=",
+              "value": "image",
+              "collection_id": "slides",
+              "value_index": "."
+            }
+          ]
+        },
+        {
+          "id": "slides.video_url",
+          "type": "string",
+          "format": "text",
+          "label": "رابط الفيديو (MP4)",
+          "description": "رابط مباشر لملف فيديو MP4 يعمل تلقائياً بصمت",
+          "icon": "sicon-camera-movie",
+          "multilanguage": false,
+          "maxLength": 500,
+          "value": "",
+          "conditions": [
+            {
+              "id": "slides.media_type",
+              "operation": "=",
+              "value": "video",
+              "collection_id": "slides",
+              "value_index": "."
+            }
+          ]
+        },
+        {
+          "id": "slides.title",
+          "type": "string",
+          "format": "text",
+          "icon": "sicon-typography",
+          "label": "اسم الإطلالة (اختياري)",
+          "multilanguage": true,
+          "maxLength": 80,
+          "value": "إطلالة الإصدار ٠١"
+        },
+        {
+          "id": "slides.url",
+          "type": "items",
+          "format": "variable-list",
+          "inputType": "url",
+          "label": "رابط البطاقة (اختياري)",
+          "icon": "sicon-link",
+          "maxLength": 1500,
+          "searchable": true,
+          "source": "custom",
+          "sources": [
+            {
+              "label": "منتج",
+              "key": "products",
+              "value": "products"
+            },
+            {
+              "label": "تصنيف",
+              "key": "categories",
+              "value": "categories"
+            },
+            {
+              "label": "ماركة تجارية",
+              "key": "brands",
+              "value": "brands"
+            },
+            {
+              "label": "صفحة تعريفية",
+              "key": "pages",
+              "value": "pages"
+            },
+            {
+              "label": "مقالة",
+              "key": "blog_articles",
+              "value": "blog_articles"
+            },
+            {
+              "label": "تصنيف ضمن المدونة",
+              "key": "blog_categories",
+              "value": "blog_categories"
+            },
+            {
+              "label": "التخفيضات",
+              "key": "offers_link",
+              "value": "offers_link"
+            },
+            {
+              "label": "الماركات التجارية",
+              "key": "brands_link",
+              "value": "brands_link"
+            },
+            {
+              "label": "المدونة",
+              "key": "blog_link",
+              "value": "blog_link"
+            },
+            {
+              "label": "رابط خارجي",
+              "key": "custom",
+              "value": "custom"
+            }
+          ],
+          "value": "/products"
+        }
+      ]
+    }
+  ],
+  "media": [
+    {
+      "key": "slides.0.image",
+      "url": "https://cdn.files.salla.network/other/1982544170/9c48b3a0-d6cb-4d16-b6be-66fca05224e6-original.png"
+    },
+    {
+      "key": "slides.1.image",
+      "url": "https://cdn.files.salla.network/other/1982544170/7ea67263-b081-46b8-8f61-e21d4ffcabfd-original.png"
+    },
+    {
+      "key": "slides.2.image",
+      "url": "https://cdn.files.salla.network/other/1982544170/8c58a792-6f6c-479e-94e8-fe53ff0a0a46-original.png"
+    },
+    {
+      "key": "slides.3.image",
+      "url": "https://cdn.files.salla.network/other/1982544170/c1e69e25-8c90-4424-abcb-7c666f7b502f-original.png"
+    },
+    {
+      "key": "slides.4.image",
+      "url": "https://cdn.files.salla.network/other/1982544170/8528a948-81b8-4b19-b320-0136527437f8-original.png"
+    },
+    {
+      "key": "slides.5.image",
+      "url": "https://cdn.files.salla.network/other/1982544170/e65e44cd-b4e4-4028-8576-0e320f9bc76d-original.png"
+    },
+    {
+      "key": "slides.6.image",
+      "url": "https://cdn.files.salla.network/other/1982544170/bcc67d3a-db50-46df-98ef-fda11faa7fde-original.png"
+    }
+  ]
+}

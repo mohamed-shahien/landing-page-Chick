@@ -1,0 +1,242 @@
+{
+  "original": "",
+  "fields": [
+    {
+      "id": "static-chic-brands",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "إعدادات صفحة البراندات",
+      "groups": [
+        "brand.index"
+      ]
+    },
+    {
+      "id": "brand_in_container",
+      "type": "boolean",
+      "format": "switch",
+      "label": "وضع الصفحة داخل حاوية (Container)",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "brand.index"
+      ]
+    },
+    {
+      "id": "brand_show_breadcrumbs",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار مسار التنقل (Breadcrumb)",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "brand.index"
+      ]
+    },
+    {
+      "id": "brand_show_count",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار إجمالي عدد البراندات",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "brand.index"
+      ]
+    },
+    {
+      "id": "brand_show_search",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار شريط البحث عن براند",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "brand.index"
+      ]
+    },
+    {
+      "id": "brand_show_ruler",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار مسطرة التصفية الأبجدية التفاعلية",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "brand.index"
+      ]
+    },
+    {
+      "id": "brand_show_name_below",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار اسم البراند أسفل الشعار",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "brand.index"
+      ]
+    },
+    {
+      "id": "brand_desktop_cols",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-grid",
+      "label": "عدد الأعمدة على سطح المكتب",
+      "source": "Manual",
+      "multichoice": false,
+      "selected": [
+        {
+          "label": "6 أعمدة (افتراضي)",
+          "value": "6",
+          "key": "k1t",
+          "icon": "sicon-three-square"
+        }
+      ],
+      "options": [
+        {
+          "label": "4 أعمدة",
+          "value": "4",
+          "key": "k1r",
+          "icon": "sicon-minus-square"
+        },
+        {
+          "label": "5 أعمدة",
+          "value": "5",
+          "key": "k1s",
+          "icon": "sicon-layout-grid"
+        },
+        {
+          "label": "6 أعمدة (افتراضي)",
+          "value": "6",
+          "key": "k1t",
+          "icon": "sicon-three-square"
+        }
+      ],
+      "groups": [
+        "brand.index"
+      ]
+    },
+    {
+      "id": "static-chic-brands-content",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "العنوان والبحث",
+      "groups": [
+        "brand.index"
+      ]
+    },
+    {
+      "id": "brand_custom_title",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-type-square",
+      "label": "عنوان صفحة البراندات",
+      "multilanguage": true,
+      "maxLength": 60,
+      "value": "البراندات",
+      "groups": [
+        "brand.index"
+      ]
+    },
+    {
+      "id": "brand_search_placeholder",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-pencil",
+      "label": "نص حقل البحث التوضيحي",
+      "multilanguage": true,
+      "maxLength": 80,
+      "value": "ابحث عن براند، مثلاً Nike",
+      "conditions": [
+        {
+          "id": "brand_show_search",
+          "operation": "=",
+          "value": true
+        }
+      ],
+      "groups": [
+        "brand.index"
+      ]
+    },
+    {
+      "id": "static-chic-brand-single",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "إعدادات صفحة البراند الواحد",
+      "groups": [
+        "brand.index"
+      ]
+    },
+    {
+      "id": "brand_single_show_banner",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار صورة الغلاف أعلى صفحة البراند",
+      "value": false,
+      "selected": false,
+      "groups": [
+        "brand.index"
+      ]
+    },
+    {
+      "id": "brand_single_show_description",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار وصف البراند",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "brand.index"
+      ]
+    },
+    {
+      "id": "brand_single_show_count",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار عدد منتجات البراند",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "brand.index"
+      ]
+    },
+    {
+      "id": "brand_single_desktop_cols",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-layout-grid",
+      "label": "عدد أعمدة المنتجات في صفحة البراند",
+      "source": "Manual",
+      "multichoice": false,
+      "selected": [
+        {
+          "label": "4 أعمدة (افتراضي)",
+          "value": "4",
+          "key": "k1v",
+          "icon": "sicon-layout-grid"
+        }
+      ],
+      "options": [
+        {
+          "label": "3 أعمدة",
+          "value": "3",
+          "key": "k1u",
+          "icon": "sicon-minus-square"
+        },
+        {
+          "label": "4 أعمدة (افتراضي)",
+          "value": "4",
+          "key": "k1v",
+          "icon": "sicon-layout-grid"
+        }
+      ],
+      "groups": [
+        "brand.index"
+      ]
+    }
+  ],
+  "media": []
+}

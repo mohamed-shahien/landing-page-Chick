@@ -1,0 +1,453 @@
+.library {
+  min-height: 85vh;
+  padding-block: clamp(36px, 5vw, 82px);
+}
+.directory {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 24px;
+}
+.directory .eyebrow {
+  color: var(--secondary);
+  width: fit-content;
+}
+.directory h1 {
+  margin: 8px 0;
+}
+.finder,
+.settings input {
+  background: var(--soft);
+  border-bottom: 1px solid var(--ink);
+  padding: 14px 16px;
+}
+.finder {
+  width: min(37%, 520px);
+}
+.finder:focus-within {
+  outline: 1px solid;
+}
+.finder input {
+  background: transparent;
+  outline: none;
+  flex: 1;
+}
+.finder input::-webkit-search-cancel-button {
+  display: none;
+}
+.filters {
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 32px;
+}
+.filters button {
+  padding: 8px 15px;
+  border: 1px solid var(--line);
+  font-size: 14px;
+  transition:
+    background var(--speed) var(--ease),
+    color var(--speed) var(--ease);
+}
+.filters [aria-pressed='true'] {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}
+.found {
+  padding-block: 22px 12px;
+}
+.cardGrid,
+.shotList {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 318px), 1fr));
+  gap: 28px 20px;
+}
+.guideCard {
+  display: flex;
+  flex-direction: column;
+  text-align: start;
+  border: 1px solid var(--line);
+  transition: border-color var(--speed) var(--ease);
+}
+.preview {
+  width: 100%;
+  aspect-ratio: 16/9;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: var(--soft);
+}
+.preview img,
+.sketch {
+  width: 100%;
+  height: 100%;
+  transition: transform 0.9s var(--ease);
+}
+.cardInfo {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  flex: 1;
+}
+.tags {
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 12px;
+}
+.tags span,
+.specs > * {
+  padding: 3px 9px;
+  background: var(--soft);
+}
+.tags span + span {
+  background: var(--ink);
+  color: var(--paper);
+}
+.cardInfo strong,
+.shotList strong {
+  font-size: 20px;
+  line-height: 1.5;
+  font-weight: 600;
+  margin-top: 14px;
+  justify-content: space-between;
+}
+.cardInfo bdi {
+  align-self: start;
+}
+.intro {
+  color: var(--secondary);
+  font-size: 14px;
+  margin: 12px 0 18px;
+}
+.counts {
+  margin-top: auto;
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+  font-size: 14px;
+}
+.shotList {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0 36px;
+}
+.shotList button {
+  padding: 20px 6px;
+  border-block-start: 1px solid var(--line);
+  text-align: start;
+  gap: 16px;
+}
+.shotList button > span {
+  display: grid;
+}
+.shotList button > span:first-child {
+  flex: 1;
+}
+.shotList button > span + span {
+  text-align: end;
+  font-size: 14px;
+}
+.shotList bdi {
+  justify-self: start;
+}
+.shotList strong {
+  margin: 4px 0;
+}
+.blank {
+  padding-block: 80px;
+  text-align: center;
+}
+.blank .btn {
+  margin-top: 18px;
+}
+html:has(.peek[open]),
+html:has(.shade) {
+  overflow: hidden;
+}
+.peek {
+  --inset: clamp(28px, 4vw, 72px);
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: min(88vw, 1280px);
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+  overflow: hidden;
+  border: 0;
+}
+.peek[open] {
+  animation: slideIn 0.62s var(--ease);
+}
+.peek::backdrop {
+  background: var(--overlay);
+}
+.peekInner {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.peekHead,
+.peekBar,
+.peekBody {
+  padding-inline: var(--inset);
+}
+.peekBar {
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+  padding-block: 8px;
+  flex-shrink: 0;
+  font-size: 14px;
+}
+.peekBar button {
+  padding: 9px;
+}
+.peekBar > button {
+  margin-inline-start: -9px;
+}
+.peekHead {
+  padding-top: 22px;
+  border-bottom: 1px solid var(--line);
+}
+.tabs {
+  gap: 26px;
+  margin-top: 14px;
+}
+.tabs button {
+  padding-block: 10px;
+  color: var(--secondary);
+  border-bottom: 2px solid transparent;
+}
+.tabs [aria-pressed='true'] {
+  border-color: var(--ink);
+  color: var(--ink);
+  font-weight: 600;
+}
+.peekBody {
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding-block: 32px 90px;
+  flex: 1;
+}
+.peekBody:focus-visible {
+  outline-offset: -2px;
+}
+.overview,
+.setting {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: start;
+}
+.overview h3 {
+  margin: 14px 0 8px;
+}
+.storeTip {
+  background: var(--soft);
+  padding: 24px;
+  margin-block: 30px;
+}
+.storeTip .filters {
+  margin: 14px 0;
+}
+.mediaList {
+  margin-block: 30px;
+  border-block: 1px solid var(--line);
+  font-size: 14px;
+}
+.mediaList > * {
+  padding: 12px 0;
+  justify-content: space-between;
+}
+.mediaList summary {
+  font-weight: 600;
+  list-style: inside;
+}
+.mediaList a {
+  border-top: 1px solid var(--line);
+}
+.settings input {
+  width: 100%;
+  margin-bottom: 18px;
+}
+.settings h3 {
+  padding: 14px 18px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 18px;
+  margin: 12px 0;
+}
+.setting {
+  grid-template-columns: 1fr 2fr;
+  border-bottom: 1px solid var(--line);
+  padding: 22px 0;
+  gap: 18px;
+}
+.settingMeta bdi {
+  font-size: 13px;
+  color: var(--secondary);
+}
+.explanation {
+  font-size: 15px;
+  display: grid;
+  gap: 8px;
+}
+.when {
+  background: var(--soft);
+  padding: 8px 12px;
+  font-size: 14px;
+}
+.children {
+  grid-column: 1/-1;
+  border-inline-start: 2px solid var(--line);
+  padding-inline-start: 22px;
+}
+.children .setting:last-child {
+  border: 0;
+  padding-bottom: 0;
+}
+.prompt {
+  border: 1px solid var(--line);
+  padding: 28px;
+  transition: box-shadow var(--speed) var(--ease);
+}
+.prompt + .prompt {
+  margin-top: 24px;
+}
+.spotlight {
+  box-shadow: inset 0 0 0 3px var(--ink);
+}
+.specs,
+.copyRow {
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 14px;
+}
+.specs {
+  margin-block: 14px;
+}
+.copyText {
+  font:
+    400 16px/1.7 Arial,
+    sans-serif;
+  background: var(--soft);
+  padding: 20px;
+  user-select: all;
+  margin: 18px 0;
+}
+.copyRow .btn {
+  min-height: 42px;
+  padding: 10px 18px;
+}
+@keyframes slideIn {
+  from {
+    transform: translateX(-100%);
+  }
+}
+@media (hover: hover) and (pointer: fine) {
+  .guideCard:hover,
+  .filters button:hover {
+    border-color: var(--ink);
+  }
+  .guideCard:hover .preview > * {
+    transform: scale(1.045);
+  }
+  .shotList button:hover,
+  .peekBar button:hover {
+    background: var(--soft);
+  }
+  .tabs button:hover {
+    color: var(--ink);
+  }
+}
+@media (max-width: 960px) {
+  .directory {
+    display: grid;
+  }
+  .finder {
+    width: 100%;
+  }
+  .overview,
+  .shotList {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 760px) {
+  .filters {
+    gap: 6px;
+    margin-top: 20px;
+  }
+  .filters button {
+    font-size: 13px;
+    padding: 7px 10px;
+  }
+  .peek {
+    width: 92vw;
+    --inset: 16px;
+  }
+  .peekHead {
+    padding-top: 14px;
+  }
+  .peekBar {
+    padding-block: 4px;
+  }
+  .peekBar .row {
+    gap: 4px;
+  }
+  .tabs {
+    gap: 12px;
+    font-size: 13px;
+    margin-top: 8px;
+    justify-content: space-between;
+  }
+  .tabs button {
+    padding-block: 10px;
+  }
+  .peekBody {
+    padding-block: 18px 68px;
+  }
+  .overview,
+  .setting {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .explanation {
+    font-size: 14px;
+  }
+  .children {
+    padding-inline-start: 12px;
+  }
+  .prompt,
+  .storeTip {
+    padding: 14px;
+  }
+  .copyRow .btn {
+    font-size: 13px;
+    gap: 6px;
+    padding: 8px 10px;
+  }
+  .copyText {
+    padding: 12px;
+    font-size: 14px;
+  }
+  .specs {
+    font-size: 13px;
+    gap: 6px;
+  }
+  .shotList strong,
+  .cardInfo strong {
+    font-size: 18px;
+  }
+  .shotList button {
+    gap: 8px;
+  }
+  .shotList .small {
+    font-size: 12px;
+  }
+}
+@media (min-width: 761px) {
+  html:has(.shade):not(:has(.peek[open])) {
+    overflow: auto;
+  }
+}

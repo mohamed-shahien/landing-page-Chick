@@ -1,0 +1,843 @@
+[
+  {
+    "slug": "chic-opening-reveal",
+    "path": "home.chic-opening-reveal",
+    "ar": "افتتاحية فتح السحّاب",
+    "en": "Zipper Opening Reveal",
+    "category": 0,
+    "count": 30,
+    "flags": [
+      "3D",
+      "تمرير تفاعلي",
+      "WebGL2"
+    ],
+    "intro": "يفتح السحّاب مع التمرير أو التفاعل ليكشف الحملة أو الشعار. يستخدم WebGL2 مع تلاشي بديل عند تعذّر الرسم.",
+    "advice": "ابدأ به إطلاق مجموعة شتوية، واترك زر المتابعة ظاهرًا. تجنّب تكرار السحّاب في شاشة التحميل وأول قسم.",
+    "search": "or_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل الحركة والانتقالات الانسيابية   show_continue إظهار زر الفتح والمتابعة   scroll_mode وضع التفاعل والتمرير  اختر بين فتح السحّاب مع تمرير الصفحة أو منصة ثابتة تُفتح بالسحب أو الزر دون حجز التمرير تثبيت وفتح السحّاب مع تمرير الصفحة (Pinned Scroll) منصة ثابتة تفاعلية بالسحب والأزرار (بدون حجز التمرير) reveal_length مسافة التمرير لفتح السحّاب   قصيرة متوازنة طويلة content_align محاذاة المحتوى بعد الفتح   في المنتصف في البداية في النهاية overlay_scrim تعتيم صورة الحملة   بدون خفيف متوسط قوي section_spacing المسافات الرأسية للقسم   بدون مسافة مضغوط (Compact) متوازن (Balanced) واسع (Spacious) show_divider خط الفاصل الحدودي   بدون فاصل فاصل علوي فاصل سفلي علوي وسفلي or_hdr_design  التصميم والألوان  surface_tone نمط خلفية القسم   فاتح نقي (Default) رمادي تحريري (Subtle) داكن عكسي (Inverse) use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم   section_text_color لون النصوص   section_btn_bg لون خلفية الزر   or_hdr_text  المحتوى النصي  reveal_content_type ما الذي يظهر بعد فتح السحاب؟  اختر عرض المحتوى النصي (عنوان ووصف وزر) أو إبراز شعار العلامة بصورة PNG أو نموذج ثلاثي الأبعاد 3D محتوى نصي (عنوان ووصف) شعار (صورة PNG أو ثلاثي الأبعاد 3D) reveal_logo_type نوع الشعار المعروض بعد الفتح   شعار صورة (PNG / SVG) شعار ثلاثي الأبعاد (3D GLB) logo_size حجم الشعار المعروض   مدمج متوسط (موصى به) كبير بارز eyebrow الوسم العلوي (اختياري)   heading العنوان   description الوصف (اختياري)   cta_label نص الزر (اختياري)   cta_link رابط الزر   or_hdr_media  الصور والوسائط  jacket_image صورة الجاكيت المغلق (طبقة السحّاب)   jacket_mobile_image صورة الجاكيت للجوال (اختياري)   campaign_image صورة الحملة خلف الجاكيت   campaign_mobile_image صورة الحملة للجوال (اختياري)   slider_image صورة رأس السحّاب (اختياري)   logo_image شعار العلامة (PNG / SVG)   logo_glb_url رابط ملف الشعار ثلاثي الأبعاد (GLB)  أدخل رابطًا مباشرًا لملف .glb (مثل رابط GitHub Raw) لعرض شعار 3D تفاعلي بعد فتح السحاب logo_3d_poster صورة احتياطية للشعار 3D (اختياري)  ",
+    "image": "/chic/chic-opening-reveal.webp",
+    "prompts": [
+      "jacket_image",
+      "jacket_mobile_image",
+      "campaign_image",
+      "campaign_mobile_image",
+      "slider_image",
+      "logo_image",
+      "logo_3d_poster"
+    ]
+  },
+  {
+    "slug": "chic-metal-rack",
+    "path": "home.chic-metal-rack",
+    "ar": "الستاند المعدني - CHIC",
+    "en": "Metal Rack Hero - CHIC",
+    "category": 0,
+    "count": 43,
+    "flags": [],
+    "intro": "يستعرض العميل القطع المعلّقة بالسحب، ويرى الجهتين عند تدوير القطعة وتفاصيلها عند الاختيار.",
+    "advice": "ضعه قبل شبكة الأزياء. اختر القطع يدويًا عند توفر صور متطابقة، واستعمل بطاقات المنتجات للعبوات التي لا تُعلّق.",
+    "search": "mr_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل الحركة الفيزيائية للتعليق والتأرجح   show_price_tag إظهار بطاقة السعر المتأرجحة (Hang Tag)   show_hover_label إظهار اسم ووصف القطعة أسفل الستاند   rack_style شكل الستاند المعدني   ستاند معدني كامل (أرجل وقواعد — CHIC) ماسورة عرض ممتدة من الحافة للحافة desktop_layout توزيع القطع على شاشة الديسكتوب   حجم ثابت كامل + سحب يمين ويسار لباقي القطع (موصى به) ضغط وعرض كل القطع في شاشة الديسكتوب الواحدة hanger_style نمط الشماعات   بدون شماعة (للصور الشاملة للشماعة) شماعة خشب طبيعي (Wood) شماعة سوداء مطفية (Matte) stage_height ارتفاع مسرح العرض   مدمج (Compact) متوازن (Balanced) ممتد فخم (Tall) section_spacing المسافات الرأسية للقسم   بدون مسافة مضغوط (Compact) متوازن (Balanced) واسع (Spacious) spacing_trim إزالة مسافة طرف القسم   الإبقاء على المسافتين إزالة المسافة العلوية إزالة المسافة السفلية show_divider خط الفاصل الحدودي   بدون فاصل فاصل علوي فاصل سفلي علوي وسفلي autoplay عرض القطع تلقائياً بالتتابع (Autoplay)   autoplay_interval سرعة التبديل التلقائي   هادئة (3.6 ثوانٍ) متوسطة (2.6 ثانية) سريعة (1.8 ثانية) mr_hdr_backdrop  خلفية العلامة التجارية (نص متحرك أو شعار)  backdrop_mode نوع خلفية المسرح  اختر بين نص ضخم بتأثير Split-Text يتكيف حجمه تلقائياً مع أي طول، أو شعار المتجر في الخلفية نص ضخم بحركة Split-Text (تحجيم ذكي) شعار المتجر أو شعار مخصص بدون خلفية (مساحة نظيفة) backdrop_opacity وضوح النص / الشعار الخلفي   خفيف هادئ (Subtle) متوازن (Balanced) واضح بارز (Bold) backdrop_logo شعار الخلفية المخصص (اختياري)   backdrop_text نص الخلفية الضخم  يتكيف حجم النص تلقائياً مهما كان طوله ليبقى متوازناً داخل الشاشة بدون قص أو تمدد mr_hdr_design  التصميم وألوان الهوية  surface_tone نمط خلفية القسم   فاتح نقي (Default) رمادي تحريري (Subtle) داكن عكسي (Inverse) use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم   section_text_color لون العناوين الرئيسي   section_muted_text_color لون النصوص الثانوية   section_btn_bg لون خلفية الزر   section_btn_label لون نص الزر   mr_hdr_content  المحتوى النصي والزر  eyebrow العنوان الفرعي العلوي   title العنوان الرئيسي   caption النص الإرشادي أسفل الستاند  يظهر أسفل الستاند في حالة السكون ويُستبدل تلقائياً باسم ووصف القطعة عند التمرير cta_label نص زر التسوق الرئيسي   cta_url رابط زر التسوق الرئيسي   mr_hdr_source  مصدر القطع المعلّقة على الستاند  items_source مصدر القطع المعروضة   قطع مخصصة (مع العرض الافتراضي الجاهز) منتجات مختارة يدوياً منتجات من تصنيف محدد أحدث المنتجات منتجات العروض والتخفيضات selected_products اختر المنتجات المعلّقة  حدد من 3 إلى 40 منتجاً لتعليقها على الستاند (يتحول تلقائياً لوضع الكاروسيل السلس للأعداد الكبيرة) category_id اختر التصنيف   products_limit عدد القطع على الستاند  الأعداد حتى 10 تُعرض معاً على الستاند، والأعداد الأكبر حتى 40 تتحول تلقائياً لوضع كاروسيل الستاند الانسيابي 6 قطع 10 قطع (المثالي للستاند الواسع) 16 قطعة (كاروسيل تلقائي) 24 قطعة (كاروسيل تلقائي) 40 قطعة (سعة قصوى — كاروسيل) garments القطع المعلّقة المخصصة (حتى 40 قطعة)   garments.linked_product المنتج المرتبط (اختياري)  عند اختيار منتج من المتجر تُجلب بياناته (الاسم، السعر، الوصف، زر الإضافة للسلة) تلقائيًا مع الحفاظ على صور الشماعة المخصصة garments.name اسم القطعة   garments.tag نص بطاقة السعر المعلّقة (Tag)   garments.description وصف القطعة   garments.details مواصفات مختصرة (مفصولة بفاصلة)   garments.front_image صورة القطعة الأمامية (اختياري)   garments.back_image صورة القطعة الخلفية عند التدوير (اختياري)   garments.side_image صورة القطعة الجانبية المعلّقة (اختياري)   garments.url رابط صفحة المنتج  ",
+    "image": "/chic/chic-metal-rack.webp",
+    "prompts": [
+      "backdrop_logo",
+      "garments.front_image",
+      "garments.back_image",
+      "garments.side_image"
+    ]
+  },
+  {
+    "slug": "chic-brand-marquee",
+    "path": "home.chic-brand-marquee",
+    "ar": "شريط الماركات - CHIC",
+    "en": "Brands Marquee - CHIC",
+    "category": 3,
+    "count": 24,
+    "flags": [],
+    "intro": "يعرض أسماء الماركات أو شعاراتها في شريط متحرك مع خيار صف ثانٍ.",
+    "advice": "ضعه تحت الافتتاحية لمتجر متعدد العلامات. اكتفِ بصف واحد إذا تكررت الشعارات، وتجنّبه لعلامة واحدة.",
+    "search": "bm_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل حركة GSAP المستمرة (RTL & LTR)   text_style نمط عرض النص واللوجو   نص مفرغ بإطار (Hollow Stroke — تصميم فيجما) نص صلب ممتلئ مع اللوجو عرض اللوجوهات والصور فقط بدون نص (شريط البراندات) show_item_image إظهار صورة / لوجو العنصر   show_second_row إظهار الشريط الثاني   section_spacing المسافات الرأسية للقسم   بدون مسافة مضغوط (Compact) متوازن (Balanced) واسع (Spacious) spacing_trim إزالة مسافة طرف القسم   الإبقاء على المسافتين إزالة المسافة العلوية إزالة المسافة السفلية show_divider خط الفاصل الحدودي   بدون فاصل فاصل علوي فاصل سفلي علوي وسفلي items_source مصدر محتوى الماركيو   عناصر وشعارات مخصصة (من القائمة أدناه) ماركات المتجر المسجلة تلقائياً (Brands) marquee_distribution توزيع العناصر على الشريطين   تكرار نفس العناصر في الشريطين تقسيم العناصر بالتساوي بين الشريطين marquee_direction_mode اتجاه حركة الشريطين   متعاكسين (واحد رايح وواحد جاي) في نفس الاتجاه معاً marquee_speed سرعة التمرير   بطيء هادئ متوازن انسيابي سريع حيوي bm_hdr_design  التصميم وألوان الهوية  surface_tone نمط خلفية القسم   فاتح نقي (Default) رمادي تحريري (Subtle) داكن عكسي (Inverse) use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم   section_text_color لون العناوين الرئيسي   section_muted_text_color لون النصوص الثانوية   section_btn_bg لون خلفية الزر   section_btn_label لون نص الزر   bm_hdr_content  العنوان الاختياري  section_heading عنوان أعلى الشريط (اختياري)   bm_hdr_items  عناصر الشعارات والمجموعات المخصصة  items قائمة اللوجوهات والعناوين   items.logo صورة أو لوجو العنصر   items.name اسم اللوجو أو المجموعة   items.url رابط الوجهة  ",
+    "image": "/chic/chic-brand-marquee.webp",
+    "prompts": [
+      "items.logo"
+    ]
+  },
+  {
+    "slug": "chic-lookbook-stack",
+    "path": "home.chic-lookbook-stack",
+    "ar": "بطاقات اللوك بوك - CHIC",
+    "en": "Lookbook Stack - CHIC",
+    "category": 1,
+    "count": 18,
+    "flags": [],
+    "intro": "يتنقّل العميل بين بطاقات منتجات متراكبة بالسحب أو الأزرار، فتظهر كل قطعة على حدة.",
+    "advice": "اعرض اختيارات الموسم قبل الكتالوج. للمقارنة بين مقاسات وأسعار كثيرة استخدم الشبكة.",
+    "search": "lbs_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل حركات GSAP للبطاقات   section_spacing المسافات الرأسية للقسم   بدون مسافة مضغوط (Compact) متوازن (Balanced) واسع (Spacious) spacing_trim إزالة مسافة طرف القسم   الإبقاء على المسافتين إزالة المسافة العلوية إزالة المسافة السفلية show_divider خط الفاصل الحدودي   بدون فاصل فاصل علوي فاصل سفلي علوي وسفلي lbs_hdr_design  التصميم وألوان الهوية  surface_tone نمط خلفية القسم   فاتح نقي (Default) رمادي تحريري (Subtle) داكن عكسي (Inverse) use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم   section_text_color لون العناوين الرئيسي   section_muted_text_color لون النصوص الثانوية   section_btn_bg لون خلفية الزر   section_btn_label لون نص الزر   lbs_hdr_content  المحتوى والمنتجات المختارة  products منتجات اللوك بوك المعروضة في الكومة   cta_url رابط بديل للزر   eyebrow الوسم العلوي (Eyebrow)   title العنوان الرئيسي   caption الوصف التوضيحي   cta_label نص الزر الرئيسي  ",
+    "image": "/chic/chic-lookbook-stack.webp",
+    "prompts": []
+  },
+  {
+    "slug": "chic-category-wheel",
+    "path": "home.chic-category-wheel",
+    "ar": "عجلة الأقسام - CHIC",
+    "en": "Category Wheel - CHIC",
+    "category": 1,
+    "count": 32,
+    "flags": [
+      "فيديو",
+      "تمرير تفاعلي"
+    ],
+    "intro": "تدور بطاقات الأقسام حول مركز العجلة ويمكن عرض منتجات مختارة لكل قسم.",
+    "advice": "ضعها بعد الحملة لتوزيع الزيارات بين الأقسام. قلّل عدد الأقسام على الشاشات القصيرة واستخدم الشبكة للقوائم الطويلة.",
+    "search": "cw_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل الحركة ثلاثية الأبعاد (3D Scroll & Ring)   show_featured_products إظهار المنتجات المميزة لكل قسم (حتى 3 منتجات)   show_card_badge إظهار شارة اسم القسم أسفل البطاقة الأمامية   show_scroll_track إظهار شريط تقدم التمرير الرأسي   scroll_mode وضع التفاعل والتمرير   تثبيت وتدوير مع تمرير الصفحة (Pinned ScrollTrigger) منصة ثابتة تفاعلية بالسحب والأزرار (بدون حجز التمرير) card_aspect_ratio نسبة أبعاد بطاقات الأقسام (Aspect Ratio)   عريض تحريري (1.45:1 — تصميم CHIC الافتراضي) قياسي كلاسيكي (4:3) مربع متساوي الأضلاع (1:1) طولي عمودي (4:5 — مثالي للأزياء) سينمائي عريض (16:9) wheel_intensity زاوية وانحناء الأسطوانة ثلاثية الأبعاد   هادئ ناعم (32°) متوازن سينمائي (40°) دراماتيكي حاد (48°) show_category_index إظهار قائمة فهرس الأقسام الجانبية   cw_hdr_design  التصميم وألوان الهوية (فاتح / داكن)  surface_tone نمط خلفية القسم (الوضع الفاتح أو الداكن)   فاتح نقي (Default) فاتح تحريري (Subtle — الوضع الفاتح) داكن كامل (Inverse — الوضع الداكن) use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم المخصص   section_text_color لون العناوين الرئيسي المخصص   section_muted_text_color لون النصوص الثانوية المخصص   section_btn_bg لون خلفية الزر الرئيسي المخصص   section_btn_label لون نص الزر الرئيسي المخصص   cw_hdr_content  النصوص والعناوين العامة  all_categories_url رابط كل الأقسام   section_title عنوان حالة الحلقة الرئيسية   section_subtitle الوصف الفرعي لحالة الحلقة   scroll_hint نص تلميح وسط الحلقة   shop_category_label نص زر تسوّق القسم النشط   all_categories_label نص رابط عرض كل الأقسام   index_heading عنوان فهرس الأقسام الجانبي   cw_hdr_items  الأقسام داخل العجلة (من 3 إلى 20 قسماً)  categories قائمة أقسام العجلة ثلاثية الأبعاد  أضف من 3 إلى 20 قسماً؛ يتكيف مقياس الحلقة والدوران والمنظور تلقائياً حسب العدد ونسبة الأبعاد المختارة. categories.category ربط تصنيف من المتجر (اختياري)  عند اختيار التصنيف من سلة يُجلب اسمه ورابطه تلقائياً. categories.media_type نوع الوسيط (صورة / فيديو)   صورة رابط فيديو (MP4) categories.image صورة القسم في العجلة   categories.video_url رابط الفيديو (MP4)  رابط مباشر لملف فيديو MP4 يعمل تلقائياً بصمت categories.title اسم القسم   categories.items_count وصف عدد المنتجات   categories.url رابط بديل للقسم   categories.featured_products منتجات مميزة للقسم (حتى 3 منتجات)  ",
+    "image": "/chic/chic-category-wheel.webp",
+    "prompts": [
+      "categories.image"
+    ]
+  },
+  {
+    "slug": "chic-product-cards",
+    "path": "home.chic-product-cards",
+    "ar": "عرض المنتجات - CHIC",
+    "en": "Products Showcase - CHIC",
+    "category": 1,
+    "count": 29,
+    "flags": [],
+    "intro": "يجمع منتجات من مصدر تختاره مع تبويبات تصنيفات وفرز بالسعر حسب إعداداتك.",
+    "advice": "ضعه بعد البانر للوصول السريع للشراء. ابدأ بعمودين للجوال، وتجنّب التبويبات إذا كانت المنتجات من قسم واحد.",
+    "search": "pc_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل حركات GSAP والانسيابية   section_spacing المسافات الرأسية للقسم   بدون مسافة مضغوط (Compact) متوازن (افتراضي) واسع (Spacious) spacing_trim إزالة مسافة طرف القسم   الإبقاء على المسافتين إزالة المسافة العلوية إزالة المسافة السفلية show_divider خط الفاصل الحدودي   بدون فاصل فاصل علوي فاصل سفلي علوي وسفلي pc_hdr_design  التصميم وألوان الهوية  enable_price_sort إظهار قائمة الفرز السريع حسب السعر   layout_mode طريقة العرض   شبكة (Grid) — تصميم فيجما الأساسي سلايدر أفقي بالسحب والأسهم (Slider) columns_desktop عدد الأعمدة (سطح المكتب)   عمودان 3 أعمدة 4 أعمدة (افتراضي) 5 أعمدة columns_mobile عدد الأعمدة في الجوال   بطاقة واحدة بالصف بطاقتان جنباً إلى جنب (افتراضي) card_layout اتجاه بطاقة المنتج   بطاقة عمودية (افتراضي CHIC) بطاقة أفقية surface_tone نغمة خلفية المكون   خلفية المتجر الأساسية (فاتح) خلفية ثانوية هادئة (رمادي ناعم) خلفية معكوسة داكنة use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم المخصص   section_card_bg لون خلفية البطاقات / الصناديق الثانوية   section_text_color لون النصوص الأساسية   section_muted_text_color لون النصوص الثانوية والوصف   section_btn_bg لون خلفية الزر الرئيسي   section_btn_label لون نص الزر الرئيسي   pc_hdr_source  مصدر المنتجات والتصفية  products_source مصدر المنتجات   الأكثر مبيعاً أحدث المنتجات التخفيضات والعروض منتجات من تصنيفات محددة منتجات مختارة يدوياً منتجات مشابهة لمنتج show_category_tabs عرض تبويبات التبديل بين التصنيفات   categories حدد التصنيفات   selected_products حدد المنتجات يدوياً   related_product اختر المنتج المرجعي لجلب المشابهة له   products_limit الحد الأقصى لعدد المنتجات   4 منتجات (افتراضي) 6 منتجات 8 منتجات 12 منتجاً 16 منتجاً pc_hdr_text  العناوين وزر عرض الكل  view_all_url رابط زر عرض الكل   eyebrow العنوان التمهيدي (اختياري)   title العنوان الرئيسي   subtitle الوصف المختصر (اختياري)   view_all_label نص زر عرض الكل  ",
+    "image": "/chic/chic-product-cards.webp",
+    "prompts": []
+  },
+  {
+    "slug": "chic-scroll-reveal",
+    "path": "home.chic-scroll-reveal",
+    "ar": "فيديو التمرير - CHIC",
+    "en": "Scroll Video - CHIC",
+    "category": 0,
+    "count": 27,
+    "flags": [
+      "فيديو",
+      "تمرير تفاعلي"
+    ],
+    "intro": "تتّسع نافذة الفيديو مع التمرير أو السحب حتى تملأ المشهد، ويمكن استخدام صورة ثابتة.",
+    "advice": "استخدمه لحركة القماش أو لرشّة عطر. أضف غلافًا ولا تثبّت مشهدًا طويلًا قبل الوصول لأهم المنتجات.",
+    "search": "sr_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل حركات GSAP والانسيابية   section_spacing المسافات الرأسية للقسم   بدون مسافة مضغوط (Compact) متوازن (افتراضي) واسع (Spacious) spacing_trim إزالة مسافة طرف القسم   الإبقاء على المسافتين إزالة المسافة العلوية إزالة المسافة السفلية show_divider خط الفاصل الحدودي   بدون فاصل فاصل علوي فاصل سفلي علوي وسفلي media_mode نوع الوسائط المتوسعة   فيديو (MP4/WebM) صورة تحريرية كاملة شاشة نصية عملاقة (Editorial Statement) scroll_mode وضع التفاعل والتمرير  اختر بين التوسّع مع تمرير الصفحة أو منصة ثابتة تفاعلية بالضغط والسحب دون حجز التمرير تثبيت وتوسّع مع تمرير الصفحة (Pinned Scroll) منصة ثابتة تفاعلية بالضغط والسحب (بدون حجز التمرير) scroll_distance مسافة التثبيت أثناء التمرير   سريع — 1.5× متوازن — 2.1× (افتراضي) سينمائي — 2.8× sr_hdr_design  التصميم وألوان الهوية  surface_tone نغمة خلفية المكون   خلفية المتجر الأساسية (فاتح) خلفية ثانوية هادئة (رمادي ناعم) خلفية معكوسة داكنة use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم المخصص   section_card_bg لون خلفية البطاقات / الصناديق الثانوية   section_text_color لون النصوص الأساسية   section_muted_text_color لون النصوص الثانوية والوصف   section_btn_bg لون خلفية الزر الرئيسي   section_btn_label لون نص الزر الرئيسي   sr_hdr_content  المحتوى النصي والأزرار  cta_url رابط الزر   headline_line1 السطر الأول (بجانب الكبسولة)   headline_line2 السطر الثاني الافتتاحي   overlay_title_1 العنوان المكشوف — السطر 1   overlay_title_2 العنوان المكشوف — السطر 2   cta_label نص زر الإجراء   sr_hdr_media  الوسائط أو النص المتوسع  poster_image صورة العرض / البوستر الاحتياطي   video_url رابط ملف الفيديو المباشر (MP4 / WebM)  يفضّل ملف قصير مضغوط بدقة 1080p ويعمل تلقائياً بصمت. text_panel_eyebrow شارة الشاشة النصية   text_panel_title عنوان الشاشة النصية المكشوفة   text_panel_body نص الشاشة المكشوفة  ",
+    "image": "/chic/chic-scroll-reveal.webp",
+    "prompts": [
+      "poster_image"
+    ]
+  },
+  {
+    "slug": "chic-drop-3d-carousel",
+    "path": "home.chic-drop-3d-carousel",
+    "ar": "الحلقة الدائرية 3D - CHIC",
+    "en": "3D Ring Carousel - CHIC",
+    "category": 2,
+    "count": 28,
+    "flags": [
+      "3D",
+      "فيديو"
+    ],
+    "intro": "تدور بطاقات الصور أو الفيديو في حلقة بمنظور ثلاثي الأبعاد. يتوقف تحديث الحركة خارج الشاشة.",
+    "advice": "ضع أبرز الإصدارات في الحلقة قبل الشبكة. أوقف الدوران التلقائي إذا كان العميل يحتاج لقراءة تفاصيل طويلة.",
+    "search": "d3d_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل حركة الستائر مع التمرير (ScrollTrigger)   auto_rotate تحريك تلقائي مستمر   section_spacing المسافات الرأسية للقسم   بدون مسافة مضغوط (Compact) متوازن (Balanced) واسع (Spacious) spacing_trim إزالة مسافة طرف القسم   الإبقاء على المسافتين إزالة المسافة العلوية إزالة المسافة السفلية show_divider خط الفاصل الحدودي   بدون فاصل فاصل علوي فاصل سفلي علوي وسفلي d3d_hdr_design  التصميم وألوان الهوية  surface_tone نمط خلفية القسم   فاتح نقي (Default) رمادي تحريري (Subtle) داكن عكسي (Inverse) use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم   section_text_color لون العناوين الرئيسي   section_muted_text_color لون النصوص الثانوية   section_btn_bg لون خلفية الزر   section_btn_label لون نص الزر   d3d_hdr_content  المحتوى النصي والزر  eyebrow العنوان الفرعي العلوي   title العنوان الرئيسي   subtitle الوصف المختصر   cta_label نص الزر السفلي   cta_url رابط الزر السفلي   d3d_hdr_source  مصدر بطاقات الحلقة ثلاثية الأبعاد  items_source مصدر البطاقات   إطلالات وصور مخصصة منتجات مختارة يدوياً منتجات من تصنيف محدد أحدث المنتجات selected_products اختر المنتجات   category_id اختر التصنيف   products_limit عدد البطاقات   6 بطاقات 8 بطاقات (مطابق لتصميم فيجما) 10 بطاقات 12 بطاقة slides بطاقات الإطلالات (صور مخصصة)   slides.media_type نوع الوسيط (صورة / فيديو)   صورة رابط فيديو (MP4) slides.image صورة الإطلالة   slides.video_url رابط الفيديو (MP4)  رابط مباشر لملف فيديو MP4 يعمل تلقائياً بصمت slides.title اسم الإطلالة (اختياري)   slides.url رابط البطاقة (اختياري)  ",
+    "image": "/chic/chic-drop-3d-carousel.webp",
+    "prompts": [
+      "slides.image"
+    ]
+  },
+  {
+    "slug": "chic-look-carousel",
+    "path": "home.chic-look-carousel",
+    "ar": "كاروسيل الإطلالات - CHIC",
+    "en": "Look Carousel - CHIC",
+    "category": 1,
+    "count": 31,
+    "flags": [],
+    "intro": "تتبدّل صورة العارض في المنتصف بتلاشٍ ناعم عند اختيار القطعة من الجانبين.",
+    "advice": "اعرض ألوان القطعة أو تنسيقاتها مع ثبات وضعية العارض. تجنّب اختلاف القصّ بين الإطلالات.",
+    "search": "look_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل انتقالات GSAP الانسيابية (1300ms)   show_progress_bar إظهار شريط التقدم السفلي (2px)   section_spacing المسافات الرأسية للقسم   بدون مسافة مضغوط (Compact) متوازن (Balanced) واسع (Spacious) spacing_trim إزالة مسافة طرف القسم   الإبقاء على المسافتين إزالة المسافة العلوية إزالة المسافة السفلية show_divider خط الفاصل الحدودي   بدون فاصل فاصل علوي فاصل سفلي علوي وسفلي visual_mode نمط عرض الإطلالات   موديل ثابت + تبديل القطع فوقه صورة إطلالة كاملة لكل شريحة look_hdr_design  التصميم وألوان الهوية  surface_tone نمط خلفية القسم   فاتح افتراضي (Default) رمادي ناعم (Subtle) داكن عكسي (Inverse) use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم   section_card_bg لون خلفية البطاقات والأزرار   section_text_color لون العناوين والنصوص الأساسية   section_muted_text_color لون النصوص الثانوية والوصف   section_btn_bg لون خلفية الزر الرئيسي   section_btn_label لون نص الزر الرئيسي   look_hdr_content  عنوان القسم والتفاصيل التحريرية  header_cta_url رابط زر الهيدر العلوي   section_title عنوان القسم الرئيسي   section_subtitle العنوان الفرعي   header_cta_label نص زر الهيدر العلوي   default_item_cta النص الافتراضي لزر الشريحة   brand_signature التوقيع النصي في أسفل الكاروسيل   look_hdr_media  صورة الموديل الثابتة  look_hdr_items  إطلالات الكاروسيل  looks شرائح الإطلالات   looks.model_image صورة الموديل مرتدياً هذه القطعة (في المنتصف)   looks.look_image صورة القطعة المستقلة (على الجانبين)   looks.eyebrow الوسم العلوي (Eyebrow)   looks.title اسم الإطلالة / القطعة   looks.description وصف الإطلالة   looks.product ربط المنتج من المتجر (اختياري)  يُحدّث السعر ورابط المنتج تلقائياً من بيانات المتجر. looks.fallback_price السعر الاحتياطي (عند عدم الربط)   looks.cta_label نص زر الشريحة (اتركه فارغاً للافتراضي)   looks.cta_url رابط بديل للشريحة  ",
+    "image": "/chic/chic-look-carousel.webp",
+    "prompts": [
+      "looks.model_image",
+      "looks.look_image"
+    ]
+  },
+  {
+    "slug": "chic-streetwear-editorial",
+    "path": "home.chic-streetwear-editorial",
+    "ar": "شريط العروض - CHIC",
+    "en": "Offer Marquee - CHIC",
+    "category": 4,
+    "count": 28,
+    "flags": [],
+    "intro": "تمر سطور العروض خلف صورة مفرّغة مع فواصل وأيقونات تختارها.",
+    "advice": "استخدمه بين مجموعتين للتذكير بعرض قصير. ضع الشروط الطويلة في صفحة العرض حتى تبقى مقروءة.",
+    "search": "sw_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل حركات GSAP والانسيابية   section_spacing المسافات الرأسية للقسم   بدون مسافة مضغوط (Compact) متوازن (Balanced) واسع (Spacious) spacing_trim إزالة مسافة طرف القسم   الإبقاء على المسافتين إزالة المسافة العلوية إزالة المسافة السفلية show_divider خط الفاصل الحدودي   بدون فاصل فاصل علوي فاصل سفلي علوي وسفلي marquee_speed سرعة تحرك الشريط النصي   بطيء هادئ (38s) متوازن انسيابي (26s) حيوي سريع (16s) sw_hdr_design  التصميم وألوان الهوية  surface_tone نغمة خلفية المكون   خلفية المتجر الأساسية (فاتح) خلفية ثانوية هادئة (رمادي ناعم) خلفية معكوسة داكنة use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم المخصص   section_card_bg لون خلفية البطاقات / الصناديق الثانوية   section_text_color لون النصوص الأساسية   section_muted_text_color لون النصوص الثانوية والوصف   section_btn_bg لون خلفية الزر الرئيسي   section_btn_label لون نص الزر الرئيسي   sw_hdr_content  المحتوى العام وزر الإجراء  cta_url رابط الزر   repeat_separator الفاصل بين كل دورة في الشريط   cta_label نص زر الإجراء السفلي   sw_hdr_media  الصورة الجانبية المدمجة مع الخلفية  editorial_image صورة الإيديتوريال (فوق النص المتحرك)   sw_hdr_segs  عناصر الشريط المتحرك (نص / رابط / عداد سلة / أيقونة)  segments مقاطع الشريط الإعلاني  تتحرك العناصر بالتسلسل داخل الأسطر الثلاثة بنفس تنسيق الخط والحجم (بما فيها العداد التنازلي الرسمي من سلة). segments.segment_type نوع العنصر في الشريط   نص عريض رابط تفاعلي داخل النص عداد تنازلي رسمي من سلة (Countdown) أيقونة أو رمز مميز segments.text النص   segments.link_label نص الرابط   segments.link_url وجهة الرابط   segments.countdown_date تاريخ انتهاء العداد التنازلي (YYYY-MM-DD HH:mm:ss)   segments.countdown_labeled إظهار مسميات الوحدات (يوم/ساعة)   segments.icon_source مصدر الأيقونة   أيقونة من منتقي سلة صورة / أيقونة مخصصة segments.icon_salla اختر أيقونة من سلة   segments.icon_image صورة الأيقونة المخصصة  ",
+    "image": "/chic/chic-streetwear-editorial.webp",
+    "prompts": [
+      "editorial_image",
+      "segments.icon_image"
+    ]
+  },
+  {
+    "slug": "chic-shop-the-look",
+    "path": "home.chic-shop-the-look",
+    "ar": "تسوّق الإطلالة - CHIC",
+    "en": "Shop the Look - CHIC",
+    "category": 1,
+    "count": 31,
+    "flags": [
+      "فيديو"
+    ],
+    "intro": "يسحب المتسوق الإطلالات ويراجع القطع المرتبطة بها وأسعارها وإجماليها مع العرض السريع.",
+    "advice": "اجمع الحقيبة والحذاء مع الزي بعد قسم الجديد. لا تعرض الإجمالي إذا لم تربط جميع القطع الصحيحة.",
+    "search": "stl_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل حركات GSAP والانسيابية   section_spacing المسافات الرأسية للقسم   بدون مسافة مضغوط (Compact) متوازن (افتراضي) واسع (Spacious) spacing_trim إزالة مسافة طرف القسم   الإبقاء على المسافتين إزالة المسافة العلوية إزالة المسافة السفلية show_divider خط الفاصل الحدودي   بدون فاصل فاصل علوي فاصل سفلي علوي وسفلي stl_hdr_design  التصميم وألوان الهوية  show_piece_price إظهار سعر كل قطعة في القائمة الجانبية   show_look_total إظهار إجمالي سعر الإطلالة   auto_play التنقل التلقائي بين الإطلالات   auto_play_speed سرعة التبديل التلقائي   سريع (3.5 ثانية) متوسط (5 ثوانٍ) بطيء (7 ثوانٍ) surface_tone نغمة خلفية المكون   خلفية المتجر الأساسية (فاتح) خلفية ثانوية هادئة (رمادي ناعم) خلفية معكوسة داكنة use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم المخصص   section_card_bg لون خلفية البطاقات / الصناديق الثانوية   section_text_color لون النصوص الأساسية   section_muted_text_color لون النصوص الثانوية والوصف   section_btn_bg لون خلفية الزر الرئيسي   section_btn_label لون نص الزر الرئيسي   stl_hdr_text  المحتوى النصي والأزرار  view_all_url رابط زر عرض الكل   eyebrow عنوان فرعي صغير (اختياري)   title العنوان الرئيسي للقسم   subtitle النص التعريفي المختصر أسفل العنوان   view_all_label نص زر عرض الكل   pieces_panel_prefix بادئة عنوان لوحة القطع   total_label تسمية إجمالي الإطلالة   add_all_label نص زر إضافة الإطلالة كاملة   stl_hdr_looks  الإطلالات والمنتجات المرتبطة  looks قائمة الإطلالات  أضف كل إطلالة مع صورتها الكاملة واختر منتجاتها من متجرك ليتم جلب أسعارها وخياراتها تلقائياً. looks.look_name اسم الإطلالة   looks.media_type نوع الوسيط (صورة / فيديو)   صورة رابط فيديو (MP4) looks.look_image صورة الإطلالة الكاملة (PNG/WebP شفافة مفضلة)   looks.video_url رابط الفيديو (MP4)  رابط مباشر لملف فيديو MP4 يعمل تلقائياً بصمت looks.look_products المنتجات المكونة للإطلالة  ",
+    "image": "/chic/chic-shop-the-look.webp",
+    "prompts": [
+      "looks.look_image"
+    ]
+  },
+  {
+    "slug": "chic-sticky-showcase",
+    "path": "home.chic-sticky-showcase",
+    "ar": "منتجات بصورة ثابتة - CHIC",
+    "en": "Sticky Products - CHIC",
+    "category": 1,
+    "count": 35,
+    "flags": [
+      "فيديو",
+      "تمرير تفاعلي"
+    ],
+    "intro": "يثبت مشهد الحملة بجوار قائمة المنتجات أثناء التمرير ويتغيّر موضع الوسائط على الجوال حسب اختيارك.",
+    "advice": "ضعه قبل نهاية الصفحة لربط الصورة بقطعها. اختر موضع المنتجات أولًا على الجوال عند طول القائمة.",
+    "search": "stk_hdr_ctrl  إعدادات التخطيط والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل حركات GSAP والتمرير التفاعلي   swap_columns عكس موضع الصورة والمنتجات على الديسكتوب   section_spacing المسافات الرأسية للقسم   بدون مسافة مضغوط (Compact) متوازن (Balanced) واسع (Spacious) spacing_trim إزالة مسافة طرف القسم   الإبقاء على المسافتين إزالة المسافة العلوية إزالة المسافة السفلية show_divider خط الفاصل الحدودي   بدون فاصل فاصل علوي فاصل سفلي علوي وسفلي media_width نسبة عرض عمود الوسائط / الميزة على الديسكتوب   نصف المساحة (50% / 50%) عريض متوازن (40% / 60%) ثلث الشاشة (30% / 70%) ربع الشاشة (25% / 75%) media_type نوع محتوى العمود الجانبي   صورة إيديتوريال كاملة فيديو تفاعلي (Auto-Play) محتوى نصي تحريري مع زر products_layout طريقة عرض المنتجات   شبكة منتجات مع تثبيت الصورة (Sticky Grid) سلايدر أفقي واحد بأسهم (Single Slider) سلايدرين تحت بعض — رايح وجاي (Dual Opposing) grid_columns عدد أعمدة شبكة المنتجات   عمودان (2 أعمدة — الافتراضي) ثلاثة أعمدة (3 أعمدة للشاشات الواسعة) slider_speed سرعة السلايدرين المتعاكسين   بطيء هادئ متوازن انسيابي حيوي سريع mobile_media_position ترتيب الصورة على الجوال (Mobile Layout)   أعلى المنتجات (Top) أسفل المنتجات (Bottom) stk_hdr_design  التصميم وألوان الهوية  surface_tone نمط خلفية القسم   فاتح نقي (Default) رمادي تحريري (Subtle) داكن عكسي (Inverse) use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم   section_text_color لون العناوين الرئيسي   section_muted_text_color لون النصوص الثانوية   section_btn_bg لون خلفية الزر   section_btn_label لون نص الزر   stk_hdr_media  العمود الجانبي (الصورة / الفيديو / النص)  show_media_overlay إظهار نص وزر فوق الصورة أو الفيديو   media_cta_url رابط زر العمود الجانبي   media_image الصورة الرئيسية (أو صورة غلاف الفيديو)   media_video_url رابط الفيديو المباشر (MP4 / WebM)   media_eyebrow وسم علوي لمحتوى العمود الجانبي   media_title عنوان العمود الجانبي   media_description وصف العمود الجانبي   media_cta_label نص زر العمود الجانبي   stk_hdr_products  مصدر المنتجات والعناوين  cta_url رابط عرض الكل   products_source مصدر جلب المنتجات من سلة   منتجات مختارة يدوياً أحدث المنتجات منتجات عليها تخفيضات منتجات من تصنيف محدد selected_products اختر المنتجات   category_id اختر التصنيف   products_limit عدد المنتجات المعروضة   4 منتجات 6 منتجات 8 منتجات 12 منتجاً section_title عنوان قسم المنتجات   section_subtitle وصف قصير (مثال: قياس العارض)   cta_label نص رابط عرض الكل  ",
+    "image": "/chic/chic-sticky-showcase.webp",
+    "prompts": [
+      "media_image"
+    ]
+  },
+  {
+    "slug": "chic-slat-shutter",
+    "path": "home.chic-slat-shutter",
+    "ar": "ستائر الصور - CHIC",
+    "en": "Shutter Hero - CHIC",
+    "category": 0,
+    "count": 22,
+    "flags": [
+      "تمرير تفاعلي"
+    ],
+    "intro": "تُكشف الشرائح مثل ستائر تنفتح من المركز بالتمرير أو السحب والأسهم.",
+    "advice": "اختر صورًا متقاربة الإضاءة مع نسخة جوال لكل حملة. تجنّب وضعه بعد افتتاحية مثبتة أخرى.",
+    "search": "sh_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل حركة الستائر مع التمرير (ScrollTrigger)   section_spacing المسافات الرأسية للقسم   بدون مسافة مضغوط (Compact) متوازن (Balanced) واسع (Spacious) spacing_trim    الإبقاء على المسافتين إزالة المسافة العلوية إزالة المسافة السفلية show_divider خط الفاصل الحدودي   بدون فاصل فاصل علوي فاصل سفلي علوي وسفلي slats_count عدد الشرائح الرأسية (Slats)   6 شرائح عريضة 8 شرائح (متوازن) 10 شرائح رفيعة 12 شريحة دقيقة scroll_mode وضع التفاعل والتمرير  اختر بين تحريك الستائر مع تمرير الصفحة أو منصة ثابتة بالسحب والأزرار دون حجز التمرير تثبيت وتحريك الستائر مع تمرير الصفحة (Pinned Scroll) منصة ثابتة تفاعلية بالسحب والأزرار (بدون حجز التمرير) scroll_length طول مسافة التمرير   سريع (200vh) متوسط (300vh — الافتراضي) ممتد (400vh) sh_hdr_design  التصميم وألوان الهوية  surface_tone نمط خلفية القسم   فاتح نقي (Default) رمادي تحريري (Subtle) داكن عكسي (Inverse) use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم   section_text_color لون العناوين الرئيسي   section_muted_text_color لون النصوص الثانوية   section_btn_bg لون خلفية الزر   section_btn_label لون نص الزر   static-slat-slides  شرائح الستائر التفاعلية بالتمرير  slides شرائح العرض   slides.image صورة الشريحة   slides.mobile_image صورة مخصصة للجوال (اختياري)   slides.kicker العنوان الفرعي   slides.line_1 السطر الأول للعنوان   slides.line_2 السطر الثاني للعنوان   slides.caption الوصف الجانبي  ",
+    "image": "/chic/chic-slat-shutter.webp",
+    "prompts": [
+      "slides.image",
+      "slides.mobile_image"
+    ]
+  },
+  {
+    "slug": "chic-collection-surfer",
+    "path": "home.chic-collection-surfer",
+    "ar": "تصفح المنتجات 3D - CHIC",
+    "en": "3D Product Surf - CHIC",
+    "category": 2,
+    "count": 22,
+    "flags": [
+      "3D",
+      "تمرير تفاعلي"
+    ],
+    "intro": "تتقدم بطاقات المنتجات في صف عميق، وتخرج منه البطاقة المختارة لعرض تفاصيلها.",
+    "advice": "خصّصه لإصدار محدود من العطور أو النظارات. استخدم العرض العادي إذا كان الهدف مقارنة عدة منتجات معًا.",
+    "search": "cs_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل حركة التصفح ثلاثي الأبعاد والانتقالات   scroll_mode وضع التفاعل والتمرير  اختر بين تصفح المنتجات مع تمرير الصفحة أو منصة ثابتة بالسحب باليد/الماوس والأزرار دون حجز التمرير تثبيت وتصفح المنتجات مع تمرير الصفحة (Pinned Scroll) منصة ثابتة تفاعلية بالسحب والأزرار (بدون حجز التمرير) section_spacing المسافات الرأسية للقسم   بدون مسافة مضغوط (Compact) متوازن (Balanced) واسع (Spacious) spacing_trim إزالة مسافة طرف القسم   الإبقاء على المسافتين إزالة المسافة العلوية إزالة المسافة السفلية show_divider خط الفاصل الحدودي   بدون فاصل فاصل علوي فاصل سفلي علوي وسفلي interaction_mode تأثير التفاعل عند تمرير المؤشر   مغناطيسي (تكبير وتقريب) ارتفاع للأعلى (Uplift) بسيط بدون تتبع مؤشر cs_hdr_design  التصميم وألوان الهوية  surface_tone نمط خلفية القسم   فاتح نقي (Default) رمادي تحريري (Subtle) داكن عكسي (Inverse) use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم   section_text_color لون العناوين الرئيسي   section_muted_text_color لون النصوص الثانوية   section_btn_bg لون خلفية الزر   section_btn_label لون نص الزر   cs_hdr_products  مصدر المنتجات المعروضة  products_source مصدر المنتجات   أحدث المنتجات منتجات مختارة يدوياً من تصنيف محدد المنتجات المخفّضة selected_products اختر المنتجات   category_id اختر التصنيف   products_limit عدد البطاقات المعروضة   6 منتجات 8 منتجات 10 منتجات (موصى به) 12 منتجاً 16 منتجاً cs_hdr_content  المحتوى النصي  eyebrow العنوان الفرعي العلوي   title العنوان الرئيسي   scroll_hint نص تلميح التصفح   cta_label نص زر عرض المنتج (خلف البطاقة)  ",
+    "image": "/chic/chic-collection-surfer.webp",
+    "prompts": []
+  },
+  {
+    "slug": "chic-categories-reveal",
+    "path": "home.chic-categories-reveal",
+    "ar": "شبكة التصنيفات - CHIC",
+    "en": "Categories Grid - CHIC",
+    "category": 1,
+    "count": 30,
+    "flags": [
+      "فيديو"
+    ],
+    "intro": "شبكة تصنيفات بصور أو فيديو مع تحكم منفصل في الأعمدة للجوال واللوحي والكمبيوتر.",
+    "advice": "ضعها مباشرة بعد الافتتاحية. ابدأ بعمودين للجوال وقلّل العدد إذا كانت أسماء التصنيفات طويلة.",
+    "search": "cr_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل حركات GSAP والانسيابية   edge_to_edge ملتصقة من الحافة للحافة بدون هوامش جانبية   enable_text_generation تفعيل حركة توليد العناوين بالكلمات (SplitText)   section_spacing المسافات الرأسية للقسم   بدون مسافة مضغوط (Compact) متوازن (افتراضي) واسع (Spacious) spacing_trim إزالة مسافة طرف القسم   الإبقاء على المسافتين إزالة المسافة العلوية إزالة المسافة السفلية show_divider خط الفاصل الحدودي   بدون فاصل فاصل علوي فاصل سفلي علوي وسفلي display_mode شكل العرض (سلايدر أو شبكة)   سلايدر (افتراضي) شبكة (Grid) columns_mobile عدد الأعمدة في الجوال   عمود واحد (1) عمودان (2) 3 أعمدة columns_tablet عدد الأعمدة في التابلت   عمودان (2) 3 أعمدة 4 أعمدة columns_desktop عدد الأعمدة في الديسكتوب   عمودان (2) 3 أعمدة (افتراضي) 4 أعمدة 5 أعمدة 6 أعمدة aspect_ratio نسبة أبعاد البطاقة   تحريرية 309:332 (افتراضي) عمودية 4:5 مربعة 1:1 cr_hdr_design  التصميم وألوان الهوية  surface_tone نغمة خلفية المكون   خلفية المتجر الأساسية (فاتح) خلفية ثانوية هادئة (رمادي ناعم) خلفية معكوسة داكنة use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم المخصص   section_card_bg لون خلفية البطاقات / الصناديق الثانوية   section_text_color لون النصوص الأساسية   section_muted_text_color لون النصوص الثانوية والوصف   section_btn_bg لون خلفية الزر الرئيسي   section_btn_label لون نص الزر الرئيسي   cr_hdr_content  عنوان القسم (اختياري)  eyebrow عنوان فرعي علوي   title العنوان الرئيسي للقسم   cr_hdr_items  بطاقات التصنيفات  categories التصنيفات   categories.media_type نوع الوسيط (صورة / فيديو)   صورة رابط فيديو (MP4) categories.image صورة التصنيف   categories.video_url رابط الفيديو (MP4)  رابط مباشر لملف فيديو MP4 يعمل تلقائياً بصمت categories.top_badge وسم علوي (اختياري)   categories.title عنوان التصنيف (يتولد بحركة انسيابية)   categories.subtitle وصف مختصر أسفل العنوان   categories.url رابط التصنيف / الوجهة  ",
+    "image": "/chic/chic-categories-reveal.webp",
+    "prompts": [
+      "categories.image"
+    ]
+  },
+  {
+    "slug": "chic-shoe-wheel",
+    "path": "home.chic-shoe-wheel",
+    "ar": "عجلة الأحذية - CHIC",
+    "en": "Shoe Wheel - CHIC",
+    "category": 2,
+    "count": 26,
+    "flags": [],
+    "intro": "يدوّر العميل الأحذية بالسحب أو عجلة الفأرة، مع إمكانية عرض المقاسات وفتح العرض السريع.",
+    "advice": "اعرض موديلات من زاوية واحدة فوق شبكة الأحذية. لا تعرض مقاسات إرشادية لا تطابق خيارات المنتج الفعلية.",
+    "search": "wheel_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل حركات GSAP والدوران المداري   section_spacing المسافات الرأسية للقسم   بدون مسافة مضغوط (Compact) متوازن (Balanced) واسع (Spacious) spacing_trim إزالة مسافة طرف القسم   الإبقاء على المسافتين إزالة المسافة العلوية إزالة المسافة السفلية show_divider خط الفاصل الحدودي   بدون فاصل فاصل علوي فاصل سفلي علوي وسفلي image_aspect نسبة أبعاد الصور (Aspect Ratio)  اختر نسبة العرض إلى الارتفاع المناسبة لصور المنتجات (تُعرض بـ object-contain) أفقي كلاسيكي (1.4:1) مربع (1:1) أفقي (4:3) عمودي (3:4) متوازن (5:4) عريض (16:10) show_size_grid إظهار شبكة اختيار المقاس السريعة   show_wheel_dial إظهار عجلة التدوير التفاعلية السفلية   wheel_hdr_design  التصميم وألوان الهوية  surface_tone نمط خلفية القسم   فاتح افتراضي (Default) رمادي ناعم (Subtle) داكن عكسي (Inverse) use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم   section_card_bg لون خلفية البطاقات والأزرار   section_text_color لون العناوين والنصوص الأساسية   section_muted_text_color لون النصوص الثانوية والوصف   section_btn_bg لون خلفية الزر الرئيسي   section_btn_label لون نص الزر الرئيسي   wheel_hdr_content  المحتوى والمقاسات  sizes_label عنوان شبكة المقاسات   size_options قائمة المقاسات (مفصولة بفاصلة)  أدخل المقاسات مفصولة بفاصلة إنجليزية، بحد أقصى 12 مقاساً. cta_label نص زر عرض المنتج   drag_hint نص تلميح سحب العجلة   wheel_hdr_shoes  الأحذية المعروضة في العجلة  shoes مجموعة الأحذية المدارية   shoes.shoe_image صورة الحذاء (مفرغة يفضل)   shoes.product ربط منتج من المتجر (اختياري)  عند الربط يتم جلب الاسم والسعر ورابط الشراء المباشر من سلة تلقائياً. shoes.title عنوان الحذاء (يُستخدم أو يتجاوز اسم المنتج)   shoes.fallback_price السعر الاحتياطي (عند عدم الربط بمنتج)   shoes.cta_url رابط بديل للحذاء  ",
+    "image": "/chic/chic-shoe-wheel.webp",
+    "prompts": [
+      "shoes.shoe_image"
+    ]
+  },
+  {
+    "slug": "chic-vertical-showcase",
+    "path": "home.chic-vertical-showcase",
+    "ar": "شرائح التمرير الرأسي - CHIC",
+    "en": "Vertical Parallax - CHIC",
+    "category": 2,
+    "count": 30,
+    "flags": [
+      "فيديو",
+      "تمرير تفاعلي"
+    ],
+    "intro": "تتوالى مشاهد رأسية بخلفيات وصورة رئيسية وتفصيل جانبي ومؤشر للشرائح.",
+    "advice": "رتّب القصة من المجموعة إلى تفاصيل الخامة، ثم رابط الشراء. استخدم شريحة بسيطة بدل تسلسل طويل للعرض الواحد.",
+    "search": "vs_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل حركات GSAP والانسيابية   scroll_mode وضع التفاعل والتمرير  اختر بين تثبيت القسم وتبديل الشرائح مع التمرير أو منصة ثابتة بالسحب والأزرار دون حجز التمرير تثبيت وتبديل الشرائح مع تمرير الصفحة (Pinned Scroll) منصة ثابتة تفاعلية بالسحب والأزرار (بدون حجز التمرير) show_index_rail إظهار شريط الأرقام الجانبي (01 - 02 - 03)   section_spacing المسافات الرأسية للقسم   بدون مسافة مضغوط (Compact) متوازن (افتراضي) واسع (Spacious) spacing_trim إزالة مسافة طرف القسم   الإبقاء على المسافتين إزالة المسافة العلوية إزالة المسافة السفلية show_divider خط الفاصل الحدودي   بدون فاصل فاصل علوي فاصل سفلي علوي وسفلي image_fit احتواء صور الموديل   احتواء كامل بدون قص (Contain) تعبئة كاملة (Cover) vs_hdr_design  التصميم وألوان الهوية  surface_tone نغمة خلفية المكون   خلفية المتجر الأساسية (فاتح) خلفية ثانوية هادئة (رمادي ناعم) خلفية معكوسة داكنة use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم المخصص   section_card_bg لون خلفية البطاقات / الصناديق الثانوية   section_text_color لون النصوص الأساسية   section_muted_text_color لون النصوص الثانوية والوصف   section_btn_bg لون خلفية الزر الرئيسي   section_btn_label لون نص الزر الرئيسي   vs_hdr_slides  شرائح العرض الرأسي (1 إلى 6 شرائح)  slides الشرائح   slides.slide_tone نغمة الشريحة   رمادي هادئ (افتراضي) فاتح نقي داكن معكوس slides.show_scrim إضافة تدرج تعتيم لقراءة النصوص   slides.bg_image صورة خلفية كاملة للشريحة (اختياري)   slides.bg_mobile_image صورة مخصصة للجوال (اختياري)   slides.media_type نوع الوسيط (صورة / فيديو)   صورة رابط فيديو (MP4) slides.main_image الصورة الرئيسية للشريحة   slides.video_url رابط الفيديو (MP4)  رابط مباشر لملف فيديو MP4 يعمل تلقائياً بصمت slides.secondary_image صورة تفصيلية متداخلة (اختياري)   slides.eyebrow تصنيف / عنوان فرعي   slides.title عنوان الشريحة   slides.description وصف الشريحة   slides.cta_label نص الزر   slides.cta_url رابط الزر  ",
+    "image": "/chic/chic-vertical-showcase.webp",
+    "prompts": [
+      "slides.bg_image",
+      "slides.bg_mobile_image",
+      "slides.main_image",
+      "slides.secondary_image"
+    ]
+  },
+  {
+    "slug": "chic-image-sequence",
+    "path": "home.chic-image-sequence",
+    "ar": "تسلسل الصور - CHIC",
+    "en": "Image Sequence - CHIC",
+    "category": 3,
+    "count": 25,
+    "flags": [
+      "فيديو",
+      "تمرير تفاعلي"
+    ],
+    "intro": "تحيط صور أو مقاطع صغيرة بالمشهد الرئيسي ويتغير الإيقاع حسب مشغّل الحركة.",
+    "advice": "اجعل العبوة أو الزي في الوسط وضع التفاصيل حوله. لا تكرر الصورة نفسها إذا لم تضف اللقطات معلومات جديدة.",
+    "search": "isq_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل الحركة والانتقالات الانسيابية   show_crop_fallback توليد 4 لقطات مقصوصة تلقائياً من الصورة الرئيسية   motion_trigger نمط تشغيل حركة التمدد والانتشار   تلقائي مستمر (Strip ← Spread ← Hold) مرتبط بالتمرير (Scroll) cycle_speed سرعة دورة الحركة   هادئة متوازنة (افتراضي) سريعة stage_height ارتفاع شاشة العرض   مضغوط (680px) متوازن (820px · تصميم فيجما) ممتد (900px) section_spacing المسافات الرأسية للقسم   بدون مسافة مضغوط (Compact) متوازن (Balanced) واسع (Spacious) show_divider خط الفاصل الحدودي   بدون فاصل فاصل علوي فاصل سفلي علوي وسفلي isq_hdr_design  التصميم وألوان الهوية  surface_tone نمط خلفية القسم   داكن عكسي (Inverse — تصميم فيجما) فاتح نقي (Default) رمادي تحريري (Subtle) use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم   section_text_color لون النصوص الرئيسي   section_btn_bg لون خلفية الزر   isq_hdr_content  المحتوى النصي  title العنوان الكبير أعلى القسم   subtitle وصف فرعي اختياري   cta_label نص زر الإجراء   cta_url رابط زر الإجراء   isq_hdr_media  الوسائط الرئيسية  media_type نوع الوسيط الرئيسي في المنتصف   صورة رابط فيديو (MP4) main_image الصورة الرئيسية في المنتصف   video_url رابط الفيديو الرئيسي (MP4)  رابط مباشر لملف فيديو MP4 يعمل تلقائياً بصمت isq_hdr_sat  البطاقات الأربع المتحركة حول الصورة (اختياري)  satellites صور أو فيديوهات البطاقات الأربع الفرعية   satellites.media_type نوع الوسيط   صورة رابط فيديو (MP4) satellites.image صورة البطاقة الفرعية   satellites.video_url رابط فيديو البطاقة (MP4)   satellites.alt النص البديل للصورة  ",
+    "image": "/chic/chic-image-sequence.webp",
+    "prompts": [
+      "main_image",
+      "satellites.image"
+    ]
+  },
+  {
+    "slug": "chic-editorial-banner",
+    "path": "home.chic-editorial-banner",
+    "ar": "البانر الثنائي - CHIC",
+    "en": "Split Banner - CHIC",
+    "category": 4,
+    "count": 26,
+    "flags": [
+      "فيديو"
+    ],
+    "intro": "يعرض حملتين جنبًا إلى جنب بصور كاملة أو طبقات مفرّغة مستقلة.",
+    "advice": "افصل مجموعتين مثل الأحذية والحقائب. اجعل لكل لوحة وجهة مختلفة، واستخدم بانرًا واحدًا إن اتحدت الوجهة.",
+    "search": "eb_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل حركات GSAP والانسيابية   invert_top_image عكس الصورة العلوية رأسياً (مطابق لتصميم BANNER)   section_spacing المسافات الرأسية للقسم   بدون مسافة مضغوط (Compact) متوازن (Balanced) واسع (Spacious) spacing_trim إزالة مسافة طرف القسم   الإبقاء على المسافتين إزالة المسافة العلوية إزالة المسافة السفلية show_divider خط الفاصل الحدودي   بدون فاصل فاصل علوي فاصل سفلي علوي وسفلي image_fit طريقة احتواء صور الموديل   احتواء كامل بدون قص (Contain) تعبئة كاملة (Cover) eb_hdr_design  التصميم وألوان الهوية  surface_tone نغمة خلفية المكون   خلفية المتجر الأساسية (فاتح) خلفية ثانوية هادئة (رمادي ناعم) خلفية معكوسة داكنة use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم المخصص   section_card_bg لون خلفية البطاقات / الصناديق الثانوية   section_text_color لون النصوص الأساسية   section_muted_text_color لون النصوص الثانوية والوصف   section_btn_bg لون خلفية الزر الرئيسي   section_btn_label لون نص الزر الرئيسي   eb_hdr_p1  اللوحة الأولى (NEW)  eb_hdr_p2  اللوحة الثانية (COLLECTION)  static-eb-panels  بطاقات البانر الثنائي  panels البطاقات   panels.word الكلمة المفرغة   panels.url رابط البطاقة   panels.single_full_image عرض صورة واحدة بحجم المستطيل كله   panels.media_type نوع الوسيط (صورة / فيديو)   صورة رابط فيديو (MP4) panels.full_image صورة الخلفية الكاملة   panels.full_mobile_image صورة مخصصة للجوال (اختياري)   panels.video_url رابط الفيديو (MP4)  رابط مباشر لملف فيديو MP4 يعمل تلقائياً بصمت panels.center_image الصورة الوسطى (اختياري)   panels.side_image الصورة الجانبية (اختياري)   panels.top_image الصورة العلوية (اختياري)  ",
+    "image": "/chic/chic-editorial-banner.webp",
+    "prompts": [
+      "panels.full_image",
+      "panels.full_mobile_image",
+      "panels.center_image",
+      "panels.side_image",
+      "panels.top_image"
+    ]
+  },
+  {
+    "slug": "chic-campaign-banner",
+    "path": "home.chic-campaign-banner",
+    "ar": "بانر الحملة - CHIC",
+    "en": "Campaign Banner - CHIC",
+    "category": 4,
+    "count": 23,
+    "flags": [
+      "فيديو"
+    ],
+    "intro": "يجمع رسالة العرض وصورة أو فيديو مع إمكانية تبديل الجانبين وتغيير ارتفاع البانر.",
+    "advice": "ضعه قبل المنتجات المشمولة مع دعوة واحدة واضحة. تجنّب كتابة تفاصيل العرض داخل الصورة حتى لا تُقص.",
+    "search": "cmp_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل حركات GSAP والبارالاكس   swap_sides عكس موضع الصورة والنص   section_spacing المسافات الرأسية للقسم   بدون مسافة مضغوط (Compact) متوازن (Balanced) واسع (Spacious) spacing_trim إزالة مسافة طرف القسم   الإبقاء على المسافتين إزالة المسافة العلوية إزالة المسافة السفلية show_divider خط الفاصل الحدودي   بدون فاصل فاصل علوي فاصل سفلي علوي وسفلي banner_height ارتفاع البانر   مضغوط (520px) متوازن (640px — تصميم فيجما) طويل سينمائي (760px) media_width نسبة عرض الصورة مقابل النص   نصف بنصف (50% / 50%) صورة 45% / نص 55% صورة 55% / نص 45% cmp_hdr_design  التصميم وألوان الهوية  surface_tone نمط خلفية القسم   فاتح نقي (Default) رمادي تحريري (Subtle) داكن عكسي (Inverse) use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم   section_text_color لون العناوين الرئيسي   section_muted_text_color لون النصوص الثانوية   section_btn_bg لون خلفية الزر   section_btn_label لون نص الزر   cmp_hdr_content  المحتوى النصي والوسائط  media_type نوع الوسائط   صورة تحريرية فيديو تلقائي التشغيل video_url رابط الفيديو المباشر (MP4 / WebM)   cta_url رابط الزر الرئيسي   editorial_image صورة البانر الجانبية   eyebrow وسم علوي (اختياري)   title عنوان البانر الرئيسي   description الوصف   cta_label نص الزر الرئيسي  ",
+    "image": "/chic/chic-campaign-banner.webp",
+    "prompts": [
+      "editorial_image"
+    ]
+  },
+  {
+    "slug": "chic-expanding-cards",
+    "path": "home.chic-expanding-cards",
+    "ar": "لوحات الصور - CHIC",
+    "en": "Expanding Panels - CHIC",
+    "category": 2,
+    "count": 32,
+    "flags": [
+      "فيديو"
+    ],
+    "intro": "تتّسع اللوحة النشطة لتكشف محتواها مع إمكانية تحويل البقية إلى تدرجات رمادية.",
+    "advice": "ابدأ بأهم فئة واختبر النقر على الجوال. لا تحصر معلومات الشراء في حالة المرور بالفأرة.",
+    "search": "ec_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل حركات GSAP والانسيابية   inactive_grayscale تدرج رمادي للوحات غير النشطة   show_numbers إظهار ترقيم اللوحات (01 - 08)   show_vertical_title إظهار عنوان رأسي داخل اللوحات المطوية   section_spacing المسافات الرأسية للقسم   بدون مسافة مضغوط (Compact) متوازن (افتراضي) واسع (Spacious) spacing_trim إزالة مسافة طرف القسم   الإبقاء على المسافتين إزالة المسافة العلوية إزالة المسافة السفلية show_divider خط الفاصل الحدودي   بدون فاصل فاصل علوي فاصل سفلي علوي وسفلي interaction_mode طريقة تفاعل اللوحات   التمرير بالماوس والنقر (افتراضي) بالنقر فقط height_preset طول القسم والبطاقات   قصير (مدمج) متوسط (متوازن) طويل (سينمائي) default_active اللوحة النشطة افتراضياً   اللوحة 1 اللوحة 2 اللوحة 3 اللوحة 4 اللوحة 5 اللوحة 6 اللوحة 7 اللوحة 8 ec_hdr_design  التصميم وألوان الهوية  surface_tone نغمة خلفية المكون   خلفية المتجر الأساسية (فاتح) خلفية ثانوية هادئة (رمادي ناعم) خلفية معكوسة داكنة use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم المخصص   section_card_bg لون خلفية البطاقات / الصناديق الثانوية   section_text_color لون النصوص الأساسية   section_muted_text_color لون النصوص الثانوية والوصف   section_btn_bg لون خلفية الزر الرئيسي   section_btn_label لون نص الزر الرئيسي   ec_hdr_content  المحتوى النصي (اختياري)  eyebrow عنوان فرعي علوي (Eyebrow)   title العنوان الرئيسي للقسم   ec_hdr_cards  اللوحات التوسعية (1 إلى 8 لوحات)  cards قائمة اللوحات   cards.media_type نوع الوسيط (صورة / فيديو)   صورة رابط فيديو (MP4) cards.image صورة اللوحة   cards.video_url رابط الفيديو (MP4)  رابط مباشر لملف فيديو MP4 يعمل تلقائياً بصمت cards.badge شارة قصيرة (اختياري)   cards.title عنوان اللوحة   cards.description وصف اللوحة   cards.content_type نوع التفاعل داخل اللوحة المفتوحة   نص تحريري فقط نص + زر إجراء (CTA) نص + بطاقة منتج مصغرة cards.cta_label نص الزر   cards.cta_url رابط الزر   cards.product المنتج المرتبط باللوحة  ",
+    "image": "/chic/chic-expanding-cards.webp",
+    "prompts": [
+      "cards.image"
+    ]
+  },
+  {
+    "slug": "chic-warp-carousel",
+    "path": "home.chic-warp-carousel",
+    "ar": "كاروسيل الوارب - CHIC",
+    "en": "Warp Carousel - CHIC",
+    "category": 2,
+    "count": 35,
+    "flags": [
+      "3D",
+      "فيديو"
+    ],
+    "intro": "يعرض بطاقات متحركة بمنظور منحني، ويمكن سحبها أو تدويرها تلقائيًا.",
+    "advice": "استخدمه لإبراز قطع مختارة مع نقاط تنقّل. لا تجمع الحركة التلقائية مع فيديو طويل يحتاج للتركيز.",
+    "search": "wc_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل الحركة والانتقالات الانسيابية   show_card_overlay إظهار بيانات القطعة على البطاقة الأمامية   show_caption إظهار العنوان والسعر أسفل الكاروسيل   show_dots إظهار نقاط التنقل السفلية   section_spacing المسافات الرأسية للقسم   بدون مسافة مضغوط (Compact) متوازن (Balanced) واسع (Spacious) spacing_trim إزالة مسافة طرف القسم   الإبقاء على المسافتين إزالة المسافة العلوية إزالة المسافة السفلية show_divider خط الفاصل الحدودي   بدون فاصل فاصل علوي فاصل سفلي علوي وسفلي auto_rotate تدوير تلقائي مستمر للكاروسيل   auto_rotate_speed سرعة التدوير التلقائي   هادئة بطيئة (5.6 ثوانٍ) متوسطة متوازنة (4 ثوانٍ) سريعة حيوية (2.7 ثانية) wc_hdr_design  التصميم وألوان الهوية  surface_tone نمط خلفية القسم   فاتح نقي (Default) رمادي تحريري (Subtle) داكن عكسي (Inverse) use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم   section_text_color لون العناوين الرئيسي   section_muted_text_color لون النصوص الثانوية   section_btn_bg لون خلفية الزر   section_btn_label لون نص الزر   wc_hdr_content  المحتوى النصي والأزرار  title عنوان القسم الرئيسي   subtitle الوصف الفرعي   drop_badge وسم الإصدار داخل البطاقة   header_cta_label نص الزر العلوي   header_cta_url رابط الزر العلوي   card_cta_label نص الزر الرئيسي أسفل الكاروسيل   wc_hdr_source  مصدر بطاقات كاروسيل الوارب  items_source مصدر البطاقات   إطلالات وبطاقات مخصصة منتجات مختارة يدوياً منتجات من تصنيف محدد أحدث المنتجات منتجات العروض والتخفيضات selected_products اختر المنتجات   category_id اختر التصنيف   products_limit عدد البطاقات   4 بطاقات 6 بطاقات (مطابق لتصميم فيجما) 8 بطاقات 10 بطاقات slides بطاقات الكاروسيل المخصصة   slides.media_type نوع الوسيط (صورة / فيديو)   صورة رابط فيديو (MP4) slides.image صورة البطاقة   slides.video_url رابط الفيديو (MP4)  رابط مباشر لملف فيديو MP4 يعمل تلقائياً بصمت slides.category التصنيف   slides.title اسم القطعة   slides.price السعر  السعر الرقمي (يُنسّق تلقائياً بعملة المتجر) slides.url رابط القطعة  ",
+    "image": "/chic/chic-warp-carousel.webp",
+    "prompts": [
+      "slides.image"
+    ]
+  },
+  {
+    "slug": "chic-banner-slider",
+    "path": "home.chic-banner-slider",
+    "ar": "سلايدر البانرات - CHIC",
+    "en": "Banner Slider - CHIC",
+    "category": 4,
+    "count": 28,
+    "flags": [
+      "فيديو"
+    ],
+    "intro": "ينقل الزائر بين حملات مستقلة بالسحب والأسهم أو التشغيل التلقائي الذي يتوقف خارج الشاشة.",
+    "advice": "قدّم الحملة الأهم مع صورتين ملائمتين للشاشات. استبدله ببانر ثابت إذا كانت لديك حملة واحدة.",
+    "search": "bs_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل الحركة والانتقالات الانسيابية   show_arrows إظهار أزرار التمرير الجانبية   show_dots إظهار مؤشرات الشرائح السفلية   rounded_frame تفعيل زوايا مستديرة لإطار البانر   banner_height ارتفاع البانر   مضغوط (400px) متوازن (470px · تصميم فيجما) مرتفع (600px) سينمائي (78% من الشاشة) content_align محاذاة النص فوق البانر   وسط (تصميم فيجما) بداية السطر نهاية السطر overlay_scrim طبقة التعتيم خلف النص   بدون تعتيم خفيفة (20%) متوسطة (40%) قوية (60%) transition_style نمط الانتقال بين الشرائح   انزلاق أفقي (Slide) تلاشي ناعم (Fade) section_spacing المسافات الرأسية للقسم   بدون مسافة مضغوط (Compact) متوازن (Balanced) واسع (Spacious) show_divider خط الفاصل الحدودي   بدون فاصل فاصل علوي فاصل سفلي علوي وسفلي auto_play تفعيل التبديل التلقائي للشرائح   autoplay_speed سرعة التبديل التلقائي   هادئة (6.5 ثوانٍ) متوازنة (4.5 ثوانٍ) سريعة (3 ثوانٍ) bs_hdr_design  التصميم وألوان الهوية  surface_tone نمط خلفية القسم   فاتح نقي (Default) رمادي تحريري (Subtle) داكن عكسي (Inverse) use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم   section_text_color لون النصوص   section_btn_bg لون خلفية الزر   bs_hdr_slides  شرائح البانر  slides شرائح سلايدر البانرات   slides.media_type نوع وسيط الشريحة   صورة رابط فيديو (MP4) slides.image صورة البانر (سطح المكتب)   slides.mobile_image صورة مخصصة للجوال (اختياري)   slides.video_url رابط فيديو البانر (MP4)  رابط مباشر لملف فيديو MP4 يعمل تلقائياً بصمت slides.eyebrow وسم علوي اختياري   slides.title العنوان فوق البانر (اختياري)   slides.subtitle الوصف المختصر (اختياري)   slides.cta_label نص الزر (اتركه فارغاً لجعل البانر بالكامل رابطاً)   slides.cta_url رابط البانر / الزر  ",
+    "image": "/chic/chic-banner-slider.webp",
+    "prompts": [
+      "slides.image",
+      "slides.mobile_image"
+    ]
+  },
+  {
+    "slug": "chic-inside-world",
+    "path": "home.chic-inside-world",
+    "ar": "قصة العلامة - CHIC",
+    "en": "Brand Story - CHIC",
+    "category": 3,
+    "count": 26,
+    "flags": [
+      "فيديو",
+      "تمرير تفاعلي"
+    ],
+    "intro": "يجمع فقرتين عن العلامة مع مشهدين جانبيين من الصور أو الفيديو ينكشفان تدريجيًا.",
+    "advice": "ضعه بعد المنتجات لشرح مصدر الخامات. اختر نصًا قصيرًا وتجنّب تشغيل مقطعين ثقيلين معًا.",
+    "search": "iw_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل حركات GSAP والانسيابية   section_spacing المسافات الرأسية للقسم   بدون مسافة مضغوط (Compact) متوازن (افتراضي) واسع (Spacious) spacing_trim إزالة مسافة طرف القسم   الإبقاء على المسافتين إزالة المسافة العلوية إزالة المسافة السفلية show_divider خط الفاصل الحدودي   بدون فاصل فاصل علوي فاصل سفلي علوي وسفلي iw_hdr_design  التصميم وألوان الهوية  reveal_mode طريقة كشف القصة بين الصورتين   انفتاح تدريجي متزامن مع السكرول (الأصلي) انفتاح تلقائي عند الوصول للقسم مفتوح دائماً بثلاثة أعمدة ثابتة stage_height ارتفاع صف العرض (سطح المكتب)   مضغوط (560px) قياسي (700px) طويل (820px) surface_tone نغمة خلفية المكون   خلفية المتجر الأساسية (فاتح) خلفية ثانوية هادئة (رمادي ناعم) خلفية معكوسة داكنة use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم المخصص   section_card_bg لون خلفية البطاقات / الصناديق الثانوية   section_text_color لون النصوص الأساسية   section_muted_text_color لون النصوص الثانوية والوصف   section_btn_bg لون خلفية الزر الرئيسي   section_btn_label لون نص الزر الرئيسي   iw_hdr_text  عنوان وقصة العلامة  cta_url رابط الإجراء   title العنوان الرئيسي أعلى القسم   story_paragraph_1 الفقرة الأولى   story_paragraph_2 الفقرة الثانية   cta_label نص رابط الإجراء   iw_hdr_media  صورتا الستائر التحريرية  left_media_type نوع وسيط الستارة اليسرى   صورة رابط فيديو (MP4) image_left الصورة الأولى (اليمين في العربية / الأعلى في الجوال)   left_video_url رابط فيديو الستارة اليسرى (MP4)  رابط مباشر لملف فيديو MP4 يعمل تلقائياً بصمت right_media_type نوع وسيط الستارة اليمنى   صورة رابط فيديو (MP4) image_right الصورة الثانية (اليسار في العربية / الأسفل في الجوال)   right_video_url رابط فيديو الستارة اليمنى (MP4)  رابط مباشر لملف فيديو MP4 يعمل تلقائياً بصمت",
+    "image": "/chic/chic-inside-world.webp",
+    "prompts": [
+      "image_left",
+      "image_right"
+    ]
+  },
+  {
+    "slug": "chic-pinwheel",
+    "path": "home.chic-pinwheel",
+    "ar": "عجلة الصور - CHIC",
+    "en": "Photo Wheel - CHIC",
+    "category": 2,
+    "count": 28,
+    "flags": [
+      "تمرير تفاعلي"
+    ],
+    "intro": "تدور صور المعرض حول نقطة مركزية مع خيارات للسحب والسرعة ومكان النص.",
+    "advice": "رتّب الصور كلقطات حملة واحدة متناسقة. لا تستخدمه بدل قائمة الأقسام إذا احتاج العميل لقراءة كل اسم.",
+    "search": "pw_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل حركات GSAP والانسيابية   section_spacing المسافات الرأسية للقسم   بدون مسافة مضغوط (Compact) متوازن (افتراضي) واسع (Spacious) spacing_trim إزالة مسافة طرف القسم   الإبقاء على المسافتين إزالة المسافة العلوية إزالة المسافة السفلية show_divider خط الفاصل الحدودي   بدون فاصل فاصل علوي فاصل سفلي علوي وسفلي pw_hdr_design  التصميم وألوان الهوية  scroll_mode وضع التفاعل والتمرير  اختر بين التثبيت والتكبير مع تمرير الصفحة أو منصة ثابتة تفاعلية بالسحب دون حجز التمرير تثبيت وتكبير العجلة مع تمرير الصفحة (Pinned Scroll) منصة ثابتة تفاعلية بالسحب (بدون حجز التمرير) enable_drag السماح بسحب وتدوير العجلة باليد/الماوس   stage_height ارتفاع القسم   متوسط (72vh) قياسي (88vh) ملء الشاشة (100vh) copy_position تموضع الكتلة النصية   البداية (اليمين في العربية) النهاية (اليسار في العربية) spin_speed سرعة دوران العجلة   هادئة متوازنة (افتراضي) سريعة وحيوية card_count عدد البطاقات على العجلة   5 بطاقات 7 بطاقات (افتراضي) 9 بطاقات 12 بطاقة surface_tone نغمة خلفية المكون   خلفية المتجر الأساسية (فاتح) خلفية ثانوية هادئة (رمادي ناعم) خلفية معكوسة داكنة use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم المخصص   section_card_bg لون خلفية البطاقات / الصناديق الثانوية   section_text_color لون النصوص الأساسية   section_muted_text_color لون النصوص الثانوية والوصف   section_btn_bg لون خلفية الزر الرئيسي   section_btn_label لون نص الزر الرئيسي   pw_hdr_text  المحتوى النصي  cta_url رابط زر الإجراء   eyebrow العنوان التمهيدي الصغير (Eyebrow)   title العنوان الرئيسي   subtitle العنوان الفرعي   description النص الوصفي   cta_label نص زر الإجراء   pw_hdr_media  صور المعرض الثلاثي الأبعاد  gallery_images صور بطاقات العجلة   gallery_images.image صورة البطاقة   gallery_images.alt وصف الصورة (Alt)  ",
+    "image": "/chic/chic-pinwheel.webp",
+    "prompts": [
+      "gallery_images.image"
+    ]
+  },
+  {
+    "slug": "chic-brand-highlights",
+    "path": "home.chic-brand-highlights",
+    "ar": "مميزات المتجر - CHIC",
+    "en": "Store Highlights - CHIC",
+    "category": 3,
+    "count": 32,
+    "flags": [
+      "فيديو",
+      "تمرير تفاعلي"
+    ],
+    "intro": "تبرز المزايا بجانب صورة رئيسية ولقطات تفاصيل تنفرج مع التمرير، مع أيقونات اختيارية.",
+    "advice": "اربط كل ميزة بدليل بصري مثل الخياطة أو غطاء العطر. تجنّب شارات لا تدعمها سياسة المتجر.",
+    "search": "bh_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل حركات GSAP والانسيابية   show_floating_badges إظهار شارات الزوايا العائمة   show_pointer_arrow إظهار السهم التحريري المنحني   section_spacing المسافات الرأسية للقسم   بدون مسافة مضغوط (Compact) متوازن (افتراضي) واسع (Spacious) spacing_trim إزالة مسافة طرف القسم   الإبقاء على المسافتين إزالة المسافة العلوية إزالة المسافة السفلية show_divider خط الفاصل الحدودي   بدون فاصل فاصل علوي فاصل سفلي علوي وسفلي visual_side موضع مجموعة الصور   نهاية السطر (يمين الإنجليزية / يسار العربية) بداية السطر bh_hdr_design  التصميم وألوان الهوية  surface_tone نغمة خلفية المكون   خلفية المتجر الأساسية (فاتح) خلفية ثانوية هادئة (رمادي ناعم) خلفية معكوسة داكنة use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم المخصص   section_card_bg لون خلفية البطاقات / الصناديق الثانوية   section_text_color لون النصوص الأساسية   section_muted_text_color لون النصوص الثانوية والوصف   section_btn_bg لون خلفية الزر الرئيسي   section_btn_label لون نص الزر الرئيسي   bh_hdr_content  المحتوى النصي الرئيسي  cta_url رابط الزر   eyebrow عنوان فرعي علوي   title العنوان الرئيسي   subtitle وصف مختصر (اختياري)   cta_label نص الزر (اختياري)   bh_hdr_media  الصورة الرئيسية وصور الخامات المتراكبة  main_media_type نوع الوسائط الرئيسية   فيديو (Video) صورة (Image) main_video_url رابط الفيديو الرئيسي  رابط فيديو MP4 مباشر للبطاقة الرئيسية (يعمل تلقائياً بدون صوت) main_image الصورة الرئيسية العمودية   accent_image_top صورة الخامة / التفاصيل العلوية (تنفرج عند التمرير)   accent_image_bottom صورة الخامة / التفاصيل السفلية (تنفرج عند التمرير)   bh_hdr_feats  شبكة المميزات (2 إلى 6 عناصر)  features مميزات العلامة   features.icon_type مصدر أيقونة الميزة   أيقونة من سلة أيقونة مخصصة (صورة) features.icon_salla أيقونة الميزة (من أيقونات سلة)   features.icon_image صورة الأيقونة المخصصة   features.title عنوان الميزة   features.description وصف الميزة  ",
+    "image": "/chic/chic-brand-highlights.webp",
+    "prompts": [
+      "main_image",
+      "accent_image_top",
+      "accent_image_bottom",
+      "features.icon_image"
+    ]
+  },
+  {
+    "slug": "chic-in-the-wild",
+    "path": "home.chic-in-the-wild",
+    "ar": "جدار الإطلالات - CHIC",
+    "en": "In the Wild - CHIC",
+    "category": 3,
+    "count": 32,
+    "flags": [
+      "فيديو"
+    ],
+    "intro": "يعرض جدارًا من إطلالات المنتجات في سياقات حقيقية مع خيارات الحركة والميل والتوقف.",
+    "advice": "ضعه قبل التقييمات. اعرض صورًا مصرحًا بها ومتنوعة، وتجنّب تكرار صور الكتالوج نفسها.",
+    "search": "itw_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل الحركة والانتقالات الانسيابية   motion_mode نمط حركة الأعمدة   ماركيو رأسي تلقائي (ثابت — تصميم فيجما) توسّع ثلاثي الأبعاد مع التمرير (Scroll) pause_on_hover إيقاف الحركة مؤقتاً عند تمرير المؤشر   marquee_speed سرعة حركة الماركيو الرأسي   هادئة وبطيئة متوازنة (افتراضي) سريعة وحيوية stage_height ارتفاع شاشة العرض   مضغوط (600px) متوازن (تصميم فيجما · 732px) ممتد (كامل الشاشة) tilt_style زاوية المنظور ثلاثي الأبعاد   مسطّح أنيق بدون ميلان (تصميم فيجما) ميلان 3D خفيف منظور سينمائي ثلاثي الأبعاد header_position إظهار الترويسة أعلى الجدار   ترويسة أعلى الجدار (تصميم فيجما) إخفاء الترويسة (عرض الصور فقط) section_spacing المسافات الرأسية للقسم   بدون مسافة مضغوط (Compact) متوازن (Balanced) واسع (Spacious) spacing_trim إزالة مسافة طرف القسم   الإبقاء على المسافتين إزالة المسافة العلوية إزالة المسافة السفلية show_divider خط الفاصل الحدودي   بدون فاصل فاصل علوي فاصل سفلي علوي وسفلي itw_hdr_design  التصميم وألوان الهوية  surface_tone نمط خلفية القسم   فاتح نقي (Default — تصميم فيجما) رمادي تحريري (Subtle) داكن عكسي (Inverse) use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم والتلاشي  يتحكم في لون الخلفية والتدرج العلوي والسفلي للجدار تلقائياً section_text_color لون النصوص الرئيسي   section_btn_bg لون خلفية الزر   itw_hdr_content  المحتوى النصي  eyebrow عنوان فرعي علوي اختياري (Eyebrow)   title العنوان الرئيسي   subtitle الوصف التعريفي   cta_label نص زر الإجراء السفلي   cta_url رابط زر الإجراء السفلي   itw_hdr_source  مصدر الصور والبطاقات  items_source مصدر بطاقات الجدار  اعرض صور إطلالات مخصصة (أقل عدد 8 صور مع تكرار ذكي تلقائي) أو اسحبها مباشرة من منتجات المتجر صور إطلالات مخصصة منتجات مختارة يدوياً منتجات من تصنيف محدد أحدث المنتجات منتجات العروض والتخفيضات selected_products اختر المنتجات   category_id اختر التصنيف  سحب صور المنتجات تلقائياً من تصنيف محدد products_limit عدد المنتجات المعروضة   8 منتجات (الحد الأدنى) 12 منتج (موصى به) 16 منتج 20 منتج itw_hdr_photos  مجموعة صور الإطلالات (8 صور فأكثر)  photos صور جدار الإطلالات  أضف من 8 إلى 24 صورة — يتكفّل النظام تلقائياً بتوزيعها وتكرارها بسلاسة دون أي فراغات photos.media_type نوع الوسيط (صورة / فيديو)   صورة رابط فيديو (MP4) photos.image صورة الإطلالة   photos.video_url رابط الفيديو (MP4)  رابط مباشر لملف فيديو MP4 يعمل تلقائياً بصمت photos.handle اسم الحساب أو الوسم (اختياري)   photos.caption وصف قصير للإطلالة (اختياري)   photos.url رابط البطاقة (اختياري)  ",
+    "image": "/chic/chic-in-the-wild.webp",
+    "prompts": [
+      "photos.image"
+    ]
+  },
+  {
+    "slug": "chic-reviews",
+    "path": "home.chic-reviews",
+    "ar": "تقييمات العملاء - CHIC",
+    "en": "Customer Reviews - CHIC",
+    "category": 5,
+    "count": 34,
+    "flags": [],
+    "intro": "يسرد تقييمات العملاء مع ملخص الدرجات وتوزيع النجوم وصور المنتجات عند توفرها.",
+    "advice": "ضعه قبل الأسئلة واربط المراجعات بمنتجاتها. لا تعرض متوسطًا أو شارة تحقق من دون بيانات موثوقة.",
+    "search": "rev_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل حركات GSAP والانسيابية   section_spacing المسافات الرأسية للقسم   بدون مسافة مضغوط (Compact) متوازن (افتراضي) واسع (Spacious) spacing_trim إزالة مسافة طرف القسم   الإبقاء على المسافتين إزالة المسافة العلوية إزالة المسافة السفلية show_divider خط الفاصل الحدودي   بدون فاصل فاصل علوي فاصل سفلي علوي وسفلي rev_hdr_design  التصميم وألوان الهوية  show_verified_badge إظهار شارة \"عميل موثّق\"   show_rating_summary إظهار لوحة ملخص التقييم العام والأشرطة   show_distribution_bars إظهار أشرطة توزيع النجوم (5 إلى 1)   cards_per_view_desktop عدد البطاقات في الصف (سطح المكتب)   بطاقتان 3 بطاقات (افتراضي) auto_play تمرير التقييمات تلقائياً   auto_play_speed سرعة التبديل التلقائي   3.5 ثانية 5 ثوانٍ 7 ثوانٍ surface_tone نغمة خلفية المكون   خلفية المتجر الأساسية (فاتح) خلفية ثانوية هادئة (رمادي ناعم) خلفية معكوسة داكنة use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم المخصص   section_card_bg لون خلفية البطاقات / الصناديق الثانوية   section_text_color لون النصوص الأساسية   section_muted_text_color لون النصوص الثانوية والوصف   section_btn_bg لون خلفية الزر الرئيسي   section_btn_label لون نص الزر الرئيسي   rev_hdr_text  العناوين وملخص التقييم  write_review_url رابط زر إضافة تقييم   eyebrow العنوان التمهيدي   title العنوان الرئيسي   summary_eyebrow عنوان متوسط التقييم   average_score تقييم مخصص (اختياري)  اتركه فارغاً ليُحسب المتوسط تلقائياً من التقييمات المضافة. total_reviews_caption نص عدد التقييمات (اختياري)  اتركه فارغاً ليُعرض العدد التلقائي. write_review_label نص زر إضافة تقييم   rev_hdr_items  بطاقات التقييمات  reviews قائمة آراء العملاء   reviews.reviewer_name اسم العميل   reviews.rating عدد النجوم   5 نجوم 4 نجوم 3 نجوم نجمتان نجمة واحدة reviews.verified عميل موثّق   reviews.review_text نص التقييم   reviews.product المنتج المشترى (من المتجر - اختياري)   reviews.purchased_label نص المنتج يدوياً (اختياري)   reviews.product_image صورة مصغرة للمنتج (عند عدم ربط منتج من المتجر)  ",
+    "image": "/chic/chic-reviews.webp",
+    "prompts": [
+      "reviews.product_image"
+    ]
+  },
+  {
+    "slug": "chic-faq",
+    "path": "home.chic-faq",
+    "ar": "الأسئلة الشائعة - CHIC",
+    "en": "FAQ Section - CHIC",
+    "category": 5,
+    "count": 29,
+    "flags": [],
+    "intro": "يبحث الزائر في الأسئلة ويفتح الإجابات حسب التصنيف، مع بطاقة للمساعدة.",
+    "advice": "ضع الأسئلة الأكثر تكرارًا عن الشحن والمقاسات أولًا. أخفِ البحث والتصنيفات للقوائم القصيرة.",
+    "search": "faq_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل حركات GSAP والانسيابية   section_spacing المسافات الرأسية للقسم   بدون مسافة مضغوط (Compact) متوازن (افتراضي) واسع (Spacious) spacing_trim إزالة مسافة طرف القسم   الإبقاء على المسافتين إزالة المسافة العلوية إزالة المسافة السفلية show_divider خط الفاصل الحدودي   بدون فاصل فاصل علوي فاصل سفلي علوي وسفلي faq_hdr_design  التصميم وألوان الهوية  show_category_tabs تجميع الأسئلة حسب التصنيف في تبويبات   open_first_item فتح أول سؤال تلقائياً عند تحميل الصفحة   allow_multiple_open السماح بفتح أكثر من سؤال في نفس الوقت   show_search إظهار شريط البحث داخل الأسئلة   تلقائي (يظهر عند أكثر من 10 أسئلة) دائماً مخفي surface_tone نغمة خلفية المكون   خلفية المتجر الأساسية (فاتح) خلفية ثانوية هادئة (رمادي ناعم) خلفية معكوسة داكنة use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم المخصص   section_card_bg لون خلفية البطاقات / الصناديق الثانوية   section_text_color لون النصوص الأساسية   section_muted_text_color لون النصوص الثانوية والوصف   section_btn_bg لون خلفية الزر الرئيسي   section_btn_label لون نص الزر الرئيسي   faq_hdr_text  عنوان القسم وبطاقة المساعدة  show_help_card إظهار بطاقة \"لم تجد إجابتك؟\"   help_cta_url رابط زر التواصل   help_title عنوان بطاقة المساعدة   help_description وصف بطاقة المساعدة   help_cta_label نص زر التواصل   eyebrow العنوان التمهيدي الصغير   title العنوان الرئيسي   subtitle النص الوصفي   faq_hdr_items  الأسئلة والأجوبة  faq_items قائمة الأسئلة الشائعة  اكتب نفس اسم التصنيف للأسئلة المتشابهة لتجميعها تلقائياً في تبويب واحد. faq_items.category التصنيف / التبويب   faq_items.question نص السؤال   faq_items.answer الإجابة  ",
+    "image": "/chic/chic-faq.webp",
+    "prompts": []
+  },
+  {
+    "slug": "chic-motion-collection",
+    "path": "home.chic-motion-collection",
+    "ar": "عرض ثلاثي الأبعاد - CHIC",
+    "en": "3D Motion Showcase - CHIC",
+    "category": 2,
+    "count": 34,
+    "flags": [
+      "3D",
+      "فيديو"
+    ],
+    "intro": "يدير العميل مجسّم GLB بالسحب مع تكبير اختياري، وتظهر صورة بديلة أثناء تعذّر العرض.",
+    "advice": "اختر منتجًا تهم زواياه كالساعة أو زجاجة العطر. جهّز صورة مطابقة ولا تعتمد على المجسّم وحده.",
+    "search": "mc_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل الحركة والانتقالات الانسيابية   auto_rotate_3d تدوير النموذج ثلاثي الأبعاد تلقائياً   enable_3d_zoom السماح بتقريب النموذج ثلاثي الأبعاد (Zoom)   show_axis_line إظهار خط المحور الأفقي الخلفي   show_progress_bar إظهار شريط التقدم السفلي   section_spacing المسافات الرأسية للقسم   بدون مسافة مضغوط (Compact) متوازن (Balanced) واسع (Spacious) show_divider خط الفاصل الحدودي   بدون فاصل فاصل علوي فاصل سفلي علوي وسفلي mc_hdr_design  التصميم وألوان الهوية  surface_tone نمط خلفية القسم   فاتح نقي (Default) رمادي تحريري (Subtle) داكن عكسي (Inverse) use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم   section_text_color لون النصوص الرئيسي   section_btn_bg لون خلفية الزر   mc_hdr_content  المحتوى النصي  title العنوان الرئيسي للقسم   subtitle الوصف الفرعي أسفل العنوان   header_cta_label نص زر استكشاف المجموعة   header_cta_url رابط زر استكشاف المجموعة   explore_hint نص تلميح الاستكشاف السفلي   mc_hdr_slides  شرائح العرض ثلاثي الأبعاد (GLB + صورة الإطلالة)  slides شرائح العرض التفاعلي   slides.glb_url رابط ملف النموذج ثلاثي الأبعاد (.glb)  أدخل رابطاً مباشراً لملف بصيغة .glb ليتمكن العميل من تدوير القطعة 360° في كل الاتجاهات slides.fallback_image صورة احتياطية للقطعة (قبل تحميل 3D أو بدون GLB)   slides.media_type نوع وسائط بطاقة الإطلالة   صورة رابط فيديو (MP4) slides.campaign_image صورة بطاقة الإطلالة   slides.campaign_video_url رابط فيديو بطاقة الإطلالة (MP4)  رابط مباشر لملف فيديو MP4 خفيف يعمل تلقائياً بصمت slides.product ربط بمنتج من المتجر (اختياري)  يسحب السعر والرابط تلقائياً عند الربط slides.step_label الوسم التصنيفي أعلى الاسم   slides.title اسم القطعة   slides.price السعر اليدوي (في حال عدم ربط منتج)   slides.spec_text مواصفات مختصرة للقطعة   slides.campaign_eyebrow سطر تحريري أعلى صورة الإطلالة   slides.campaign_caption_title عنوان أسفل صورة الإطلالة   slides.campaign_caption_subtitle وصف قصير أسفل صورة الإطلالة   slides.cta_label نص زر الإجراء للشريحة   slides.cta_url رابط زر الإجراء للشريحة  ",
+    "image": "/chic/chic-motion-collection.webp",
+    "prompts": [
+      "slides.fallback_image",
+      "slides.campaign_image"
+    ]
+  },
+  {
+    "slug": "chic-story-split",
+    "path": "home.chic-story-split",
+    "ar": "قسم صورة ونص (من نحن / قصتنا)",
+    "en": "Image & Text Split (About / Story)",
+    "category": 3,
+    "count": 23,
+    "flags": [],
+    "intro": "يجاور النص صورة لها نسخة مخصصة للجوال مع تحديد الجهة والنسبة.",
+    "advice": "ضعه بين المنتجات لإبراز حرفة التصنيع. بدّل الجهة عند تكراره واختصر الفقرة على الجوال.",
+    "search": "ss_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل حركات GSAP والانسيابية   section_spacing المسافات الرأسية للقسم   بدون مسافة مضغوط (Compact) متوازن (افتراضي) واسع (Spacious) spacing_trim إزالة مسافة طرف القسم   الإبقاء على المسافتين إزالة المسافة العلوية إزالة المسافة السفلية show_divider خط الفاصل الحدودي   بدون فاصل فاصل علوي فاصل سفلي علوي وسفلي image_position موضع الصورة   الصورة في النهاية (يسار بالعربي) الصورة في البداية (يمين بالعربي) ss_hdr_design  التصميم والألوان  surface_tone نغمة خلفية المكون   خلفية المتجر الأساسية (فاتح) خلفية ثانوية هادئة (رمادي ناعم) خلفية معكوسة داكنة use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم المخصص   section_card_bg لون خلفية البطاقات / الصناديق الثانوية   section_text_color لون النصوص الأساسية   section_muted_text_color لون النصوص الثانوية والوصف   section_btn_bg لون خلفية الزر الرئيسي   section_btn_label لون نص الزر الرئيسي   image_ratio نسبة أبعاد الصورة   طولية 13:15 شبه مربعة 39:40 مربعة 1:1 عرضية 4:3 heading_size حجم العنوان   كبير (عنوان رئيسي) متوسط (عنوان قسم) ss_hdr_text  المحتوى النصي  eyebrow العنوان الصغير   heading العنوان الرئيسي   description الوصف   cta_label نص الزر   cta_link رابط الزر   ss_hdr_media  الصور والوسائط  image الصورة   mobile_image صورة مخصصة للجوال (اختياري)  ",
+    "image": "/chic/chic-story-split.webp",
+    "prompts": [
+      "image",
+      "mobile_image"
+    ]
+  },
+  {
+    "slug": "chic-contact",
+    "path": "home.chic-contact",
+    "ar": "تواصل معنا: قنوات ونموذج رسالة",
+    "en": "Contact: Channels & Message Form",
+    "category": 5,
+    "count": 51,
+    "flags": [],
+    "intro": "يجمع قنوات الدعم والعنوان والأسئلة ونموذجًا يفتح واتساب أو البريد بالرسالة المعبأة ليُرسلها العميل.",
+    "advice": "ضعه قرب التذييل واختبر الوجهة برقم صحيح. أخفِ الزيارة للمتاجر الإلكترونية فقط، ولا تطلب بيانات دفع.",
+    "search": "ct_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل حركات GSAP والانسيابية   section_spacing المسافات الرأسية للقسم   بدون مسافة مضغوط (Compact) متوازن (افتراضي) واسع (Spacious) spacing_trim إزالة مسافة طرف القسم   الإبقاء على المسافتين إزالة المسافة العلوية إزالة المسافة السفلية show_divider خط الفاصل الحدودي   بدون فاصل فاصل علوي فاصل سفلي علوي وسفلي show_intro إظهار العنوان والوصف   show_channels إظهار بطاقات قنوات التواصل   show_form إظهار نموذج الرسالة   show_faq إظهار الأسئلة السريعة   show_visit إظهار بطاقة زورنا   show_order_field إظهار حقل رقم الطلب   ct_hdr_design  التصميم والألوان  surface_tone نغمة خلفية المكون   خلفية المتجر الأساسية (فاتح) خلفية ثانوية هادئة (رمادي ناعم) خلفية معكوسة داكنة use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم المخصص   section_card_bg لون خلفية البطاقات / الصناديق الثانوية   section_text_color لون النصوص الأساسية   section_muted_text_color لون النصوص الثانوية والوصف   section_btn_bg لون خلفية الزر الرئيسي   section_btn_label لون نص الزر الرئيسي   ct_hdr_text  المحتوى النصي  eyebrow العنوان الصغير   heading العنوان الرئيسي   description الوصف   ct_hdr_form  نموذج الرسالة  form_delivery طريقة استلام الرسائل   واتساب البريد الإلكتروني form_recipient رقم واتساب أو بريد الاستلام   form_title عنوان النموذج   form_note ملاحظة أسفل العنوان   form_reasons أسباب التواصل   submit_label نص زر الإرسال   success_title عنوان رسالة النجاح   success_description وصف رسالة النجاح   success_cta_label نص زر ما بعد الإرسال   success_cta_link رابط زر ما بعد الإرسال   ct_hdr_channels  قنوات التواصل  channels قنوات التواصل   channels.icon_type نوع الأيقونة   أيقونة من الثيم صورة / أيقونة مخصصة channels.icon الأيقونة   واتساب هاتف بريد إلكتروني إنستجرام محادثة موقع ساعات العمل channels.icon_image صورة الأيقونة   channels.title اسم القناة   channels.description وصف مختصر   channels.link_label نص الرابط   channels.link رابط القناة   ct_hdr_faq  الأسئلة السريعة  faq_title عنوان الأسئلة   faq_items الأسئلة السريعة   faq_items.question السؤال   faq_items.answer الإجابة   faq_link_label نص رابط كل الأسئلة   faq_link رابط كل الأسئلة   ct_hdr_visit  بطاقة زورنا  visit_title عنوان البطاقة   visit_address العنوان   visit_hours ساعات العمل   visit_cta_label نص زر الخريطة   visit_link رابط الخريطة  ",
+    "image": "/chic/chic-contact.webp",
+    "prompts": [
+      "channels.icon_image"
+    ]
+  },
+  {
+    "slug": "chic-drop-loop",
+    "path": "home.chic-drop-loop",
+    "ar": "حلقة العروض التفاعلية - CHIC",
+    "en": "Interactive Drop Loop - CHIC",
+    "category": 2,
+    "count": 46,
+    "flags": [],
+    "intro": "تلتف عروض متحركة أمام وخلف صورة مفرّغة، مع عدّاد انتهاء وصندوق كوبون اختياريين.",
+    "advice": "استخدمه في بداية تخفيض مؤقت. طابق موعد النهاية والكود مع سلة وأخفِ العدّاد للعروض المستمرة.",
+    "search": "dl_hdr_settings  إعدادات المكون والتحكم  in_container عرض داخل حاوية الصفحة (Container)   enable_motion تفعيل حركة دوران الحلقة والانقلاب ثلاثي الأبعاد   show_countdown إظهار العداد التنازلي للعرض   show_coupon_box إظهار صندوق كود الخصم القابل للنسخ   show_highlights إظهار بطاقات مميزات العرض الإضافية   show_secondary_cta إظهار زر إجراء ثانوي بجانب الزر الرئيسي   show_stage_pill إظهار شارة تبديل العرض التفاعلية على الصورة   show_stage_hint إظهار تلميح السحب أسفل الصورة   stage_position موضع منصة الحلقة التفاعلية (سطح المكتب)   النص أولاً ثم الصورة والحلقة (افتراضي) الصورة والحلقة أولاً ثم النص stage_aspect نسبة أبعاد صورة المنصة   إيديتوريال طولي 2:3 (افتراضي) طولي كلاسيكي (4:5) مربع (1:1) ring_speed سرعة دوران حلقة LED   هادئة بطيئة متوسطة متوازنة (افتراضي) سريعة ديناميكية ring_vertical_pos ارتفاع الحلقة على الصورة  اضبط موضع الحلقة لتلتف حول الخصر أو الصدر حسب تكوين صورتك. الثلث العلوي المنتصف (افتراضي) الثلث السفلي countdown_style نمط عرض العداد التنازلي   مربعات داكنة بارزة (افتراضي) إطارات محددة شفافة شريط رقمي مضغوط countdown_end_date تاريخ انتهاء العرض (اختياري)  مثال: 2026-12-31 23:59 — إذا تُرك فارغاً يعمل عداد تلقائي لمدة 72 ساعة. section_spacing التباعد العمودي للقسم   بدون هوامش مضغوط (Compact) متوازن (Balanced) واسع (Spacious) show_divider خط فاصل للقسم   بدون فاصل علوي فقط سفلي فقط علوي وسفلي dl_hdr_design  التصميم والألوان  surface_tone نمط خلفية القسم   فاتح نقي (Default) رمادي تحريري (Subtle) داكن عكسي (Inverse) use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم   section_text_color لون النصوص الرئيسية   section_btn_bg لون خلفية الزر الرئيسي   ring_led_color لون نقاط حلقة LED   dl_hdr_content  المحتوى النصي والأزرار  eyebrow العنوان الفرعي العلوي   heading العنوان الرئيسي   offer_subtitle سطر العرض الترويجي الافتراضي   description وصف العرض   coupon_label عنوان صندوق كود الخصم   coupon_code كود الخصم   cta_label نص الزر الرئيسي   cta_url رابط الزر الرئيسي   secondary_cta_label نص الزر الثانوي   secondary_cta_url رابط الزر الثانوي   stage_hint_text نص تلميح التفاعل أسفل الصورة   dl_hdr_media  صور المنصة والحلقة العلوية  ring_top_text نص السطر العلوي للحلقة (إنجليزي LED)  يدعم الأحرف الإنجليزية والأرقام والرموز (/ % - ! . +). bg_image صورة الخلفية خلف الحلقة (اختياري)   cutout_image صورة الموديل المفرّغة وسط الحلقة (PNG/WebP شفاف)   dl_hdr_offers  عروض الحلقة التفاعلية (السطر السفلي والشارة)  offers قائمة العروض المتبدّلة   offers.led_text نص السطر السفلي في حلقة LED (إنجليزي)   offers.badge_label نص الشارة على الصورة   offers.offer_note سطر العرض المتزامن مع هذه الشارة   dl_hdr_highlights  بطاقات مميزات العرض الإضافية  highlights مميزات العرض   highlights.icon_type نوع الأيقونة   أيقونة من سلة صورة / أيقونة مخصصة highlights.icon أيقونة الميزة   highlights.icon_image صورة الأيقونة المخصصة   highlights.title عنوان الميزة   highlights.detail تفصيل مختصر  ",
+    "image": "/chic/chic-drop-loop.webp",
+    "prompts": [
+      "bg_image",
+      "cutout_image",
+      "highlights.icon_image"
+    ]
+  },
+  {
+    "slug": "blog",
+    "path": "home.blog",
+    "ar": "المدونة - CHIC",
+    "en": "Blog - CHIC",
+    "category": 3,
+    "count": 21,
+    "flags": [],
+    "intro": "يعرض المقالات مع خيارات للمقتطف والتصنيفات واسم الكاتب والتاريخ.",
+    "advice": "ضع أدلة تنسيق الأزياء أو اختيار العطر بعد التسوق. لا تفعّل القسم قبل نشر المقالات.",
+    "search": "hb_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حدود الصفحة (Container)   enable_motion تفعيل حركة قلب الصفحات وتوليد العناوين   show_author_date إظهار الكاتب والتاريخ   show_excerpt إظهار مقتطف المقال   show_tags إظهار وسوم المقال   show_stats إظهار عداد الإعجابات والتعليقات   max_posts عدد المقالات المعروضة   3 مقالات 4 مقالات (افتراضي) 6 مقالات card_aspect نسبة أبعاد صور البطاقات   إيديتوريال طولي 7:10 (افتراضي) طولي كلاسيكي (4:5) مربع (1:1) أفقي (4:3) hb_hdr_design  التصميم والألوان  section_spacing المسافات الرأسية للقسم   بدون مسافة مضغوط متوازن واسع (افتراضي) surface_tone درجة خلفية القسم   أساسي (أبيض) خلفية هادئة (رمادي فاتح) داكن (معكوس) section_divider الفواصل الأفقية للقسم   بدون فاصل خط علوي خط سفلي خط علوي وسفلي use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم المخصص   section_text_color لون النصوص المخصص   section_btn_bg لون خلفية الأزرار المخصص   hb_hdr_content  المحتوى النصي والمقالات  eyebrow النص العلوي الصغير   title العنوان الرئيسي — السطر الأول   description العنوان الرئيسي — السطر الثاني (بلون خافت)   cta_label نص زر عرض كل المقالات   cta_link رابط زر عرض الكل   posts مقالات مخصصة (اتركه فارغًا لعرض أحدث المقالات تلقائيًا)  ",
+    "image": "/chic/blog.webp",
+    "prompts": []
+  },
+  {
+    "slug": "chic-value-flip-cards",
+    "path": "home.chic-value-flip-cards",
+    "ar": "بطاقات المزايا المقلوبة - CHIC",
+    "en": "Value Flip Cards - CHIC",
+    "category": 3,
+    "count": 28,
+    "flags": [],
+    "intro": "تنقلب البطاقات لتكشف تفاصيل الميزة بالخلف، مع اختيار طريقة التفاعل وتخطيط الجوال.",
+    "advice": "اعرض التغليف والعناية والاستبدال قبل الأسئلة. اختر النقر للمس ولا تخفِ شرطًا أساسيًا خلف البطاقة.",
+    "search": "vflip_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حاوية المتجر   enable_motion تفعيل الحركات والتأثيرات البصرية   desktop_columns عدد البطاقات في الصف (سطح المكتب)   بطاقتان (2) 3 بطاقات 4 بطاقات (تصميم CHIC) card_height ارتفاع البطاقات   مدمج (360px) متوازن (420px) طويل (480px) flip_trigger طريقة قلب البطاقة   عند تمرير الماوس (والنقر في الجوال) بالنقر فقط في جميع الأجهزة mobile_layout طريقة العرض على الجوال   سلايدر أفقي قابل للسحب شبكة عمودية vflip_hdr_design  التصميم والألوان  section_spacing المسافات العلوية والسفلية   بدون مسافات مضغوطة متوازنة واسعة (إيديتوريال) surface_tone درجة خلفية القسم   أساسي (أبيض) خلفية هادئة (رمادي فاتح) داكن (معكوس) section_divider الفواصل الأفقية للقسم   بدون فاصل خط علوي خط سفلي خط علوي وسفلي use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم المخصص   section_text_color لون النصوص المخصص   section_btn_bg لون خلفية الأزرار المخصص   vflip_hdr_content  المحتوى النصي  eyebrow النص العلوي الصغير   title العنوان الرئيسي للقسم   hover_hint نص التلميح الجانبي (اختياري)   vflip_hdr_cards  بطاقات المزايا  cards بطاقات المزايا (وجه أمامي وخلفي)   cards.card_type نوع الوجه الأمامي للبطاقة   صورة كاملة مع شريط عنوان سفلي بطاقة داكنة بأيقونة كبيرة cards.image صورة الوجه الأمامي   cards.icon_type مصدر الأيقونة   أيقونة من سلة صورة / أيقونة مخصصة cards.icon أيقونة الميزة   cards.icon_image صورة الأيقونة المخصصة   cards.eyebrow التصنيف الصغير (أعلى البطاقة والوجه الخلفي)   cards.title عنوان الميزة   cards.description الوصف التفصيلي (يظهر عند قلب البطاقة)   cards.footer_note السطر السفلي في الوجه الخلفي (اختياري)   cards.cta_label نص رابط إضافي في الخلف (اختياري)   cards.cta_url رابط الزر الخلفي (اختياري)  ",
+    "image": "/chic/chic-value-flip-cards.webp",
+    "prompts": [
+      "cards.image",
+      "cards.icon_image"
+    ]
+  },
+  {
+    "slug": "chic-numbers-rack",
+    "path": "home.chic-numbers-rack",
+    "ar": "أرقامنا على الراك - CHIC",
+    "en": "Numbers on Rack - CHIC",
+    "category": 3,
+    "count": 21,
+    "flags": [],
+    "intro": "تتدلّى بطاقات الأرقام من حامل بحركة متتابعة وتأرجح قابل للضبط.",
+    "advice": "ضع أرقامًا موثقة بجوار قصة العلامة واشرح دلالة كل رقم. احذف القسم إن لم تتوفر إحصاءات حقيقية.",
+    "search": "nrack_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حاوية المتجر   enable_motion تفعيل الحركات والتأثيرات البصرية   show_barcode إظهار الباركود أسفل كل بطاقة   stagger_strings تفاوت أطوال خيوط التعليق (تأثير الراك الطبيعي)   swing_style حركة تأرجح البطاقات   تأرجح هادئ ومستمر تأرجح حيوي وواضح تفاعل عند تمرير الماوس فقط ثابت بدون تأرجح nrack_hdr_design  التصميم والألوان  section_spacing المسافات العلوية والسفلية   بدون مسافات مضغوطة متوازنة واسعة (إيديتوريال) surface_tone درجة خلفية القسم   أساسي (أبيض) خلفية هادئة (رمادي فاتح) داكن (معكوس) section_divider الفواصل الأفقية للقسم   بدون فاصل خط علوي خط سفلي خط علوي وسفلي use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم المخصص   section_text_color لون النصوص المخصص   section_btn_bg لون خلفية الأزرار المخصص   nrack_hdr_content  المحتوى النصي  eyebrow النص العلوي الصغير   title العنوان الرئيسي للقسم   brand_footer_text النص الافتراضي أسفل كل بطاقة (تحت الباركود)   nrack_hdr_tags  بطاقات الأرقام المعلّقة  tags بطاقات الإحصائيات على الراك   tags.eyebrow التصنيف العلوي للبطاقة   tags.number الرقم البارز   tags.label وصف الرقم   tags.footer_text نص مخصص أسفل الباركود (اتركه فارغًا لاستخدام النص الافتراضي)   tags.url رابط البطاقة (اختياري)  ",
+    "image": "/chic/chic-numbers-rack.webp",
+    "prompts": []
+  },
+  {
+    "slug": "chic-styling-reels",
+    "path": "home.chic-styling-reels",
+    "ar": "ريلز تنسيق القطع - CHIC",
+    "en": "Styling Video Reels - CHIC",
+    "category": 1,
+    "count": 35,
+    "flags": [
+      "فيديو"
+    ],
+    "intro": "يعرض فيديوهات قصيرة بأغلفة ومؤشرات مدة وتقدّم مع خيارات للأعمدة والتشغيل الصامت.",
+    "advice": "ضع فيديو تنسيق أو استخدام قبل المنتجات المرتبطة. ابدأ بصوت مكتوم ولا تجعل فهم المقطع يتوقف على الصوت.",
+    "search": "sreels_hdr_ctrl  إعدادات المكون والتحكم  in_container عرض المكون داخل حاوية المتجر   enable_motion تفعيل الحركات والتأثيرات البصرية   show_controls إظهار أزرار التنقل للسلايدر   loop_videos تكرار تشغيل الفيديو تلقائيًا   start_muted بدء تشغيل الفيديو بدون صوت (صامت)   show_duration إظهار شارة مدة الفيديو   show_top_badge إظهار الشارة العلوية الإضافية (المقاس / الوسم)   show_progress_bar إظهار شريط تقدم الفيديو أسفل البطاقة   display_mode نمط عرض الريلز   سلايدر تفاعلي احترافي شبكة بطاقات ثابتة play_mode أسلوب تشغيل الفيديو داخل البطاقة   عند الضغط على البطاقة (مع الصوت) معاينة صامتة عند تمرير الماوس + ضغط للصوت aspect_ratio نسبة أبعاد بطاقات الفيديو   ريلز طولي (9:16 — تصميم فيجما) عمودي كلاسيكي (3:4) إيديتوريال (4:5) columns_desktop عدد البطاقات الظاهرة (سطح المكتب)   3 بطاقات 4 بطاقات 5 بطاقات (تصميم CHIC) 6 بطاقات columns_tablet عدد البطاقات الظاهرة (التابلت)   بطاقتان (2) 3 بطاقات 4 بطاقات columns_mobile عدد البطاقات الظاهرة (الجوال)   بطاقة واحدة واضحة بطاقتان مع معاينة التالية sreels_hdr_design  التصميم والألوان  section_spacing المسافات العلوية والسفلية   بدون مسافات مضغوطة متوازنة واسعة (إيديتوريال) surface_tone درجة خلفية القسم   أساسي (أبيض) خلفية هادئة (رمادي فاتح) داكن (معكوس) section_divider الفواصل الأفقية للقسم   بدون فاصل خط علوي خط سفلي خط علوي وسفلي use_brand_colors استخدام ألوان هوية المتجر   section_bg لون خلفية القسم المخصص   section_text_color لون النصوص المخصص   section_btn_bg لون خلفية الأزرار المخصص   sreels_hdr_content  المحتوى النصي  eyebrow النص العلوي الصغير (اختياري)   title العنوان الرئيسي للقسم   subtitle الوصف الفرعي أسفل العنوان   header_cta_label نص رابط جانبي في الهيدر (اختياري)   header_cta_url رابط زر الهيدر (اختياري)   sreels_hdr_items  فيديوهات ريلز التنسيق  reels بطاقات فيديوهات التنسيق   reels.poster صورة غلاف الفيديو (Poster)   reels.video_url رابط ملف الفيديو المباشر (MP4 / WebM)  أضف رابط فيديو مباشر يبدأ بـ https (يعمل داخل البطاقة مباشرة بدون نافذة منبثقة). reels.duration مدة الفيديو (شارة علوية)   reels.top_badge شارة إضافية أعلى البطاقة (مثال: مقاس M · الأكثر طلبًا)   reels.look_label اسم الإطلالة (الشارة السفلية)   reels.subtitle وصف قصير إضافي للإطلالة (اختياري)   reels.cta_label نص زر سريع للقطعة (اختياري)   reels.cta_url رابط القطعة أو الإطلالة (اختياري)  ",
+    "image": "/chic/chic-styling-reels.webp",
+    "prompts": [
+      "reels.poster"
+    ]
+  },
+  {
+    "slug": "global-settings",
+    "path": "global-settings",
+    "ar": "الإعدادات العامة",
+    "en": "Global settings",
+    "category": 6,
+    "count": 62,
+    "flags": [
+      "WebGL2"
+    ],
+    "intro": "اضبط هوية المتجر والحواف والوصول المبكر وشاشة التحميل وبطاقات المنتجات.",
+    "advice": "ابدأ بالألوان ثم البطاقات قبل إضافة عناصر الرئيسية. تجنّب تكرار النوافذ وشاشات الانتظار.",
+    "search": "static-chic-identity  ألوان وهوية المتجر  color_surface_default لون خلفية الصفحة والبطاقات الأساسي  اللون الرئيسي لخلفية الصفحات والبطاقات في كامل المتجر (الافتراضي: #FFFFFF). يُستخدم أساساً لتوليد تدرجات السطوح والحدود عند تفعيل اشتقاق الألوان التلقائي. color_auto_derive اشتقاق ألوان الهوية تلقائياً من اللون الأساسي   color_surface_subtle لون خلفية الأقسام الثانوية (Subtle Surface)   color_surface_muted لون الخلفيات الهادئة والوسوم (Muted Surface)   color_surface_inverse لون الخلفيات الداكنة المعكوسة (Inverse Surface)   color_content_primary لون النصوص والأيقونات الرئيسية   color_content_secondary لون النصوص الثانوية   color_content_tertiary لون النصوص التوضيحية والتلميحات   color_content_disabled لون النصوص المعطّلة   color_content_inverse لون النصوص على الخلفيات المعكوسة   color_border_default لون الحدود والفواصل الافتراضي   color_border_strong لون الحدود البارزة والمحددة   color_btn_primary_bg خلفية الزر الأساسي  لون خلفية أزرار الإجراء الرئيسية في المتجر (الافتراضي: #000000). تتبعه حالات التمرير والأزرار الثانوية تلقائياً. color_btn_primary_label لون نص الزر الأساسي   static-chic-radius  استدارة الحواف والهوية الهندسية  site_radius_preset نمط استدارة الحواف العام   حاد — افتراضي (0px في كامل المتجر) حدة خفيفة (أزرار حادة 0px · صور وبطاقات 2–4px) معتدل (تدرج متوازن حتى 8px) ناعم (تدرج ناعم حتى 12px) مستدير (تدرج عصري حتى 16px) enable_route_transition تفعيل حركة الستارة عند الانتقال بين الصفحات   static-chic-early-access  دايلوج الوصول المبكر  early_access_enabled تفعيل شريط ونافذة الوصول المبكر   early_access_show_phone إظهار حقل رقم الجوال   early_access_show_email إظهار حقل البريد الإلكتروني   early_access_tab_label نص الشريط الجانبي الثابت   early_access_copy محتوى النافذة (السطر الأول صغير · الثاني عنوان · ما بعده وصف)  السطر الأول يظهر كنص علوي صغير، السطر الثاني يظهر كعنوان رئيسي، وباقي الأسطر تظهر كوصف. early_access_interests خيارات الاهتمامات (سطر لكل خيار)  اكتب كل اهتمام في سطر مستقل ليظهر كبطاقة اختيار داخل النافذة. early_access_cta_label نص زر الحصول على الخصم   early_access_coupon_code كود الخصم الظاهر بعد الاشتراك   early_access_web3forms_key مفتاح Web3Forms لاستقبال بيانات المشتركين (اختياري)  احصل على مفتاح مجاني من web3forms.com لاستقبال بيانات المشتركين مباشرة على بريدك الإلكتروني. early_access_image الصورة الجانبية للنافذة (سطح المكتب)   static-chic-general-blocks  إعدادات المتجر العامة  vertical_fixed_products وضع عمودي للمنتجات في مربع المنتجات الثابتة في الصفحة الرئيسية   is_more_button_enabled عرض (زر الكل) في الصفحة الرئيسية   static-chic-page-loader  صفحة التحميل  page_loader_enabled تفعيل شاشة التحميل  عند التفعيل تظهر خيارات أنماط التحميل والألوان والصفحات المفعّلة عليها page_loader_style نمط شاشة التحميل  اختر بين سحاب بصورة البوابة، أو سحاب بلون مع حركة الشعار وعدّاد 0%-100%، أو ستارة التحميل البسيطة مع الشعار سحاب افتتاحي بصورة البوابة سحاب بلون + شعار متحرك وعدّاد نسبة مئوية تحميل بسيط (ستارة انتقال + الشعار في المنتصف) page_loader_frequency تكرار ظهور شاشة التحميل   مرة واحدة في كل جلسة تصفح (موصى به) في كل زيارة أو إعادة تحميل للصفحة page_loader_use_brand_colors استخدام ألوان هوية المتجر لشاشة التحميل  عند الإيقاف يمكنك اختيار لون خلفية ولون عناصر شاشة التحميل بحرية page_loader_bg_color لون خلفية شاشة التحميل   page_loader_fg_color لون النصوص والعدّاد في شاشة التحميل   page_loader_logo شعار شاشة التحميل (اختياري)   page_loader_gate_image صورة البوابة التي تفتح بالسحاب (سطح المكتب)   page_loader_gate_mobile_image صورة البوابة للجوال (اختياري)   page_loader_slider_image صورة مقبض السحاب (اختياري)   page_loader_home شاشة التحميل في الصفحة الرئيسية   page_loader_product شاشة التحميل في صفحة المنتج وقوائم المنتجات   page_loader_category شاشة التحميل في صفحات التصنيفات   page_loader_cart شاشة التحميل في صفحة السلة   page_loader_account شاشة التحميل في صفحات حساب العميل   static-chic-product-card  إعدادات بطاقة المنتج  product_card_layout شكل بطاقة المنتج   عمودي أفقي product_card_img_ratio أبعاد صورة بطاقة المنتج  يطبَّق على بطاقات المنتجات العمودية. الافتراضي هو طولية CHIC (2:3) المطابق لتصميم الهوية. طولية CHIC (2:3) حسب شكل الصورة مربعة (1:1) مستطيلة أفقية (4:3) طولية (3:4) product_card_name_lines عدد أسطر اسم المنتج في البطاقة   سطر واحد سطران (الافتراضي) 3 أسطر product_card_hover_image عرض الصورة الثانية عند التمرير على البطاقة   product_card_show_brand إظهار اسم الماركة أعلى اسم المنتج   product_card_show_subtitle إظهار الوصف المختصر أو التصنيف   product_card_show_rating إظهار تقييم المنتج وعدد التقييمات   product_card_show_badge إظهار شارة الخصم أو العنوان الترويجي على الصورة   product_card_show_discount_tag إظهار نسبة الخصم بجانب السعر   product_card_show_stock إظهار حالة التوفر والكمية المتبقية   product_card_show_sold_count إظهار عدد مرات الشراء   product_card_show_timer إظهار عدّاد انتهاء العرض للخصومات   product_card_show_quick_view إظهار زر العرض السريع   product_card_show_wishlist إظهار زر الإضافة للمفضلة   product_card_show_related إظهار زر المنتجات المشابهة   product_card_show_compare إظهار زر المقارنة   product_card_show_share إظهار زر مشاركة / نسخ رابط المنتج   product_card_hide_out_of_stock إخفاء المنتجات التي نفذت كميتها   notify_when_available_in_card إظهار زر \"أعلمني عند التوفر\" في بطاقة المنتج  ",
+    "image": "",
+    "prompts": [
+      "early_access_image",
+      "page_loader_logo",
+      "page_loader_gate_image",
+      "page_loader_gate_mobile_image",
+      "page_loader_slider_image",
+      "header_mega_promo_image",
+      "footer_custom_logo",
+      "product_highlights.icon_image",
+      "offers_banner_ribbon_img_1",
+      "offers_banner_ribbon_img_2",
+      "offers_banner_ribbon_img_3",
+      "offers_banner_image",
+      "offers_banner_mobile_image"
+    ]
+  },
+  {
+    "slug": "header",
+    "path": "header",
+    "ar": "خيارات أعلى الصفحة",
+    "en": "Header",
+    "category": 6,
+    "count": 45,
+    "flags": [
+      "3D"
+    ],
+    "intro": "اضبط الشعار والتنقل والبحث وشريط الإعلان وخيارات اللغة والعملة والمنطقة.",
+    "advice": "اختر الدمج فوق افتتاحية متباينة فقط، وفعّل البحث الواضح إذا كثرت الأقسام.",
+    "search": "static-chic-header-design  إعدادات وتصميم الهيدر  header_style نمط الهيدر   صلب (Solid) عائم (Floating) header_overlay_mode موضع الهيدر مع أول مكون  في وضع الدمج يظهر الهيدر متداخلاً فوق أول مكون في الصفحة فقط عندما يكون أول مكون هيرو أو بانر يدعم الدمج، وبخلاف ذلك يبقى ثابتاً أعلى الصفحة تلقائياً. ثابت أعلى الصفحة دمج مع أول مكون في الصفحة header_logo_position موضع الشعار على سطح المكتب   في البداية (Start) في المنتصف (Center) header_logo_type نوع شعار الهيدر   صورة الشعار نموذج ثلاثي الأبعاد (3D) header_logo_glb_url رابط ملف الشعار ثلاثي الأبعاد (.glb)  رابط مباشر يبدأ بـ https لملف ‎.glb‎ (يدعم ملفات Draco و Meshopt المضغوطة، ويُفضّل أقل من 1 ميجابايت). تظهر صورة الشعار حتى يجهز النموذج وتبقى إذا تعذّر تحميله. header_is_sticky تثبيت الهيدر أعلى الصفحة عند التمرير   header_show_divider إظهار الخط الفاصل أسفل الهيدر   header_use_brand_colors استخدام ألوان هوية المتجر   header_bg_color لون خلفية الهيدر   header_text_color لون نصوص وأيقونات الهيدر   header_border_color لون حدود وفواصل الهيدر   header_accent_bg_color لون شريط الإعلان والشارة   static-chic-header-announcement  إعدادات شريط الإعلان  header_show_announcement تفعيل شريط الإعلان المتحرك   header_announcement_items رسائل شريط الإعلان   header_announcement_items.text نص الرسالة   header_announcement_items.link_label نص الرابط (اختياري)   header_announcement_items.url رابط الانتقال (اختياري)   header_announcement_items.show_icon إظهار أيقونة الوسم   static-chic-header-utility  إعدادات الشريط العلوي والمحددات  header_show_utility_bar إظهار الشريط العلوي المساند (Utility Bar)   header_show_language إظهار محدد اللغة   header_show_currency إظهار محدد العملة   header_show_region إظهار محدد الدولة / المنطقة   header_region_label عنوان قائمة الدولة / المنطقة   header_regions قائمة الدول / المناطق   header_regions.name اسم الدولة / المنطقة   header_regions.code الرمز المختصر (مثال: SA, EG)   header_regions.url رابط المتجر الإقليمي (اختياري)   important_links عرض روابط الشريط العلوي السريعة   header_utility_links روابط الشريط العلوي   header_utility_links.label نص الرابط   header_utility_links.url عنوان الرابط   static-chic-header-megamenu  إعدادات القائمة الرئيسية والميجا منيو  header_show_nav_links إظهار روابط القائمة الرئيسية   enable_more_menu عرض القائمة الرئيسية في سطر واحد مع «المزيد»   header_show_category_avatars إظهار صور التصنيفات (Avatar) في القوائم المنسدلة والموبايل   header_mega_show_promo إظهار البطاقة الترويجية داخل الميجا منيو   header_mega_promo_image الصورة الترويجية للميجا منيو   header_mega_promo_title عنوان البطاقة الترويجية   header_mega_promo_link_label نص رابط البطاقة الترويجية   header_mega_promo_url رابط البطاقة الترويجية   static-chic-header-actions  إعدادات البحث وأيقونات الإجراءات  header_show_search إظهار البحث في الهيدر   header_search_style نمط زر البحث   أيقونة (Icon) حقل بحث ظاهر (Field) header_show_account إظهار أيقونة الحساب   header_show_wishlist إظهار أيقونة المفضلة   header_show_cart إظهار أيقونة الحقيبة (السلة)   header_show_cart_count إظهار عداد المنتجات على أيقونة السلة  ",
+    "image": "",
+    "prompts": [
+      "header_mega_promo_image"
+    ]
+  },
+  {
+    "slug": "footer",
+    "path": "footer",
+    "ar": "إعدادات تذييل الصفحة",
+    "en": "Footer",
+    "category": 6,
+    "count": 24,
+    "flags": [
+      "3D"
+    ],
+    "intro": "رتّب الروابط والشبكات والنشرة البريدية والشهادات وكلمة العلامة التفاعلية.",
+    "advice": "قدّم سياسات الاستبدال والتواصل. أخفِ النشرة إلى أن تختبر استقبال الطلبات.",
+    "search": "static-chic-footer-brand  الهوية والشعار والمظهر  footer_tone مظهر تذييل الصفحة   داكن — افتراضي (CHIC Dark) فاتح (CHIC Light) footer_logo_type نوع شعار الفوتر   شعار المتجر الافتراضي شعار مخصص (صورة) شعار ثلاثي الأبعاد (3D .glb) footer_custom_logo صورة شعار الفوتر المخصص   footer_logo_glb_url رابط ملف الشعار ثلاثي الأبعاد (.glb)  رابط مباشر يبدأ بـ https لملف ‎.glb‎ (يدعم ملفات Draco و Meshopt المضغوطة، ويُفضّل أقل من 1 ميجابايت). يظهر شعار المتجر حتى يجهز النموذج. footer_show_store_name إظهار اسم المتجر بجانب الشعار   footer_show_description إظهار وصف المتجر   footer_show_apps إظهار أيقونات تطبيقات المتجر (Google Play / App Store)   static-chic-footer-menus  القوائم والروابط  footer_show_categories إظهار قائمة التصنيفات المميزة   footer_categories_title عنوان عمود التصنيفات   footer_categories التصنيفات المميزة (اتركه فارغًا لعرض أول 6 تصنيفات تلقائيًا)   footer_show_account إظهار عمود حسابي   static-chic-footer-contact  التواصل والشبكات الاجتماعية  footer_show_contacts إظهار وسائل التواصل   footer_contacts_style طريقة عرض وسائل التواصل   قائمة نصية مع الأيقونة أيقونات دائرية فقط footer_show_social إظهار أيقونات تابعنا على   static-chic-footer-newsletter  النشرة البريدية (تستخدم مفتاح Web3Forms العام)  footer_show_newsletter إظهار شريط الاشتراك في النشرة البريدية   footer_newsletter_title عنوان النشرة البريدية   footer_newsletter_desc وصف النشرة البريدية   footer_newsletter_placeholder النص الإرشادي لحقل البريد   footer_newsletter_btn نص زر الاشتراك   static-chic-footer-wordmark  كلمة المتجر التفاعلية والشهادات  footer_show_wordmark إظهار كلمة المتجر العملاقة المتحركة   footer_wordmark_effect تأثير التفاعل على كلمة المتجر (سطح المكتب)   ميتاليك + انزياح ناعم مع المؤشر (v1) دوران ثلاثي الأبعاد 3D + ميتاليك (v2) footer_wordmark_text نص كلمة المتجر التفاعلية (اتركه فارغًا لاستخدام اسم المتجر)   footer_show_trust إظهار شهادات التوثيق والرقم الضريبي   footer_show_back_to_top إظهار زر العودة للأعلى  ",
+    "image": "",
+    "prompts": [
+      "footer_custom_logo"
+    ]
+  },
+  {
+    "slug": "product-single",
+    "path": "product.single",
+    "ar": "خيارات صفحة المنتج",
+    "en": "Product details · PDP",
+    "category": 6,
+    "count": 38,
+    "flags": [],
+    "intro": "اضبط معرض الصور والخيارات والخصومات والمزايا والوصف وزر الإضافة الثابت.",
+    "advice": "قدّم المقاس للأحذية والسعة للعطور. لا تثبّت تفاصيل طويلة تحجب المعرض.",
+    "search": "static-label6  خيارات صفحة المنتج  product_show_breadcrumbs إظهار مسار التنقل في صفحة المنتج   enable_add_product_toast تفعيل إشعار الإضافة للسلة المحسن   sticky_add_to_cart تثبيت زر الإضافة والكمية أسفل شاشة الجوال   product_options_collapsible عرض خيارات المنتج في لوحة قابلة للطي   show_tags اظهار الوسوم   imageZoom تكبير الصور في سليدر صور المنتج   slider_background_size طريقة عرض الصور في سليدر صور المنتج   تغطية الصورة كامل المساحة مع المحافظة على أبعاد الصورة (Cover) اظهار الصورة كاملةً في المنتصف (Contain) static-pdp-gallery  تخطيط ومعرض صور المنتج  product_gallery_desktop نمط عرض صور المنتج (سطح المكتب)  اختر بين الشبكة التحريرية المتناوبة (صورتان ثم صورة كاملة) أو السلايدر الكلاسيكي بالصور المصغّرة شبكة تحريرية متناوبة (Editorial Grid) سلايدر كلاسيكي مع صور مصغّرة product_gallery_mobile نمط عرض صور المنتج (الجوال)  اختر طريقة عرض صور المنتج على شاشات الهواتف سلايدر أفقي بالتمرير شبكة تحريرية عمودية (Editorial Grid) product_gallery_sticky_details تثبيت عمود تفاصيل المنتج أثناء تمرير الصور (سطح المكتب)   product_gallery_show_indicator إظهار مؤشر التمرير الجانبي لمعرض الصور   product_gallery_show_badges إظهار الشارات (العرض / الخصم / نفاد الكمية) على صور المنتج   product_gallery_marquee_badge تحريك شارة العرض كشريط متحرك أعلى الصور   static-pdp-coupon  شريط كود الخصم والعرض أعلى التفاصيل  product_show_coupon_strip إظهار شريط كود الخصم القابل للنسخ أعلى تفاصيل المنتج   product_coupon_code كود الخصم  الكود الذي يُنسخ مباشرة عند ضغط العميل على زر النسخ product_coupon_badge شارة نسبة الخصم   product_coupon_text نص العرض بجانب الكود   static-pdp-details  عناصر عمود تفاصيل المنتج  product_show_promotion_badge إظهار العنوان الترويجي والسعرات الحرارية   product_show_category_brand إظهار اسم التصنيف والعلامة التجارية   product_show_actions إظهار أزرار المفضلة والمشاركة والمقارنة   product_show_subtitle إظهار العنوان الفرعي أسفل اسم المنتج   product_show_savings_badge إظهار نسبة الخصم ومبلغ التوفير   product_show_tax_note إظهار ملاحظة (السعر شامل الضريبة)   product_show_rating إظهار التقييم وعدد المراجعات   product_show_stock_sold إظهار الكمية المتبقية وعدد مرات الشراء   product_show_sku_barcode إظهار رمز المنتج (SKU) والباركود   product_show_branch_availability إظهار قسم توفر المنتج والاستلام من الفروع   product_show_installments إظهار خيارات التقسيط (تابي / تمارا)   static-pdp-highlights  مميزات الشراء والثقة في صفحة المنتج  product_show_highlights إظهار شريط مميزات الشراء أسفل أزرار الإضافة للسلة   product_highlights قائمة مميزات الشراء  تظهر أسفل زر الإضافة للسلة والإهداء لتعزيز ثقة العميل قبل إتمام الشراء product_highlights.icon_type نوع الأيقونة   أيقونة من سلة صورة / أيقونة مخصصة product_highlights.icon أيقونة سلة   product_highlights.icon_image صورة الأيقونة المخصصة   product_highlights.title عنوان الميزة   product_highlights.subtitle وصف مختصر (اختياري)   static-pdp-description  طريقة عرض وصف المنتج  product_description_mode نمط عرض وصف المنتج  اختر عرض الوصف كاملًا، أو داخل أكورديون مفتوح، أو تقسيمه تلقائيًا لأكورديونات بناءً على العناوين تقسيم الوصف تلقائيًا لأكورديونات حسب العناوين عرض الوصف الكامل داخل أكورديون مفتوح عرض الوصف الكامل مباشرة بدون طي product_description_split_tag مستوى العنوان المستخدم لتقسيم الأكورديونات  يُحوّل كل عنوان بهذا الوسم داخل وصف المنتج إلى رأس أكورديون للمحتوى الذي تحته العنوان الرئيسي (H1) العنوان الفرعي (H2) العنوان الثانوي (H3) product_description_open_first فتح أول قسم وصف تلقائيًا  ",
+    "image": "",
+    "prompts": [
+      "product_highlights.icon_image"
+    ]
+  },
+  {
+    "slug": "cart",
+    "path": "cart",
+    "ar": "خيارات صفحة السلة",
+    "en": "Cart",
+    "category": 6,
+    "count": 1,
+    "flags": [],
+    "intro": "تحكّم بفتح السلة الجانبية ليبقى المتسوق في سياق التصفح.",
+    "advice": "فعّلها للقطع المتكاملة، وجرّب صفحة السلة الكاملة عند الحاجة إلى مراجعة طلب معقد.",
+    "search": "static-cart-settings  السلة الجانبية  enable_side_cart تفعيل السلة الجانبية  ",
+    "image": "",
+    "prompts": []
+  },
+  {
+    "slug": "product-index",
+    "path": "product.index",
+    "ar": "إعدادات صفحة التصنيفات",
+    "en": "Categories",
+    "category": 6,
+    "count": 12,
+    "flags": [],
+    "intro": "اضبط وصف التصنيف والأقسام الفرعية والفلاتر وشريط الأدوات وأعمدة المنتجات.",
+    "advice": "افتح الفلاتر للكتالوج الواسع، وقلّل العناصر الثابتة مع قسم صغير.",
+    "search": "static-chic-product-index  إعدادات عرض صفحة التصنيفات  catalog_in_container وضع الصفحة داخل حاوية (Container)   product_index_show_breadcrumbs إظهار مسار التنقل (Breadcrumb)   catalog_show_description إظهار وصف التصنيف   catalog_show_count إظهار عدد المنتجات   catalog_sticky_toolbar تثبيت شريط الفلاتر والترتيب عند التمرير   catalog_default_filters_open فتح لوحة الفلاتر افتراضياً على سطح المكتب   catalog_show_view_toggle إظهار أيقونات التبديل بين الشبكة والقائمة   catalog_desktop_cols عدد أعمدة المنتجات على سطح المكتب   3 أعمدة (افتراضي مع الفلاتر) 4 أعمدة catalog_grid_gap المسافة بين بطاقات المنتجات والأقسام   2 بكسل 4 بكسل 6 بكسل 8 بكسل (افتراضي) static-chic-product-index-subcats  التصنيفات الفرعية  catalog_show_subcategories إظهار سلايدر التصنيفات الفرعية   catalog_subcat_max_cols أقصى عدد تصنيفات فرعية ظاهرة على سطح المكتب   4 تصنيفات 5 تصنيفات 6 تصنيفات 7 تصنيفات (الحد الأقصى) catalog_subcat_aspect أبعاد صور التصنيفات الفرعية   مربع (1:1) طولي (4:5) عرضي (4:3)",
+    "image": "",
+    "prompts": []
+  },
+  {
+    "slug": "page-single",
+    "path": "page-single",
+    "ar": "إعدادات الصفحات التعريفية",
+    "en": "Information pages",
+    "category": 6,
+    "count": 19,
+    "flags": [],
+    "intro": "اضبط عرض القراءة وفهرس العناوين وبطاقات الملخص وبانر المساعدة.",
+    "advice": "استخدم الفهرس لسياسة الشحن الطويلة وتجاوزه لصفحة تعريف مختصرة.",
+    "search": "static-chic-pages  إعدادات تخطيط الصفحات التعريفية  page_show_breadcrumbs إظهار مسار التنقل (Breadcrumb)   page_show_updated_date إظهار تاريخ آخر تحديث للصفحة   page_show_comments إظهار قسم التعليقات أسفل الصفحة   page_content_width عرض عمود المحتوى النصي   مضغوط (672px) متوازن (768px — افتراضي) واسع (896px) static-chic-pages-toc  شريط التنقل السريع للعناوين (TOC)  page_show_toc إظهار فهرس «في هذه الصفحة» الجانبي   page_toc_depth مستوى العناوين في شريط التنقل   العناوين الرئيسية والفرعية (H2 و H3) العناوين الرئيسية فقط (H2) static-chic-pages-highlights  بطاقات «باختصار» وبانر المساعدة  page_highlights_enabled إظهار بطاقات «باختصار»   page_highlights_title عنوان البطاقات   page_highlights بطاقات «باختصار»   page_highlights.icon الأيقونة   علامة صح استرجاع بطاقة سعر شحن طرد ساعة page_highlights.title العنوان   page_highlights.description الوصف   page_help_enabled إظهار بانر «عندك سؤال؟»   page_help_title عنوان البانر   page_help_description وصف البانر   page_help_primary_label نص الزر الأول   page_help_primary_link رابط الزر الأول   page_help_secondary_label نص الزر الثاني   page_help_secondary_link رابط الزر الثاني  ",
+    "image": "",
+    "prompts": []
+  },
+  {
+    "slug": "blog-index",
+    "path": "blog.index",
+    "ar": "إعدادات صفحة المدونة",
+    "en": "Blog & articles",
+    "category": 6,
+    "count": 19,
+    "flags": [],
+    "intro": "نظّم واجهة المقالات والمحتوى المميز والمقالات ذات الصلة ومؤشر القراءة.",
+    "advice": "فعّل المؤشر للمقالات الطويلة. تجنّب تكرار المقالات نفسها في أكثر من قائمة.",
+    "search": "static-chic-blog  إعدادات صفحة المدونة والمقالات  blog_show_featured_gallery إظهار معرض المقالات المميزة بالتمرير (3D Gallery)   blog_show_breadcrumbs إظهار مسار التنقل (Breadcrumb)   blog_show_popular إظهار قسم الأكثر قراءة   blog_show_related إظهار المقالات المشابهة أسفل المقال   blog_show_excerpt إظهار مقتطف المقال داخل البطاقات   blog_show_tags إظهار الوسوم داخل بطاقات المقالات   blog_show_author_date إظهار اسم الكاتب وتاريخ النشر   blog_show_stats إظهار عداد الإعجابات والتعليقات في البطاقات   blog_show_share_button إظهار زر مشاركة المقال   blog_show_reading_progress إظهار شريط تقدم القراءة أعلى صفحة المقال   blog_enable_animations تفعيل حركات الظهور والبارالاكس في المدونة   static-chic-blog-layout  التخطيط والشبكة  blog_grid_columns عدد أعمدة المقالات في سطح المكتب   عمودان (عرض تحريري واسع) 3 أعمدة (متوازن) 4 أعمدة (افتراضي) blog_card_aspect_ratio نسبة أبعاد صور بطاقات المقالات   إيديتوريال طولي 7:10 (افتراضي) طولي كلاسيكي (4:5) مربع (1:1) أفقي (4:3) blog_featured_count عدد المقالات في المعرض ثلاثي الأبعاد   3 مقالات 4 مقالات (افتراضي) 5 مقالات 6 مقالات blog_popular_count عدد مقالات قسم الأكثر قراءة   مقالان 3 مقالات 4 مقالات (افتراضي) static-chic-blog-copy  العناوين والوصف  blog_hero_eyebrow العنوان الفرعي العلوي   blog_hero_title_line1 العنوان الرئيسي — السطر الأول   blog_hero_title_line2 العنوان الرئيسي — السطر الثاني (الهادئ)   blog_hero_description وصف المدونة  ",
+    "image": "",
+    "prompts": []
+  },
+  {
+    "slug": "product-offers",
+    "path": "product.offers",
+    "ar": "إعدادات صفحة التخفيضات",
+    "en": "Offers",
+    "category": 6,
+    "count": 22,
+    "flags": [
+      "فيديو"
+    ],
+    "intro": "اعرض التخفيضات مع شرائح الخصم والفرز وبانر الحملة أو شريط الصور.",
+    "advice": "اعرض العروض الفعالة فقط. استخدم غلاف جوال مستقل ولا تكرر كوبونًا منتهيًا.",
+    "search": "static-chic-offers-controls  إعدادات صفحة التخفيضات  offers_show_breadcrumbs إظهار مسار التنقل (Breadcrumb)   offers_show_count إظهار عدد المنتجات المخفضة   offers_show_discount_tags إظهار شرائح تصفية نسب الخصم   offers_show_sort_bar إظهار شريط الترتيب   offers_desktop_cols عدد أعمدة المنتجات على سطح المكتب   3 أعمدة 4 أعمدة static-chic-offers-content  العنوان والوصف  offers_custom_title عنوان صفحة العروض   offers_description وصف صفحة العروض   static-chic-offers-banner  بانر صفحة العروض  offers_show_banner إظهار بانر أعلى صفحة العروض   offers_banner_style نمط بانر صفحة العروض   البانر الكلاسيكي (صورة أو فيديو) تفاعلي — حروف تنتفخ مع المؤشر (الفكرة ٢) تفاعلي — شريط متحرك على مسار مع صور (الفكرة ٣) offers_banner_eyebrow النص العلوي الصغير للبانر التفاعلي   offers_banner_bulge_text نص الحروف الكبيرة المنتفخة   offers_banner_ribbon_text عناصر نص الشريط المتحرك (سطر لكل عنصر)  اكتب كل عبارة في سطر مستقل، وسيتم فصلها بنقطة تلقائيًا وتمريرها على المسار المنحني. offers_banner_cta_label نص زر البانر التفاعلي   offers_banner_ribbon_img_1 صورة الشريط الأولى   offers_banner_ribbon_img_2 صورة الشريط الثانية   offers_banner_ribbon_img_3 صورة الشريط الثالثة   offers_banner_height ارتفاع البانر   مضغوط (220px) متوازن (280px — افتراضي) عالي (360px) offers_banner_media_type نوع وسائط البانر   صورة رابط فيديو offers_banner_image صورة البانر (سطح المكتب)   offers_banner_mobile_image صورة البانر للجوال (اختياري)   offers_banner_video_url رابط فيديو البانر (.mp4)   offers_banner_link رابط البانر (اختياري)  ",
+    "image": "",
+    "prompts": [
+      "offers_banner_ribbon_img_1",
+      "offers_banner_ribbon_img_2",
+      "offers_banner_ribbon_img_3",
+      "offers_banner_image",
+      "offers_banner_mobile_image"
+    ]
+  },
+  {
+    "slug": "brand-index",
+    "path": "brand.index",
+    "ar": "إعدادات صفحة البراندات",
+    "en": "Brands",
+    "category": 6,
+    "count": 13,
+    "flags": [],
+    "intro": "خصّص البحث والفهرس وشبكة الماركات وصفحة الماركة الواحدة.",
+    "advice": "أظهر الأسماء إذا تشابهت الشعارات، وأخفِ الفهرس إذا كانت الماركات قليلة.",
+    "search": "static-chic-brands  إعدادات صفحة البراندات  brand_in_container وضع الصفحة داخل حاوية (Container)   brand_show_breadcrumbs إظهار مسار التنقل (Breadcrumb)   brand_show_count إظهار إجمالي عدد البراندات   brand_show_search إظهار شريط البحث عن براند   brand_show_ruler إظهار مسطرة التصفية الأبجدية التفاعلية   brand_show_name_below إظهار اسم البراند أسفل الشعار   brand_desktop_cols عدد الأعمدة على سطح المكتب   4 أعمدة 5 أعمدة 6 أعمدة (افتراضي) static-chic-brands-content  العنوان والبحث  brand_custom_title عنوان صفحة البراندات   brand_search_placeholder نص حقل البحث التوضيحي   static-chic-brand-single  إعدادات صفحة البراند الواحد  brand_single_show_banner إظهار صورة الغلاف أعلى صفحة البراند   brand_single_show_description إظهار وصف البراند   brand_single_show_count إظهار عدد منتجات البراند   brand_single_desktop_cols عدد أعمدة المنتجات في صفحة البراند   3 أعمدة 4 أعمدة (افتراضي)",
+    "image": "",
+    "prompts": []
+  }
+]

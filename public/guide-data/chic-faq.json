@@ -1,0 +1,692 @@
+{
+  "original": "https://cdn.files.salla.network/other/1516338577/5017fde4-fdc9-4b87-8878-20fa6116b959-original.png",
+  "fields": [
+    {
+      "id": "faq_hdr_ctrl",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "إعدادات المكون والتحكم"
+    },
+    {
+      "id": "in_container",
+      "type": "boolean",
+      "format": "switch",
+      "label": "عرض المكون داخل حدود الصفحة (Container)",
+      "value": false,
+      "selected": false,
+      "required": false
+    },
+    {
+      "id": "enable_motion",
+      "type": "boolean",
+      "format": "switch",
+      "label": "تفعيل حركات GSAP والانسيابية",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "section_spacing",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "المسافات الرأسية للقسم",
+      "icon": "sicon-expand",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "واسع (Spacious)",
+          "value": "spacious",
+          "key": "k38",
+          "icon": "sicon-arrow-expand"
+        }
+      ],
+      "options": [
+        {
+          "label": "بدون مسافة",
+          "value": "none",
+          "key": "k35",
+          "icon": "sicon-minus-circle"
+        },
+        {
+          "label": "مضغوط (Compact)",
+          "value": "compact",
+          "key": "k36",
+          "icon": "sicon-arrow-shrink"
+        },
+        {
+          "label": "متوازن (افتراضي)",
+          "value": "balanced",
+          "key": "k37",
+          "icon": "sicon-align-justify"
+        },
+        {
+          "label": "واسع (Spacious)",
+          "value": "spacious",
+          "key": "k38",
+          "icon": "sicon-arrow-expand"
+        }
+      ]
+    },
+    {
+      "id": "spacing_trim",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "إزالة مسافة طرف القسم",
+      "icon": "sicon-arrow-shrink",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "الإبقاء على المسافتين",
+          "value": "none",
+          "key": "k39",
+          "icon": "sicon-align-justify"
+        }
+      ],
+      "options": [
+        {
+          "label": "الإبقاء على المسافتين",
+          "value": "none",
+          "key": "k39",
+          "icon": "sicon-align-justify"
+        },
+        {
+          "label": "إزالة المسافة العلوية",
+          "value": "top",
+          "key": "k3a",
+          "icon": "sicon-arrow-up"
+        },
+        {
+          "label": "إزالة المسافة السفلية",
+          "value": "bottom",
+          "key": "k3b",
+          "icon": "sicon-arrow-down"
+        }
+      ]
+    },
+    {
+      "id": "show_divider",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "خط الفاصل الحدودي",
+      "icon": "sicon-format-border-color",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "بدون فاصل",
+          "value": "none",
+          "key": "k3c",
+          "icon": "sicon-minus-circle"
+        }
+      ],
+      "options": [
+        {
+          "label": "بدون فاصل",
+          "value": "none",
+          "key": "k3c",
+          "icon": "sicon-minus-circle"
+        },
+        {
+          "label": "فاصل علوي",
+          "value": "top",
+          "key": "k3d",
+          "icon": "sicon-add_row_before"
+        },
+        {
+          "label": "فاصل سفلي",
+          "value": "bottom",
+          "key": "k3e",
+          "icon": "sicon-add_row_after"
+        },
+        {
+          "label": "علوي وسفلي",
+          "value": "both",
+          "key": "k3f",
+          "icon": "sicon-align-justify"
+        }
+      ]
+    },
+    {
+      "id": "faq_hdr_design",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "التصميم وألوان الهوية"
+    },
+    {
+      "id": "show_category_tabs",
+      "type": "boolean",
+      "format": "switch",
+      "label": "تجميع الأسئلة حسب التصنيف في تبويبات",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "open_first_item",
+      "type": "boolean",
+      "format": "switch",
+      "label": "فتح أول سؤال تلقائياً عند تحميل الصفحة",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "allow_multiple_open",
+      "type": "boolean",
+      "format": "switch",
+      "label": "السماح بفتح أكثر من سؤال في نفس الوقت",
+      "value": false,
+      "selected": false,
+      "required": false
+    },
+    {
+      "id": "show_search",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "إظهار شريط البحث داخل الأسئلة",
+      "icon": "sicon-search",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "تلقائي (يظهر عند أكثر من 10 أسئلة)",
+          "value": "auto",
+          "key": "k3g",
+          "icon": "sicon-magic-wand"
+        }
+      ],
+      "options": [
+        {
+          "label": "تلقائي (يظهر عند أكثر من 10 أسئلة)",
+          "value": "auto",
+          "key": "k3g",
+          "icon": "sicon-magic-wand"
+        },
+        {
+          "label": "دائماً",
+          "value": "always",
+          "key": "k3h",
+          "icon": "sicon-grid"
+        },
+        {
+          "label": "مخفي",
+          "value": "never",
+          "key": "k3i",
+          "icon": "sicon-list"
+        }
+      ]
+    },
+    {
+      "id": "surface_tone",
+      "type": "items",
+      "format": "dropdown-list",
+      "label": "نغمة خلفية المكون",
+      "icon": "sicon-sun",
+      "source": "Manual",
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "خلفية المتجر الأساسية (فاتح)",
+          "value": "default",
+          "key": "k3j",
+          "icon": "sicon-sun"
+        }
+      ],
+      "options": [
+        {
+          "label": "خلفية المتجر الأساسية (فاتح)",
+          "value": "default",
+          "key": "k3j",
+          "icon": "sicon-sun"
+        },
+        {
+          "label": "خلفية ثانوية هادئة (رمادي ناعم)",
+          "value": "subtle",
+          "key": "k3k",
+          "icon": "sicon-cloud"
+        },
+        {
+          "label": "خلفية معكوسة داكنة",
+          "value": "inverse",
+          "key": "k3l",
+          "icon": "sicon-moon"
+        }
+      ]
+    },
+    {
+      "id": "use_brand_colors",
+      "type": "boolean",
+      "format": "switch",
+      "label": "استخدام ألوان هوية المتجر",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "section_bg",
+      "type": "string",
+      "format": "color",
+      "inputType": "color",
+      "label": "لون خلفية القسم المخصص",
+      "icon": "sicon-page",
+      "value": "#FFFFFF",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_card_bg",
+      "type": "string",
+      "format": "color",
+      "inputType": "color",
+      "label": "لون خلفية البطاقات / الصناديق الثانوية",
+      "icon": "sicon-fabric-swatch",
+      "value": "#F3F3F3",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_text_color",
+      "type": "string",
+      "format": "color",
+      "inputType": "color",
+      "label": "لون النصوص الأساسية",
+      "icon": "sicon-format-text-color",
+      "value": "#000000",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_muted_text_color",
+      "type": "string",
+      "format": "color",
+      "inputType": "color",
+      "label": "لون النصوص الثانوية والوصف",
+      "icon": "sicon-format-text",
+      "value": "#6B6B6B",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_btn_bg",
+      "type": "string",
+      "format": "color",
+      "inputType": "color",
+      "label": "لون خلفية الزر الرئيسي",
+      "icon": "sicon-box",
+      "value": "#000000",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_btn_label",
+      "type": "string",
+      "format": "color",
+      "inputType": "color",
+      "label": "لون نص الزر الرئيسي",
+      "icon": "sicon-typography",
+      "value": "#FFFFFF",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "faq_hdr_text",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "عنوان القسم وبطاقة المساعدة"
+    },
+    {
+      "id": "show_help_card",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار بطاقة \"لم تجد إجابتك؟\"",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "help_cta_url",
+      "type": "items",
+      "format": "variable-list",
+      "inputType": "url",
+      "label": "رابط زر التواصل",
+      "icon": "sicon-link",
+      "maxLength": 1500,
+      "searchable": true,
+      "source": "custom",
+      "sources": [
+        {
+          "label": "منتج",
+          "key": "products",
+          "value": "products"
+        },
+        {
+          "label": "تصنيف",
+          "key": "categories",
+          "value": "categories"
+        },
+        {
+          "label": "ماركة تجارية",
+          "key": "brands",
+          "value": "brands"
+        },
+        {
+          "label": "صفحة تعريفية",
+          "key": "pages",
+          "value": "pages"
+        },
+        {
+          "label": "مقالة",
+          "key": "blog_articles",
+          "value": "blog_articles"
+        },
+        {
+          "label": "تصنيف ضمن المدونة",
+          "key": "blog_categories",
+          "value": "blog_categories"
+        },
+        {
+          "label": "التخفيضات",
+          "key": "offers_link",
+          "value": "offers_link"
+        },
+        {
+          "label": "الماركات التجارية",
+          "key": "brands_link",
+          "value": "brands_link"
+        },
+        {
+          "label": "المدونة",
+          "key": "blog_link",
+          "value": "blog_link"
+        },
+        {
+          "label": "رابط خارجي",
+          "key": "custom",
+          "value": "custom"
+        }
+      ],
+      "value": "",
+      "conditions": [
+        {
+          "id": "show_help_card",
+          "operation": "=",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "help_title",
+      "type": "string",
+      "format": "text",
+      "label": "عنوان بطاقة المساعدة",
+      "icon": "sicon-format-text-alt",
+      "multilanguage": true,
+      "maxLength": 60,
+      "value": "لم تجد إجابتك؟",
+      "conditions": [
+        {
+          "id": "show_help_card",
+          "operation": "=",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "help_description",
+      "type": "string",
+      "format": "text",
+      "label": "وصف بطاقة المساعدة",
+      "icon": "sicon-edit",
+      "multilanguage": true,
+      "maxLength": 140,
+      "value": "فريق خدمة العملاء جاهز لمساعدتك على مدار الأسبوع.",
+      "conditions": [
+        {
+          "id": "show_help_card",
+          "operation": "=",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "help_cta_label",
+      "type": "string",
+      "format": "text",
+      "label": "نص زر التواصل",
+      "icon": "sicon-tag",
+      "multilanguage": true,
+      "maxLength": 40,
+      "value": "تواصل معنا",
+      "conditions": [
+        {
+          "id": "show_help_card",
+          "operation": "=",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "eyebrow",
+      "type": "string",
+      "format": "text",
+      "label": "العنوان التمهيدي الصغير",
+      "icon": "sicon-info",
+      "multilanguage": true,
+      "maxLength": 40,
+      "value": "الدعم"
+    },
+    {
+      "id": "title",
+      "type": "string",
+      "format": "text",
+      "label": "العنوان الرئيسي",
+      "icon": "sicon-format-bold",
+      "multilanguage": true,
+      "maxLength": 80,
+      "value": "الأسئلة الشائعة"
+    },
+    {
+      "id": "subtitle",
+      "type": "string",
+      "format": "text",
+      "label": "النص الوصفي",
+      "icon": "sicon-type-square",
+      "multilanguage": true,
+      "maxLength": 180,
+      "value": "إجابات سريعة عن الطلب والشحن والاسترجاع والمقاسات."
+    },
+    {
+      "id": "faq_hdr_items",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "الأسئلة والأجوبة"
+    },
+    {
+      "id": "faq_items",
+      "type": "collection",
+      "format": "collection",
+      "icon": "sicon-chat-bubbles",
+      "label": "قائمة الأسئلة الشائعة",
+      "description": "اكتب نفس اسم التصنيف للأسئلة المتشابهة لتجميعها تلقائياً في تبويب واحد.",
+      "item_label": "سؤال",
+      "minLength": 1,
+      "maxLength": 30,
+      "value": [
+        {
+          "category": "الطلب والدفع",
+          "question": "كيف أتابع طلبي في متجر CHIC؟",
+          "answer": "بعد شحن الطلب تصلك رسالة برقم التتبع الفوري، ويمكنك متابعة حالته لحظة بلحظة من صفحة تتبع الطلب أو حسابك في CHIC."
+        },
+        {
+          "category": "الطلب والدفع",
+          "question": "ما هي طرق الدفع المتاحة في المتجر؟",
+          "answer": "ندعم مدى، أبل باي، فيزا وماستركارد، بالإضافة إلى خيارات الدفع المرن على دفعات عبر تمارا وتابي بدون رسوم إضافية."
+        },
+        {
+          "category": "الطلب والدفع",
+          "question": "هل يمكنني تعديل أو إلغاء الطلب بعد إتمامه؟",
+          "answer": "يمكن تعديل المقاس أو إلغاء الطلب خلال ساعتين من تأكيده قبل دخول مرحلة التجهيز بالتواصل المباشر مع خدمة عملاء CHIC."
+        },
+        {
+          "category": "الطلب والدفع",
+          "question": "هل تصدر فاتورة ضريبية إلكترونية مع الطلب؟",
+          "answer": "نعم، تصلك فاتورة ضريبية إلكترونية مفصّلة على بريدك الإلكتروني فور إتمام الدفع ويمكنك تحميلها من صفحة طلباتك."
+        },
+        {
+          "category": "الطلب والدفع",
+          "question": "هل تتوفر ميزة الإهداء وتغليف الاستوديو الخاص بـ CHIC؟",
+          "answer": "تصل جميع إصدارات CHIC داخل صندوق الاستوديو المونوكروم الأنيق، ويمكنك إضافة رسالة إهداء مجانية من صفحة السلة."
+        },
+        {
+          "category": "الشحن والتوصيل",
+          "question": "كم تستغرق مدة التوصيل لطلبات CHIC؟",
+          "answer": "التوصيل داخل المملكة يستغرق 2 إلى 4 أيام عمل (ويوم واحد في الرياض وجدة للطلبات السريعة)، ولباقي دول الخليج 4 إلى 6 أيام عمل."
+        },
+        {
+          "category": "الشحن والتوصيل",
+          "question": "متى أحصل على شحن مجاني؟",
+          "answer": "الشحن مجاني تلقائياً للطلبات التي تتجاوز 299 ريال داخل المملكة دون الحاجة لإدخال كود خصم."
+        },
+        {
+          "category": "الشحن والتوصيل",
+          "question": "ما هي شركات الشحن المعتمدة لدى CHIC؟",
+          "answer": "نتعاون مع أرامكس وسمسا وDHL لضمان سرعة التوصيل وسلامة القطع حتى باب منزلك."
+        },
+        {
+          "category": "الشحن والتوصيل",
+          "question": "هل تشحنون إلى جميع دول الخليج والعالم؟",
+          "answer": "نعم، نوفر الشحن المباشر إلى كافة دول مجلس التعاون الخليجي وأبرز المدن العالمية مع وضوح الرسوم قبل الدفع."
+        },
+        {
+          "category": "الشحن والتوصيل",
+          "question": "كيف أحفظ أو أغيّر عنوان التوصيل بعد الشحن؟",
+          "answer": "بإمكانك تنسيق تغيير موعد أو موقع التسليم عبر رابط شركة الشحن المرسل إلى جوالك أو عبر دعم CHIC الفوري."
+        },
+        {
+          "category": "الاسترجاع والاستبدال",
+          "question": "هل يمكنني استبدال المقاس مجاناً في CHIC؟",
+          "answer": "نعم، نوفر استبدال المقاس مجاناً خلال 14 يوماً من استلام الطلب بشرط بقاء القطعة غير مستخدمة وبملصقاتها الأصلية."
+        },
+        {
+          "category": "الاسترجاع والاستبدال",
+          "question": "ما هي شروط الاسترجاع الكامل؟",
+          "answer": "يمكنك إرجاع أي قطعة خلال 7 إلى 14 يوماً في عبوتها الأصلية، ويتم جدولة مندوب استلام من باب منزلك بسهولة."
+        },
+        {
+          "category": "الاسترجاع والاستبدال",
+          "question": "كم يستغرق استرداد المبلغ بعد الإرجاع؟",
+          "answer": "بعد فحص القطعة في مستودع CHIC يتم تحويل المبلغ خلال 3 إلى 5 أيام عمل إلى نفس وسيلة الدفع المستخدمة."
+        },
+        {
+          "category": "الاسترجاع والاستبدال",
+          "question": "ماذا أفعل إذا وصلتني قطعة بها عيب مصنعي؟",
+          "answer": "نضمن جودة كل قطعة؛ إذا وصلك مقاس خاطئ أو أي عيب مصنعي تواصل معنا خلال 48 ساعة لنرسل لك البديل الفوري مجاناً."
+        },
+        {
+          "category": "الاسترجاع والاستبدال",
+          "question": "هل يمكن استبدال أو إرجاع قطع العروض والتخفيضات؟",
+          "answer": "تخضع قطع العروض الموسمية للاستبدال بالمقاس نفسه أو تحويل القيمة إلى رصيد محفظة داخل المتجر خلال 7 أيام."
+        },
+        {
+          "category": "المقاسات والعناية",
+          "question": "كيف أختار المقاس المناسب في قصّات CHIC؟",
+          "answer": "قصّات CHIC مصمّمة بطابع مريح معاصر (Relaxed & Oversized). إن كنت تفضل مظهرًا أكثر تحديداً اختر مقاساً أصغر درجة واحدة."
+        },
+        {
+          "category": "المقاسات والعناية",
+          "question": "ما نوع الأقمشة المستخدمة في التشكيلات؟",
+          "answer": "نعتمد على القطن الثقيل عالي الكثافة (420 GSM) والأنسجة التقنية المقاومة للتجعد لتحافظ القطع على قوامها لسنوات."
+        },
+        {
+          "category": "المقاسات والعناية",
+          "question": "كيف أعتني بقطع CHIC عند الغسيل؟",
+          "answer": "يُنصح بالغسيل على البارد مع قلب القطعة للداخل وتجفيفها بالهواء بعيداً عن المجفف الحراري للحفاظ على ثبات اللون والقصة."
+        },
+        {
+          "category": "المقاسات والعناية",
+          "question": "هل تتوفر القطع بنظام المقاسات الموحدة (Unisex)؟",
+          "answer": "نعم، معظم إصدارات الستريت وير في CHIC مصممة بتناسب للجنسين مع توضيح قياس الصدر والطول بالسنتيمتر في كل منتج."
+        },
+        {
+          "category": "المقاسات والعناية",
+          "question": "هل تتجدد القطع المباعة بالكامل (Sold Out Drops)؟",
+          "answer": "القطع الأساسية (Core Essentials) تتجدد دورياً، بينما الإصدارات الموسمية محدودة العدد ويمكنك تفعيل إشعار التوفر على بطاقة المنتج."
+        }
+      ],
+      "fields": [
+        {
+          "id": "faq_items.category",
+          "type": "string",
+          "format": "text",
+          "icon": "sicon-clothes-tag",
+          "label": "التصنيف / التبويب",
+          "multilanguage": true,
+          "maxLength": 40,
+          "value": "الطلب والدفع"
+        },
+        {
+          "id": "faq_items.question",
+          "type": "string",
+          "format": "text",
+          "icon": "sicon-pause",
+          "label": "نص السؤال",
+          "multilanguage": true,
+          "maxLength": 200,
+          "value": "كيف أتابع طلبي؟"
+        },
+        {
+          "id": "faq_items.answer",
+          "type": "string",
+          "format": "textarea",
+          "icon": "sicon-paragraph",
+          "label": "الإجابة",
+          "multilanguage": true,
+          "maxLength": 1500,
+          "value": "بعد شحن الطلب تصلك رسالة برقم التتبع، ويمكنك متابعة حالته من صفحة تتبع الطلب أو من حسابك في أي وقت."
+        }
+      ]
+    }
+  ],
+  "media": []
+}

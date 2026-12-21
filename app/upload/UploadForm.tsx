@@ -19,8 +19,8 @@ function Result({ url, reset }: { url: string; reset: () => void }) {
   }
   return (
     <div className={styles.panel} role="status">
-      <h2 className="flex items-center gap-3"><Check className="text-teal-300" />تم رفع الملف</h2>
-      <p className="mb-6 text-slate-300">انسخ الرابط المباشر والصقه في حقل الرابط على سلة.</p>
+      <h2 className="flex items-center gap-3"><Check className="success" />تم رفع الملف</h2>
+      <p className="mb-6 muted">انسخ الرابط المباشر والصقه في حقل الرابط على سلة.</p>
       <label className="text-sm" htmlFor="github">رابط GitHub المباشر</label>
       <div className={styles.field}>
         <Link2 size={18} />
@@ -28,7 +28,7 @@ function Result({ url, reset }: { url: string; reset: () => void }) {
         <button type="button" aria-label="نسخ رابط GitHub المباشر" onClick={copy}><Copy size={19} /></button>
       </div>
       {message && <p>{message}</p>}
-      <a className="mt-5 inline-flex items-center gap-2 text-cyan-200" href={url} target="_blank" rel="noopener noreferrer">فتح الملف <ArrowUpLeft size={17}/></a>
+      <a className="mt-5 inline-flex items-center gap-2 underline" href={url} target="_blank" rel="noopener noreferrer">فتح الملف <ArrowUpLeft size={17}/></a>
       <button className={styles.action} onClick={reset}>رفع ملف آخر</button>
     </div>
   );
@@ -122,7 +122,7 @@ export default function UploadForm() {
         <span>{file ? (file.size / 1048576).toFixed(2) + ' MB' : 'أو اختر ملفًا من جهازك'}</span>
         <small>{file ? 'اضغط لتغيير الملف' : 'حتى 25 ميجابايت للملف الواحد'}</small>
       </button>
-      <details className="text-sm text-slate-300 my-4">
+      <details className="text-sm muted my-4">
         <summary className="cursor-pointer">الصيغ المدعومة</summary>
         <p dir="ltr" className="text-right mt-2">{Object.keys(formats).join(' · ').toUpperCase()}</p>
         <p>ملف SVG ثابت حتى 2 ميجابايت، وGLB بإصدار 2 مع موارده المضمّنة.</p>
@@ -133,8 +133,8 @@ export default function UploadForm() {
         <input id="code" autoComplete="off" type="password" required disabled={busy} value={code}
           placeholder="أدخل الكود الذي استلمته من الدعم" onChange={e => setCode(e.target.value)} />
       </div>
-      <p className="flex gap-2 text-sm text-slate-300 mt-4"><Globe2 size={17} className="shrink-0 mt-0.5"/>الملفات تُنشر علنًا على GitHub. لا ترفع ملفات خاصة.</p>
-      {error && <p role="alert" className="mt-3 text-rose-300">{error}</p>}
+      <p className="flex gap-2 text-sm muted mt-4"><Globe2 size={17} className="shrink-0 mt-0.5"/>الملفات تُنشر علنًا على GitHub. لا ترفع ملفات خاصة.</p>
+      {error && <p role="alert" className="mt-3 error">{error}</p>}
       <button className={styles.action} disabled={!file || !code.trim() || busy} aria-live="polite">
         {busy ? progress === 100 ? 'جارٍ الحفظ في GitHub…' : 'جارٍ الرفع ' + progress + '%' : <>رفع الملف والحصول على الرابط <ArrowUpLeft size={20}/></>}
       </button>

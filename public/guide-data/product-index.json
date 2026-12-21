@@ -1,0 +1,294 @@
+{
+  "original": "",
+  "fields": [
+    {
+      "id": "static-chic-product-index",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "إعدادات عرض صفحة التصنيفات",
+      "groups": [
+        "product.index"
+      ]
+    },
+    {
+      "id": "catalog_in_container",
+      "type": "boolean",
+      "format": "switch",
+      "label": "وضع الصفحة داخل حاوية (Container)",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.index"
+      ]
+    },
+    {
+      "id": "product_index_show_breadcrumbs",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار مسار التنقل (Breadcrumb)",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.index"
+      ]
+    },
+    {
+      "id": "catalog_show_description",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار وصف التصنيف",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.index"
+      ]
+    },
+    {
+      "id": "catalog_show_count",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار عدد المنتجات",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.index"
+      ]
+    },
+    {
+      "id": "catalog_sticky_toolbar",
+      "type": "boolean",
+      "format": "switch",
+      "label": "تثبيت شريط الفلاتر والترتيب عند التمرير",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.index"
+      ]
+    },
+    {
+      "id": "catalog_default_filters_open",
+      "type": "boolean",
+      "format": "switch",
+      "label": "فتح لوحة الفلاتر افتراضياً على سطح المكتب",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.index"
+      ]
+    },
+    {
+      "id": "catalog_show_view_toggle",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار أيقونات التبديل بين الشبكة والقائمة",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.index"
+      ]
+    },
+    {
+      "id": "catalog_desktop_cols",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-grid",
+      "label": "عدد أعمدة المنتجات على سطح المكتب",
+      "source": "Manual",
+      "multichoice": false,
+      "selected": [
+        {
+          "label": "3 أعمدة (افتراضي مع الفلاتر)",
+          "value": "3",
+          "key": "kw",
+          "icon": "sicon-minus-square"
+        }
+      ],
+      "options": [
+        {
+          "label": "3 أعمدة (افتراضي مع الفلاتر)",
+          "value": "3",
+          "key": "kw",
+          "icon": "sicon-minus-square"
+        },
+        {
+          "label": "4 أعمدة",
+          "value": "4",
+          "key": "kx",
+          "icon": "sicon-layout-grid"
+        }
+      ],
+      "groups": [
+        "product.index"
+      ]
+    },
+    {
+      "id": "catalog_grid_gap",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-expand",
+      "label": "المسافة بين بطاقات المنتجات والأقسام",
+      "source": "Manual",
+      "multichoice": false,
+      "selected": [
+        {
+          "label": "8 بكسل (افتراضي)",
+          "value": "8",
+          "key": "k11",
+          "icon": "sicon-grid"
+        }
+      ],
+      "options": [
+        {
+          "label": "2 بكسل",
+          "value": "2",
+          "key": "ky",
+          "icon": "sicon-minus-square"
+        },
+        {
+          "label": "4 بكسل",
+          "value": "4",
+          "key": "kz",
+          "icon": "sicon-layout-grid"
+        },
+        {
+          "label": "6 بكسل",
+          "value": "6",
+          "key": "k10",
+          "icon": "sicon-three-square"
+        },
+        {
+          "label": "8 بكسل (افتراضي)",
+          "value": "8",
+          "key": "k11",
+          "icon": "sicon-grid"
+        }
+      ],
+      "groups": [
+        "product.index"
+      ]
+    },
+    {
+      "id": "static-chic-product-index-subcats",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "التصنيفات الفرعية",
+      "groups": [
+        "product.index"
+      ]
+    },
+    {
+      "id": "catalog_show_subcategories",
+      "type": "boolean",
+      "format": "switch",
+      "label": "إظهار سلايدر التصنيفات الفرعية",
+      "value": true,
+      "selected": true,
+      "groups": [
+        "product.index"
+      ]
+    },
+    {
+      "id": "catalog_subcat_max_cols",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-list",
+      "label": "أقصى عدد تصنيفات فرعية ظاهرة على سطح المكتب",
+      "source": "Manual",
+      "multichoice": false,
+      "selected": [
+        {
+          "label": "7 تصنيفات (الحد الأقصى)",
+          "value": "7",
+          "key": "k15",
+          "icon": "sicon-grid"
+        }
+      ],
+      "options": [
+        {
+          "label": "4 تصنيفات",
+          "value": "4",
+          "key": "k12",
+          "icon": "sicon-minus-square"
+        },
+        {
+          "label": "5 تصنيفات",
+          "value": "5",
+          "key": "k13",
+          "icon": "sicon-layout-grid"
+        },
+        {
+          "label": "6 تصنيفات",
+          "value": "6",
+          "key": "k14",
+          "icon": "sicon-three-square"
+        },
+        {
+          "label": "7 تصنيفات (الحد الأقصى)",
+          "value": "7",
+          "key": "k15",
+          "icon": "sicon-grid"
+        }
+      ],
+      "conditions": [
+        {
+          "id": "catalog_show_subcategories",
+          "operation": "=",
+          "value": true
+        }
+      ],
+      "groups": [
+        "product.index"
+      ]
+    },
+    {
+      "id": "catalog_subcat_aspect",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-image",
+      "label": "أبعاد صور التصنيفات الفرعية",
+      "source": "Manual",
+      "multichoice": false,
+      "selected": [
+        {
+          "label": "مربع (1:1)",
+          "value": "1/1",
+          "key": "k16",
+          "icon": "sicon-layout-grid"
+        }
+      ],
+      "options": [
+        {
+          "label": "مربع (1:1)",
+          "value": "1/1",
+          "key": "k16",
+          "icon": "sicon-layout-grid"
+        },
+        {
+          "label": "طولي (4:5)",
+          "value": "4/5",
+          "key": "k17",
+          "icon": "sicon-iphone"
+        },
+        {
+          "label": "عرضي (4:3)",
+          "value": "4/3",
+          "key": "k18",
+          "icon": "sicon-cellphone-landscape"
+        }
+      ],
+      "conditions": [
+        {
+          "id": "catalog_show_subcategories",
+          "operation": "=",
+          "value": true
+        }
+      ],
+      "groups": [
+        "product.index"
+      ]
+    }
+  ],
+  "media": []
+}

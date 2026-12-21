@@ -1,0 +1,889 @@
+{
+  "original": "https://cdn.files.salla.network/other/1516338577/f17a452b-702e-4fef-80b1-3e29d20a5de5-original.png",
+  "fields": [
+    {
+      "id": "dl_hdr_settings",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "إعدادات المكون والتحكم"
+    },
+    {
+      "id": "in_container",
+      "type": "boolean",
+      "format": "switch",
+      "icon": "sicon-window-layout",
+      "label": "عرض داخل حاوية الصفحة (Container)",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "enable_motion",
+      "type": "boolean",
+      "format": "switch",
+      "icon": "sicon-magic-wand",
+      "label": "تفعيل حركة دوران الحلقة والانقلاب ثلاثي الأبعاد",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "show_countdown",
+      "type": "boolean",
+      "format": "switch",
+      "icon": "sicon-timer",
+      "label": "إظهار العداد التنازلي للعرض",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "show_coupon_box",
+      "type": "boolean",
+      "format": "switch",
+      "icon": "sicon-percentage",
+      "label": "إظهار صندوق كود الخصم القابل للنسخ",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "show_highlights",
+      "type": "boolean",
+      "format": "switch",
+      "icon": "sicon-list-check",
+      "label": "إظهار بطاقات مميزات العرض الإضافية",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "show_secondary_cta",
+      "type": "boolean",
+      "format": "switch",
+      "icon": "sicon-link1",
+      "label": "إظهار زر إجراء ثانوي بجانب الزر الرئيسي",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "show_stage_pill",
+      "type": "boolean",
+      "format": "switch",
+      "icon": "sicon-tag",
+      "label": "إظهار شارة تبديل العرض التفاعلية على الصورة",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "show_stage_hint",
+      "type": "boolean",
+      "format": "switch",
+      "icon": "sicon-eye",
+      "label": "إظهار تلميح السحب أسفل الصورة",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "stage_position",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-align-left",
+      "label": "موضع منصة الحلقة التفاعلية (سطح المكتب)",
+      "source": "Manual",
+      "required": false,
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "النص أولاً ثم الصورة والحلقة (افتراضي)",
+          "value": "end",
+          "key": "kt4",
+          "icon": "sicon-align-left"
+        }
+      ],
+      "options": [
+        {
+          "label": "النص أولاً ثم الصورة والحلقة (افتراضي)",
+          "value": "end",
+          "key": "kt4",
+          "icon": "sicon-align-left"
+        },
+        {
+          "label": "الصورة والحلقة أولاً ثم النص",
+          "value": "start",
+          "key": "kt5",
+          "icon": "sicon-align-right"
+        }
+      ]
+    },
+    {
+      "id": "stage_aspect",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-frame-portrait",
+      "label": "نسبة أبعاد صورة المنصة",
+      "source": "Manual",
+      "required": false,
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "إيديتوريال طولي 2:3 (افتراضي)",
+          "value": "editorial",
+          "key": "kt6",
+          "icon": "sicon-frame-portrait"
+        }
+      ],
+      "options": [
+        {
+          "label": "إيديتوريال طولي 2:3 (افتراضي)",
+          "value": "editorial",
+          "key": "kt6",
+          "icon": "sicon-frame-portrait"
+        },
+        {
+          "label": "طولي كلاسيكي (4:5)",
+          "value": "portrait",
+          "key": "kt7",
+          "icon": "sicon-iphone"
+        },
+        {
+          "label": "مربع (1:1)",
+          "value": "square",
+          "key": "kt8",
+          "icon": "sicon-layout-grid"
+        }
+      ]
+    },
+    {
+      "id": "ring_speed",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-d-rotate",
+      "label": "سرعة دوران حلقة LED",
+      "source": "Manual",
+      "required": false,
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "متوسطة متوازنة (افتراضي)",
+          "value": "medium",
+          "key": "kw2",
+          "icon": "sicon-dashboard-low"
+        }
+      ],
+      "options": [
+        {
+          "label": "هادئة بطيئة",
+          "value": "slow",
+          "key": "kw1",
+          "icon": "sicon-clock"
+        },
+        {
+          "label": "متوسطة متوازنة (افتراضي)",
+          "value": "medium",
+          "key": "kw2",
+          "icon": "sicon-dashboard-low"
+        },
+        {
+          "label": "سريعة ديناميكية",
+          "value": "fast",
+          "key": "kw3",
+          "icon": "sicon-flash"
+        }
+      ]
+    },
+    {
+      "id": "ring_vertical_pos",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-align-center",
+      "label": "ارتفاع الحلقة على الصورة",
+      "description": "اضبط موضع الحلقة لتلتف حول الخصر أو الصدر حسب تكوين صورتك.",
+      "source": "Manual",
+      "required": false,
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "المنتصف (افتراضي)",
+          "value": "middle",
+          "key": "kw5",
+          "icon": "sicon-align-center"
+        }
+      ],
+      "options": [
+        {
+          "label": "الثلث العلوي",
+          "value": "upper",
+          "key": "kw4",
+          "icon": "sicon-arrow-up"
+        },
+        {
+          "label": "المنتصف (افتراضي)",
+          "value": "middle",
+          "key": "kw5",
+          "icon": "sicon-align-center"
+        },
+        {
+          "label": "الثلث السفلي",
+          "value": "lower",
+          "key": "kw6",
+          "icon": "sicon-arrow-down"
+        }
+      ]
+    },
+    {
+      "id": "countdown_style",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-clock",
+      "label": "نمط عرض العداد التنازلي",
+      "source": "Manual",
+      "required": false,
+      "multichoice": false,
+      "searchable": false,
+      "conditions": [
+        {
+          "id": "show_countdown",
+          "operation": "=",
+          "value": true
+        }
+      ],
+      "selected": [
+        {
+          "label": "مربعات داكنة بارزة (افتراضي)",
+          "value": "inverse",
+          "key": "kw7",
+          "icon": "sicon-moon"
+        }
+      ],
+      "options": [
+        {
+          "label": "مربعات داكنة بارزة (افتراضي)",
+          "value": "inverse",
+          "key": "kw7",
+          "icon": "sicon-moon"
+        },
+        {
+          "label": "إطارات محددة شفافة",
+          "value": "outline",
+          "key": "kw8",
+          "icon": "sicon-crop"
+        },
+        {
+          "label": "شريط رقمي مضغوط",
+          "value": "minimal",
+          "key": "kw9",
+          "icon": "sicon-minus-square"
+        }
+      ]
+    },
+    {
+      "id": "countdown_end_date",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-calendar-date",
+      "label": "تاريخ انتهاء العرض (اختياري)",
+      "description": "مثال: 2026-12-31 23:59 — إذا تُرك فارغاً يعمل عداد تلقائي لمدة 72 ساعة.",
+      "conditions": [
+        {
+          "id": "show_countdown",
+          "operation": "=",
+          "value": true
+        }
+      ],
+      "value": ""
+    },
+    {
+      "id": "section_spacing",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-ruler",
+      "label": "التباعد العمودي للقسم",
+      "source": "Manual",
+      "required": false,
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "واسع (Spacious)",
+          "value": "spacious",
+          "key": "ks4",
+          "icon": "sicon-arrow-expand"
+        }
+      ],
+      "options": [
+        {
+          "label": "بدون هوامش",
+          "value": "none",
+          "key": "ks1",
+          "icon": "sicon-minus-circle"
+        },
+        {
+          "label": "مضغوط (Compact)",
+          "value": "compact",
+          "key": "ks2",
+          "icon": "sicon-arrow-shrink"
+        },
+        {
+          "label": "متوازن (Balanced)",
+          "value": "balanced",
+          "key": "ks3",
+          "icon": "sicon-align-justify"
+        },
+        {
+          "label": "واسع (Spacious)",
+          "value": "spacious",
+          "key": "ks4",
+          "icon": "sicon-arrow-expand"
+        }
+      ]
+    },
+    {
+      "id": "show_divider",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-ruler-square",
+      "label": "خط فاصل للقسم",
+      "source": "Manual",
+      "required": false,
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "بدون فاصل",
+          "value": "none",
+          "key": "ks5",
+          "icon": "sicon-minus-circle"
+        }
+      ],
+      "options": [
+        {
+          "label": "بدون فاصل",
+          "value": "none",
+          "key": "ks5",
+          "icon": "sicon-minus-circle"
+        },
+        {
+          "label": "علوي فقط",
+          "value": "top",
+          "key": "ks6",
+          "icon": "sicon-add_row_before"
+        },
+        {
+          "label": "سفلي فقط",
+          "value": "bottom",
+          "key": "ks7",
+          "icon": "sicon-add_row_after"
+        },
+        {
+          "label": "علوي وسفلي",
+          "value": "both",
+          "key": "ks8",
+          "icon": "sicon-align-justify"
+        }
+      ]
+    },
+    {
+      "id": "dl_hdr_design",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "التصميم والألوان"
+    },
+    {
+      "id": "surface_tone",
+      "type": "items",
+      "format": "dropdown-list",
+      "icon": "sicon-swatchbook",
+      "label": "نمط خلفية القسم",
+      "source": "Manual",
+      "required": false,
+      "multichoice": false,
+      "searchable": false,
+      "selected": [
+        {
+          "label": "فاتح نقي (Default)",
+          "value": "default",
+          "key": "kt1",
+          "icon": "sicon-sun"
+        }
+      ],
+      "options": [
+        {
+          "label": "فاتح نقي (Default)",
+          "value": "default",
+          "key": "kt1",
+          "icon": "sicon-sun"
+        },
+        {
+          "label": "رمادي تحريري (Subtle)",
+          "value": "subtle",
+          "key": "kt2",
+          "icon": "sicon-cloud"
+        },
+        {
+          "label": "داكن عكسي (Inverse)",
+          "value": "inverse",
+          "key": "kt3",
+          "icon": "sicon-moon"
+        }
+      ]
+    },
+    {
+      "id": "use_brand_colors",
+      "type": "boolean",
+      "format": "switch",
+      "icon": "sicon-eye-dropper",
+      "label": "استخدام ألوان هوية المتجر",
+      "value": true,
+      "selected": true,
+      "required": false
+    },
+    {
+      "id": "section_bg",
+      "type": "string",
+      "format": "color",
+      "icon": "sicon-eye-dropper",
+      "label": "لون خلفية القسم",
+      "value": "#FFFFFF",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_text_color",
+      "type": "string",
+      "format": "color",
+      "icon": "sicon-type-square",
+      "label": "لون النصوص الرئيسية",
+      "value": "#000000",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "section_btn_bg",
+      "type": "string",
+      "format": "color",
+      "icon": "sicon-play",
+      "label": "لون خلفية الزر الرئيسي",
+      "value": "#000000",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "ring_led_color",
+      "type": "string",
+      "format": "color",
+      "icon": "sicon-flash",
+      "label": "لون نقاط حلقة LED",
+      "value": "#000000",
+      "conditions": [
+        {
+          "id": "use_brand_colors",
+          "operation": "=",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "dl_hdr_content",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "المحتوى النصي والأزرار"
+    },
+    {
+      "id": "eyebrow",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-clothes-tag",
+      "label": "العنوان الفرعي العلوي",
+      "multilanguage": true,
+      "maxLength": 60,
+      "value": "حصرياً للأعضاء لمدة ٧٢ ساعة"
+    },
+    {
+      "id": "heading",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-type-square",
+      "label": "العنوان الرئيسي",
+      "multilanguage": true,
+      "maxLength": 90,
+      "value": "خصم ٤٠٪ على الدروب الجديد"
+    },
+    {
+      "id": "offer_subtitle",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-pencil",
+      "label": "سطر العرض الترويجي الافتراضي",
+      "multilanguage": true,
+      "maxLength": 90,
+      "value": "ينتهي العرض عند منتصف ليل الخميس"
+    },
+    {
+      "id": "description",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-paragraph",
+      "label": "وصف العرض",
+      "multilanguage": true,
+      "maxLength": 240,
+      "value": "اختر قطعتك المفضلة قبل نفاد الكمية، بعد انتهاء العرض تعود الأسعار إلى ما كانت عليه."
+    },
+    {
+      "id": "coupon_label",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-tag-money",
+      "label": "عنوان صندوق كود الخصم",
+      "multilanguage": true,
+      "maxLength": 60,
+      "conditions": [
+        {
+          "id": "show_coupon_box",
+          "operation": "=",
+          "value": true
+        }
+      ],
+      "value": "استخدم الكود عند إتمام الطلب"
+    },
+    {
+      "id": "coupon_code",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-hashtag",
+      "label": "كود الخصم",
+      "maxLength": 24,
+      "conditions": [
+        {
+          "id": "show_coupon_box",
+          "operation": "=",
+          "value": true
+        }
+      ],
+      "value": "CHIC40"
+    },
+    {
+      "id": "cta_label",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-play",
+      "label": "نص الزر الرئيسي",
+      "multilanguage": true,
+      "maxLength": 40,
+      "value": "تسوّق الدروب الآن"
+    },
+    {
+      "id": "cta_url",
+      "type": "string",
+      "format": "url",
+      "icon": "sicon-link",
+      "label": "رابط الزر الرئيسي",
+      "value": "/offers"
+    },
+    {
+      "id": "secondary_cta_label",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-link1",
+      "label": "نص الزر الثانوي",
+      "multilanguage": true,
+      "maxLength": 40,
+      "conditions": [
+        {
+          "id": "show_secondary_cta",
+          "operation": "=",
+          "value": true
+        }
+      ],
+      "value": "استعرض التشكيلة"
+    },
+    {
+      "id": "secondary_cta_url",
+      "type": "string",
+      "format": "url",
+      "icon": "sicon-link",
+      "label": "رابط الزر الثانوي",
+      "conditions": [
+        {
+          "id": "show_secondary_cta",
+          "operation": "=",
+          "value": true
+        }
+      ],
+      "value": "/products"
+    },
+    {
+      "id": "stage_hint_text",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-eye",
+      "label": "نص تلميح التفاعل أسفل الصورة",
+      "multilanguage": true,
+      "maxLength": 100,
+      "conditions": [
+        {
+          "id": "show_stage_hint",
+          "operation": "=",
+          "value": true
+        }
+      ],
+      "value": "اسحب لتدوير الحلقة، واضغط على الشارة لتغيير العرض"
+    },
+    {
+      "id": "dl_hdr_media",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "صور المنصة والحلقة العلوية"
+    },
+    {
+      "id": "ring_top_text",
+      "type": "string",
+      "format": "text",
+      "icon": "sicon-flash",
+      "label": "نص السطر العلوي للحلقة (إنجليزي LED)",
+      "description": "يدعم الأحرف الإنجليزية والأرقام والرموز (/ % - ! . +).",
+      "maxLength": 70,
+      "value": "CHIC DROP // 72 HOURS // MEMBERS ONLY // "
+    },
+    {
+      "id": "bg_image",
+      "type": "string",
+      "format": "image",
+      "icon": "sicon-photo-portrait",
+      "label": "صورة الخلفية خلف الحلقة (اختياري)",
+      "value": ""
+    },
+    {
+      "id": "cutout_image",
+      "type": "string",
+      "format": "image",
+      "icon": "sicon-folder-image",
+      "label": "صورة الموديل المفرّغة وسط الحلقة (PNG/WebP شفاف)",
+      "value": "https://cdn.files.salla.network/other/1982544170/07eb2878-1b37-464d-a72e-c370de81bd58-original.png"
+    },
+    {
+      "id": "dl_hdr_offers",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "عروض الحلقة التفاعلية (السطر السفلي والشارة)"
+    },
+    {
+      "id": "offers",
+      "type": "collection",
+      "format": "collection",
+      "icon": "sicon-tag-special",
+      "label": "قائمة العروض المتبدّلة",
+      "minLength": 0,
+      "maxLength": 6,
+      "value": [
+        {
+          "led_text": "UP TO 40% OFF // ",
+          "badge_label": "خصم ٤٠٪",
+          "offer_note": "ينتهي العرض عند منتصف ليل الخميس"
+        },
+        {
+          "led_text": "FREE SHIPPING OVER 300 SAR // ",
+          "badge_label": "شحن مجاني",
+          "offer_note": "شحن سريع مجاني للطلبات فوق ٣٠٠ ر.س"
+        },
+        {
+          "led_text": "LIMITED EDITION DROP // ",
+          "badge_label": "إصدار محدود",
+          "offer_note": "كميات محدودة لا يُعاد إنتاجها بعد النفاد"
+        }
+      ],
+      "fields": [
+        {
+          "id": "offers.led_text",
+          "type": "string",
+          "format": "text",
+          "icon": "sicon-flash",
+          "label": "نص السطر السفلي في حلقة LED (إنجليزي)",
+          "maxLength": 50,
+          "value": "UP TO 40% OFF // "
+        },
+        {
+          "id": "offers.badge_label",
+          "type": "string",
+          "format": "text",
+          "icon": "sicon-tag",
+          "label": "نص الشارة على الصورة",
+          "multilanguage": true,
+          "maxLength": 30,
+          "value": "خصم ٤٠٪"
+        },
+        {
+          "id": "offers.offer_note",
+          "type": "string",
+          "format": "text",
+          "icon": "sicon-pencil",
+          "label": "سطر العرض المتزامن مع هذه الشارة",
+          "multilanguage": true,
+          "maxLength": 90,
+          "value": "ينتهي العرض عند منتصف ليل الخميس"
+        }
+      ]
+    },
+    {
+      "id": "dl_hdr_highlights",
+      "type": "static",
+      "format": "title",
+      "variant": "h6",
+      "value": "بطاقات مميزات العرض الإضافية"
+    },
+    {
+      "id": "highlights",
+      "type": "collection",
+      "format": "collection",
+      "icon": "sicon-badge",
+      "label": "مميزات العرض",
+      "minLength": 0,
+      "maxLength": 4,
+      "conditions": [
+        {
+          "id": "show_highlights",
+          "operation": "=",
+          "value": true
+        }
+      ],
+      "value": [
+        {
+          "icon_type": "icon",
+          "icon": "sicon-flash",
+          "icon_image": "",
+          "title": "شحن مجاني سريع",
+          "detail": "لجميع الطلبات فوق ٣٠٠ ر.س"
+        },
+        {
+          "icon_type": "icon",
+          "icon": "sicon-check-circle",
+          "icon_image": "",
+          "title": "استبدال مجاني خلال ١٤ يوم",
+          "detail": "تبديل المقاس بسهولة تامة"
+        }
+      ],
+      "fields": [
+        {
+          "id": "highlights.icon_type",
+          "type": "items",
+          "format": "dropdown-list",
+          "icon": "sicon-sort",
+          "label": "نوع الأيقونة",
+          "source": "Manual",
+          "required": false,
+          "multichoice": false,
+          "searchable": false,
+          "selected": [
+            {
+              "label": "أيقونة من سلة",
+              "value": "icon",
+              "key": "kx1",
+              "icon": "sicon-star2"
+            }
+          ],
+          "options": [
+            {
+              "label": "أيقونة من سلة",
+              "value": "icon",
+              "key": "kx1",
+              "icon": "sicon-star2"
+            },
+            {
+              "label": "صورة / أيقونة مخصصة",
+              "value": "image",
+              "key": "kx2",
+              "icon": "sicon-image"
+            }
+          ]
+        },
+        {
+          "id": "highlights.icon",
+          "type": "string",
+          "format": "icon",
+          "icon": "sicon-badge",
+          "label": "أيقونة الميزة",
+          "value": "sicon-flash",
+          "conditions": [
+            {
+              "id": "highlights.icon_type",
+              "operation": "=",
+              "value": "icon",
+              "collection_id": "highlights",
+              "value_index": "."
+            }
+          ]
+        },
+        {
+          "id": "highlights.icon_image",
+          "type": "string",
+          "format": "image",
+          "icon": "sicon-image",
+          "label": "صورة الأيقونة المخصصة",
+          "value": "",
+          "conditions": [
+            {
+              "id": "highlights.icon_type",
+              "operation": "=",
+              "value": "image",
+              "collection_id": "highlights",
+              "value_index": "."
+            }
+          ]
+        },
+        {
+          "id": "highlights.title",
+          "type": "string",
+          "format": "text",
+          "icon": "sicon-type-square",
+          "label": "عنوان الميزة",
+          "multilanguage": true,
+          "maxLength": 50,
+          "value": "شحن مجاني سريع"
+        },
+        {
+          "id": "highlights.detail",
+          "type": "string",
+          "format": "text",
+          "icon": "sicon-paragraph",
+          "label": "تفصيل مختصر",
+          "multilanguage": true,
+          "maxLength": 80,
+          "value": "لجميع الطلبات فوق ٣٠٠ ر.س"
+        }
+      ]
+    }
+  ],
+  "media": [
+    {
+      "key": "cutout_image",
+      "url": "https://cdn.files.salla.network/other/1982544170/07eb2878-1b37-464d-a72e-c370de81bd58-original.png"
+    }
+  ]
+}
