@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { ArrowLeft, ArrowRight, ArrowUpLeft, X } from 'lucide-react';
+import { ArrowLeft, ArrowRight, ArrowUpLeft, X } from '../components/Icons';
 import links from '../../data/twilight-prompt-links.json';
 import { anchor, type Detail, type Entry } from '../../data/types';
 import { sectors, exampleFor, type Sector } from '../../data/guidance';

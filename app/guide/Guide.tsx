@@ -2,7 +2,7 @@
 
 import { useDeferredValue, useEffect, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
-import { ArrowUpLeft, Search, X } from 'lucide-react';
+import { ArrowUpLeft, Search, X } from '../components/Icons';
 import catalog from '../../data/catalog.json';
 import links from '../../data/twilight-prompt-links.json';
 import { categories } from '../../data/editorial';

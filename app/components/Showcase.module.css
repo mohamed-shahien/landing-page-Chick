@@ -1,0 +1,137 @@
+.gallery {
+  height: max(240svh, 880px);
+}
+.rack {
+  height: max(265svh, 980px);
+  background: var(--soft);
+}
+.pin {
+  position: sticky;
+  top: var(--bar);
+  height: calc(100svh - var(--bar));
+  min-height: 460px;
+  display: grid;
+  align-items: center;
+  padding-top: 92px;
+  overflow: hidden;
+}
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 5vw;
+}
+.copy .eyebrow {
+  width: fit-content;
+  color: var(--secondary);
+}
+.copy h2 {
+  margin: 16px 0 10px;
+}
+.copy p {
+  margin-bottom: 22px;
+}
+.track {
+  height: 2px;
+  background: var(--line);
+  margin: 20px 0;
+}
+.track:after {
+  content: '';
+  display: block;
+  height: 100%;
+  background: var(--ink);
+  transform-origin: right;
+  transform: scaleX(var(--progress, 0));
+}
+.picture,
+.garment {
+  position: relative;
+  overflow: hidden;
+}
+.picture {
+  aspect-ratio: 16/9;
+  background: var(--ink);
+}
+.garment {
+  height: min(58svh, 560px);
+  perspective: 1100px;
+}
+.layout img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  opacity: 0;
+  transition:
+    opacity 0.32s var(--ease),
+    transform 0.64s var(--ease);
+  transform: scale(1.06);
+}
+.garment img {
+  transform: rotateY(55deg) translateX(-8%);
+}
+.garment:before {
+  content: '';
+  position: absolute;
+  top: 2%;
+  height: 4px;
+  width: 100%;
+  background: linear-gradient(var(--ink), var(--silver));
+}
+.layout img[data-active='true'] {
+  opacity: 1;
+  transform: none;
+}
+.intro {
+  animation: rise 0.46s var(--ease);
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+}
+@media (max-width: 810px) {
+  .pin {
+    padding: 68px 0 12px;
+    min-height: 510px;
+  }
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .garment {
+    height: min(42svh, 380px);
+  }
+  .picture {
+    width: min(100%, 66svh);
+    justify-self: center;
+  }
+  .copy {
+    max-width: 560px;
+    width: 100%;
+    margin: auto;
+  }
+  .copy h2 {
+    margin: 8px 0;
+  }
+  .copy p {
+    margin-bottom: 12px;
+  }
+  .track {
+    margin: 10px 0;
+  }
+}
+@media (max-height: 600px) and (min-width: 811px) {
+  .pin {
+    padding-top: 40px;
+  }
+  .picture {
+    max-height: 62svh;
+  }
+  .copy h2 {
+    font-size: 22px;
+  }
+}

@@ -1,5 +1,7 @@
+import BrandMotion from './components/BrandMotion';
+import { Showcase, Rack } from './components/Showcase';
 import Link from 'next/link';
-import { ArrowLeft, ArrowUpLeft, Plus, MessageCircle, UploadCloud, Images } from 'lucide-react';
+import { ArrowLeft, ArrowUpLeft, Plus, MessageCircle, UploadCloud, Images } from './components/Icons';
 import { site } from '../data/site';
 import { guideUrl } from '../data/types';
 import stats from '../data/stats.json';
@@ -51,8 +53,9 @@ const audience = [
 export default function Home() {
   return (
     <main>
+      <BrandMotion />
       <Hero />
-      <dl className="metrics wrap">
+      <dl data-dock="metrics" className="metrics wrap">
         {metrics.map(([value, name]) => (
           <div key={name}>
             <dt>{name}</dt>
@@ -60,7 +63,10 @@ export default function Home() {
           </div>
         ))}
       </dl>
-      <section className="wrap block">
+      <Showcase />
+      <Rack />
+      <div className="brandLane" aria-hidden="true" />
+      <section data-dock className="wrap block">
         <div className="row sectionTitle">
           <h2>لمن صُمّم شيك؟</h2>
           <Link href="/guide" className="row">
@@ -81,7 +87,7 @@ export default function Home() {
           ))}
         </div>
       </section>
-      <section className="tint">
+      <section data-dock className="tint">
         <div className="wrap block duo">
           <div className="feature">
             <img src="/chic/look-3.webp" loading="lazy" alt="من حملة شيك لأزياء الشارع" />
@@ -110,7 +116,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <section className="wrap block">
+      <section data-dock className="wrap block">
         <div className="row sectionTitle">
           <h2>خصّص صفحات متجرك</h2>
           <Link className="row" href={guideUrl('global-settings')}>
@@ -133,7 +139,7 @@ export default function Home() {
           ))}
         </div>
       </section>
-      <section className="toolStrip">
+      <section data-dock className="toolStrip">
         <div className="wrap tools">
           <Link href="/guide?library=prompts">
             <Images />
@@ -153,7 +159,7 @@ export default function Home() {
           </Link>
         </div>
       </section>
-      <section id="contact" className="wrap block contact" aria-labelledby="contactTitle">
+      <section data-dock id="contact" className="wrap block contact" aria-labelledby="contactTitle">
         <div className="contactIntro">
           <div className="eyebrow" dir="ltr">
             CHIC / SUPPORT

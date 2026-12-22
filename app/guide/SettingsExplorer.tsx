@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ArrowUpLeft } from 'lucide-react';
+import { ArrowUpLeft } from '../components/Icons';
 import { flatten, type Field, type Prompt } from '../../data/types';
 import { guidance } from '../../data/guidance';
 

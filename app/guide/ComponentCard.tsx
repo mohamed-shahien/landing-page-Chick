@@ -1,4 +1,4 @@
-import { ArrowUpLeft } from 'lucide-react';
+import { ArrowUpLeft } from '../components/Icons';
 import type { Entry } from '../../data/types';
 import { categories } from '../../data/editorial';
 

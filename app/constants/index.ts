@@ -19,5 +19,5 @@ export const socials = [
     name: 'Call',
     link: 'tel:+966568627527',
   },
-];
+] as const;
 

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Check, Copy, Link2 } from 'lucide-react';
+import { Check, Copy, Link2 } from '../components/Icons';
 import { anchor, type Prompt } from '../../data/types';
 
 export default function PromptCard({ item: p }: { item: Prompt }) {

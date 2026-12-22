@@ -3,8 +3,9 @@
 import { Suspense, useState } from 'react';
 import Link from 'next/link';
 import { usePathname, useSearchParams } from 'next/navigation';
-import { ArrowUpLeft, Menu, X } from 'lucide-react';
+import { ArrowUpLeft, Menu, X } from './Icons';
 import { site } from '../../data/site';
+import { HeaderLogo } from './BrandMotion';
 
 const routes = [
   ['/', 'الرئيسية'],
@@ -49,8 +50,8 @@ export default function Navbar() {
         >
           {open ? <X /> : <Menu />}
         </button>
-        <Link href="/" onClick={close} className="logo">
-          <img src="/CHIC.svg" width="112" height="31" alt="شيك الرئيسية" />
+        <Link href="/" onClick={close} className="logo" aria-label="شيك الرئيسية">
+          <HeaderLogo />
         </Link>
         {open && <button className="shade" onClick={close} aria-label="إغلاق القائمة" />}
         <nav id="nav" data-open={open} aria-label="التنقل الرئيسي">
